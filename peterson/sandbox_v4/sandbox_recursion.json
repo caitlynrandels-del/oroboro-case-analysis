@@ -1,0 +1,1782 @@
+{
+ "depth1": [
+  {
+   "whole": "main|cold_uniform|s0",
+   "n_parts": 13,
+   "gate_agreement": 0.9313725490196079,
+   "gate_diff": {
+    "T.dog_defense": [
+     1,
+     2
+    ],
+    "T.cheng": [
+     1,
+     2
+    ],
+    "T.devore": [
+     1,
+     2
+    ],
+    "T.burglary_def": [
+     2,
+     1
+    ],
+    "P.doubilet": [
+     1,
+     2
+    ],
+    "D.order_all": [
+     1,
+     2
+    ],
+    "TA.truck_dec24": [
+     2,
+     1
+    ]
+   },
+   "relations_whole": 1086,
+   "relations_recombined": 530,
+   "lost_relations": 556,
+   "lost_contradictions": [
+    "D.order_doubilet~P.devore_leaf|contradict",
+    "D.order_feagin~P.feagin|contradict",
+    "P.feagin15~P.hab2015_ruling|contradict",
+    "P.jeanty~T.devore|contradict",
+    "T.burglary_def~T.no_forced|contradict",
+    "T.defense_ga~T.devore|contradict",
+    "TA.truck_dec24~TA.two_items|contradict",
+    "V.concrete_defense~V.trailer_rings|contradict"
+   ],
+   "lock_flips": {
+    "T.boat_buy~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "P.laci_boat~T.boat_buy|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~T.boat_buy|contradict": [
+     false,
+     true
+    ],
+    "T.anchor~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "P.laci_boat~T.anchor|agree": [
+     true,
+     false
+    ],
+    "T.cement_trailer~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "T.cement_trailer~T.cement_workbench|contradict": [
+     true,
+     false
+    ],
+    "P.laci_boat~T.cement_trailer|agree": [
+     true,
+     false
+    ],
+    "T.cement_workbench~V.boat_anchor_origin|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~V.trailer_rings|agree": [
+     false,
+     true
+    ],
+    "P.laci_boat~V.boat_anchor_origin|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~V.trailer_rings|agree": [
+     true,
+     false
+    ],
+    "T.boat_buy~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "T.boat_buy~V.boat_reg_defense|contradict": [
+     false,
+     true
+    ],
+    "T.anchor~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~T.cement|agree": [
+     true,
+     false
+    ],
+    "T.cement~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "T.cement_trailer~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~T.hair|agree": [
+     true,
+     false
+    ],
+    "T.hair~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~T.boat_stability|agree": [
+     true,
+     false
+    ],
+    "T.boat_stability~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~T.boat_video|agree": [
+     true,
+     false
+    ],
+    "T.boat_video~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~V.boat_spec|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~V.boat_towed|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~V.trailer_boat|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~V.boat_storage|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~TA.two_items|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~TA.moved|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~TA.cover_gas|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~TA.cover_tests|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~TA.theory|agree": [
+     true,
+     false
+    ],
+    "P.laci_boat~TA.cover_boat_use|agree": [
+     true,
+     false
+    ],
+    "P.claim12~P.laci_boat|agree": [
+     true,
+     false
+    ],
+    "V.boat_reg_defense~V.boat_spec|agree": [
+     true,
+     false
+    ],
+    "V.boat_anchor_origin~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "V.boat_reg_defense~V.boat_towed|agree": [
+     true,
+     false
+    ],
+    "V.boat_reg_defense~V.trailer_boat|agree": [
+     true,
+     false
+    ],
+    "V.boat_reg_defense~V.boat_storage|agree": [
+     true,
+     false
+    ],
+    "TA.two_items~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "TA.moved~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "TA.cover_gas~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "TA.cover_tests~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "TA.theory~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "TA.cover_boat_use~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "P.claim12~V.boat_reg_defense|agree": [
+     true,
+     false
+    ],
+    "T.cement~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~V.boat_towed|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.two_items|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.moved|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.cover_gas|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.cover_tests|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.theory|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.cover_boat_use|agree": [
+     false,
+     true
+    ],
+    "P.claim12~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "T.dog_defense~T.dog_marina|agree": [
+     true,
+     false
+    ],
+    "T.dog_defense~T.dog_marina|contradict": [
+     false,
+     true
+    ],
+    "T.dog_defense~T.dog_limits|agree": [
+     true,
+     false
+    ],
+    "P.doubilet~T.devore|agree": [
+     true,
+     false
+    ],
+    "P.doubilet~T.devore|contradict": [
+     false,
+     true
+    ],
+    "P.jeanty~T.defense_ga|agree": [
+     false,
+     true
+    ],
+    "P.hab2015~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "P.hab2015_ruling~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "P.hab2015_ruling~P.jeanty|contradict": [
+     true,
+     false
+    ],
+    "P.devore_1984~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "P.doubilet_same~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "D.order_doubilet~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "O.no_data~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "P.devore_leaf~P.doubilet|agree": [
+     true,
+     false
+    ],
+    "T.cheng~T.finances|agree": [
+     true,
+     false
+    ],
+    "P.feagin~T.cheng|agree": [
+     true,
+     false
+    ],
+    "P.feagin~T.cheng|contradict": [
+     false,
+     true
+    ],
+    "P.feagin15~T.cheng|agree": [
+     true,
+     false
+    ],
+    "P.feagin15~T.cheng|contradict": [
+     false,
+     true
+    ],
+    "P.cheng_decl~T.cheng|agree": [
+     true,
+     false
+    ],
+    "TA.truck_dec24~V.jan_vehicles|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~V.truck_sold|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.dog_1018|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.jacket_dry|agree": [
+     false,
+     true
+    ],
+    "G.berkeley_marina~T.dog_defense|agree": [
+     true,
+     false
+    ],
+    "T.cement_workbench~V.boat_storage|agree": [
+     false,
+     true
+    ],
+    "T.post_actions~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "G.warehouse~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "T.marina_trips~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "G.home~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~V.concrete_defense|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.golf_plan|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.marina_receipt|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.washer|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.late_fishing|agree": [
+     false,
+     true
+    ],
+    "P.jeanty~T.verdict|agree": [
+     false,
+     true
+    ],
+    "D.order_all~P.hab2025|agree": [
+     true,
+     false
+    ],
+    "D.order_all~P.hab2025|contradict": [
+     false,
+     true
+    ],
+    "D.laip~D.order_all|agree": [
+     true,
+     false
+    ],
+    "D.laip~D.order_all|contradict": [
+     false,
+     true
+    ],
+    "D.da~D.order_all|agree": [
+     true,
+     false
+    ],
+    "D.order_all~O.appeal|agree": [
+     true,
+     false
+    ],
+    "F.advocacy_claim~F.nov19_records|agree": [
+     true,
+     false
+    ],
+    "F.advocacy_claim~F.call_records|agree": [
+     true,
+     false
+    ],
+    "F.advocacy_claim~F.recorder|agree": [
+     true,
+     false
+    ],
+    "F.advocacy_claim~F.wiretap|agree": [
+     true,
+     false
+    ],
+    "F.advocacy_claim~F.motive_closing|agree": [
+     true,
+     false
+    ],
+    "V.boat_reg_defense~V.trailer_rings|agree": [
+     true,
+     false
+    ],
+    "D.order_actual~D.order_all|agree": [
+     true,
+     false
+    ],
+    "D.order_frey~F.advocacy_claim|contradict": [
+     false,
+     true
+    ],
+    "P.burglary~P.hab2025|agree": [
+     false,
+     true
+    ]
+   },
+   "whole_frustrated_contradictions": [
+    "D.da~D.laip|contradict",
+    "D.laip~D.order_all|contradict",
+    "D.order_all~P.hab2025|contradict",
+    "D.order_doubilet~P.devore_leaf|contradict",
+    "D.order_feagin~P.feagin|contradict",
+    "D.order_frey~F.advocacy_claim|contradict",
+    "P.claim12~TA.cover_boat_use|contradict",
+    "P.doubilet~T.devore|contradict",
+    "P.feagin15~P.hab2015_ruling|contradict",
+    "P.feagin15~T.cheng|contradict",
+    "P.feagin~T.cheng|contradict",
+    "P.laci_boat~T.boat_buy|contradict",
+    "T.april_explain~T.post_actions|contradict",
+    "T.boat_buy~V.boat_reg_defense|contradict",
+    "T.boat_stability~T.boat_video|contradict",
+    "T.defense_ga~T.devore|contradict",
+    "T.dog_defense~T.dog_marina|contradict",
+    "TA.cover_boat_use~TA.cover_tests|contradict",
+    "V.concrete_defense~V.trailer_rings|contradict"
+   ],
+   "recombined_frustrated_contradictions": [
+    "D.da~D.laip|contradict",
+    "P.claim12~TA.cover_boat_use|contradict",
+    "P.hab2015_ruling~P.jeanty|contradict",
+    "T.april_explain~T.post_actions|contradict",
+    "T.boat_stability~T.boat_video|contradict",
+    "T.cement_trailer~T.cement_workbench|contradict",
+    "TA.cover_boat_use~TA.cover_tests|contradict"
+   ],
+   "frustration_lost": [
+    "D.laip~D.order_all|contradict",
+    "D.order_all~P.hab2025|contradict",
+    "D.order_doubilet~P.devore_leaf|contradict",
+    "D.order_feagin~P.feagin|contradict",
+    "D.order_frey~F.advocacy_claim|contradict",
+    "P.doubilet~T.devore|contradict",
+    "P.feagin15~P.hab2015_ruling|contradict",
+    "P.feagin15~T.cheng|contradict",
+    "P.feagin~T.cheng|contradict",
+    "P.laci_boat~T.boat_buy|contradict",
+    "T.boat_buy~V.boat_reg_defense|contradict",
+    "T.defense_ga~T.devore|contradict",
+    "T.dog_defense~T.dog_marina|contradict",
+    "V.concrete_defense~V.trailer_rings|contradict"
+   ],
+   "frustration_added": [
+    "P.hab2015_ruling~P.jeanty|contradict",
+    "T.cement_trailer~T.cement_workbench|contradict"
+   ],
+   "commits_whole": 3,
+   "commits_recombined": 6,
+   "parts": [
+    {
+     "part": "24 vars (T.boat_buy...)",
+     "size": 24,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      11,
+      8,
+      5
+     ],
+     "sub_members": {
+      "T.boat_buy": [
+       "T.boat_buy",
+       "T.hair",
+       "T.boat_stability",
+       "T.boat_video",
+       "P.laci_boat",
+       "V.boat_spec",
+       "V.boat_anchor_origin",
+       "V.boat_towed",
+       "V.trailer_boat",
+       "V.boat_storage",
+       "V.boat_reg_defense"
+      ],
+      "T.anchor": [
+       "T.anchor",
+       "T.cement",
+       "T.cement_trailer",
+       "T.cement_workbench",
+       "V.trailer_rings"
+      ],
+      "TA.two_items": [
+       "TA.two_items",
+       "TA.moved",
+       "TA.cover_gas",
+       "TA.cover_tests",
+       "TA.theory",
+       "TA.cover_boat_use",
+       "P.claim12",
+       "D.order_claim12"
+      ]
+     }
+    },
+    {
+     "part": "19 vars (T.frey_lies...)",
+     "size": 19,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      11,
+      5,
+      3
+     ],
+     "sub_members": {
+      "T.frey_lies": [
+       "T.frey_lies",
+       "F.maine_calls",
+       "F.nye_paris",
+       "X.dec23_call",
+       "X.cell_messages"
+      ],
+      "T.first_holiday": [
+       "T.first_holiday",
+       "F.recorded_admission",
+       "D.order_frey"
+      ],
+      "F.nov19_records": [
+       "F.nov19_records",
+       "F.call_records",
+       "F.frey_cell_only",
+       "F.police_contact",
+       "F.recorder",
+       "F.jan6_admission",
+       "F.wiretap",
+       "F.motive_closing",
+       "F.advocacy_claim",
+       "V.boat_purchase",
+       "X.frey_met"
+      ]
+     }
+    },
+    {
+     "part": "16 vars (T.marina_trips...)",
+     "size": 16,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      6,
+      5,
+      5
+     ],
+     "sub_members": {
+      "T.marina_trips": [
+       "T.marina_trips",
+       "T.post_actions",
+       "T.april_explain",
+       "V.jan_vehicles",
+       "V.mercedes",
+       "X.dog_1018"
+      ],
+      "V.concrete_defense": [
+       "V.concrete_defense",
+       "X.golf_plan",
+       "X.marina_receipt",
+       "X.washer",
+       "X.late_fishing"
+      ],
+      "V.truck_sold": [
+       "V.truck_sold",
+       "TA.truck_dec24",
+       "X.jacket_dry",
+       "G.warehouse",
+       "G.home"
+      ]
+     }
+    },
+    {
+     "part": "10 vars (T.cheng...)",
+     "size": 10,
+     "status": "limit cycle, period 2",
+     "ticks": 15,
+     "sub_clusters": [
+      5,
+      3,
+      2
+     ],
+     "sub_members": {
+      "T.cheng": [
+       "T.cheng",
+       "P.feagin15",
+       "P.cheng_decl"
+      ],
+      "P.feagin": [
+       "T.clothing",
+       "P.feagin",
+       "X.duct_tape",
+       "G.point_isabel",
+       "G.albany_bulb"
+      ],
+      "T.finances_def": [
+       "T.finances",
+       "T.finances_def"
+      ]
+     }
+    },
+    {
+     "part": "10 vars (T.defense_ga...)",
+     "size": 10,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      5,
+      3,
+      2
+     ],
+     "sub_members": {
+      "T.defense_ga": [
+       "T.defense_ga",
+       "P.doubilet_same",
+       "D.order_doubilet"
+      ],
+      "T.verdict": [
+       "T.verdict",
+       "P.hab2015",
+       "P.hab2015_ruling",
+       "D.order_feagin",
+       "O.no_data"
+      ],
+      "P.jeanty": [
+       "P.jeanty",
+       "P.devore_1984"
+      ]
+     }
+    },
+    {
+     "part": "8 vars (T.burglary_def...)",
+     "size": 8,
+     "status": "limit cycle, period 2",
+     "ticks": 20,
+     "sub_clusters": [
+      3,
+      3,
+      2
+     ],
+     "sub_members": {
+      "P.burglary": [
+       "T.burglary_def",
+       "P.burglary"
+      ],
+      "O.appeal": [
+       "P.hab2025",
+       "D.laip",
+       "O.appeal"
+      ],
+      "D.order_all": [
+       "D.order_all",
+       "D.order_actual",
+       "D.da"
+      ]
+     }
+    },
+    {
+     "part": "7 vars (T.fishing_story...)",
+     "size": 7,
+     "status": "limit cycle, period 2",
+     "ticks": 14,
+     "sub_clusters": [
+      5,
+      2
+     ],
+     "sub_members": {
+      "T.fishing_story": [
+       "T.fishing_story",
+       "G.brooks_island"
+      ],
+      "T.dog_defense": [
+       "T.dog_marina",
+       "T.dog_limits",
+       "T.dog_defense",
+       "T.bodies",
+       "G.berkeley_marina"
+      ]
+     }
+    },
+    {
+     "part": "3 vars (T.devore...)",
+     "size": 3,
+     "status": "limit cycle, period 2",
+     "ticks": 12,
+     "sub_clusters": [
+      3
+     ],
+     "sub_members": {
+      "T.devore": [
+       "T.devore",
+       "P.doubilet",
+       "P.devore_leaf"
+      ]
+     }
+    },
+    {
+     "part": "T.boat_search",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "T.boat_search": [
+       "T.boat_search"
+      ]
+     }
+    },
+    {
+     "part": "T.no_forced",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "T.no_forced": [
+       "T.no_forced"
+      ]
+     }
+    },
+    {
+     "part": "V.truck",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "V.truck": [
+       "V.truck"
+      ]
+     }
+    },
+    {
+     "part": "X.home_timing",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "X.home_timing": [
+       "X.home_timing"
+      ]
+     }
+    },
+    {
+     "part": "X.galloway",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "X.galloway": [
+       "X.galloway"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "whole": "main|cold_random|s3",
+   "n_parts": 13,
+   "gate_agreement": 0.9509803921568627,
+   "gate_diff": {
+    "T.cheng": [
+     1,
+     2
+    ],
+    "T.burglary_def": [
+     2,
+     1
+    ],
+    "D.order_frey": [
+     1,
+     2
+    ],
+    "P.doubilet": [
+     1,
+     2
+    ],
+    "D.order_all": [
+     1,
+     2
+    ]
+   },
+   "relations_whole": 1086,
+   "relations_recombined": 530,
+   "lost_relations": 556,
+   "lost_contradictions": [
+    "D.order_doubilet~P.devore_leaf|contradict",
+    "D.order_feagin~P.feagin|contradict",
+    "P.feagin15~P.hab2015_ruling|contradict",
+    "P.jeanty~T.devore|contradict",
+    "T.burglary_def~T.no_forced|contradict",
+    "T.defense_ga~T.devore|contradict",
+    "TA.truck_dec24~TA.two_items|contradict",
+    "V.concrete_defense~V.trailer_rings|contradict"
+   ],
+   "lock_flips": {
+    "T.cement_trailer~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "T.cement_trailer~T.cement_workbench|contradict": [
+     true,
+     false
+    ],
+    "T.cement_workbench~TA.theory|agree": [
+     false,
+     true
+    ],
+    "P.laci_boat~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "D.da~D.laip|contradict": [
+     true,
+     false
+    ],
+    "P.cheng_decl~T.cheng|agree": [
+     true,
+     false
+    ],
+    "T.post_actions~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "D.laip~D.order_all|agree": [
+     true,
+     false
+    ],
+    "D.laip~D.order_all|contradict": [
+     false,
+     true
+    ],
+    "T.cement~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "D.order_all~P.hab2025|agree": [
+     true,
+     false
+    ],
+    "D.order_all~P.hab2025|contradict": [
+     false,
+     true
+    ],
+    "T.cement_workbench~V.trailer_rings|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.cover_tests|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~V.concrete_defense|agree": [
+     false,
+     true
+    ],
+    "D.order_frey~T.frey_lies|agree": [
+     true,
+     false
+    ],
+    "P.hab2015~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "P.hab2015_ruling~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "P.hab2015_ruling~P.jeanty|contradict": [
+     true,
+     false
+    ],
+    "TA.truck_dec24~V.truck_sold|agree": [
+     false,
+     true
+    ],
+    "G.home~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "D.da~D.order_all|agree": [
+     true,
+     false
+    ],
+    "T.cement_workbench~V.boat_anchor_origin|agree": [
+     false,
+     true
+    ],
+    "P.feagin~T.cheng|agree": [
+     true,
+     false
+    ],
+    "P.feagin~T.cheng|contradict": [
+     false,
+     true
+    ],
+    "P.feagin15~T.cheng|agree": [
+     true,
+     false
+    ],
+    "P.feagin15~T.cheng|contradict": [
+     false,
+     true
+    ],
+    "D.order_all~O.appeal|agree": [
+     true,
+     false
+    ],
+    "D.order_frey~T.first_holiday|agree": [
+     true,
+     false
+    ],
+    "T.cement_workbench~TA.two_items|agree": [
+     false,
+     true
+    ],
+    "P.jeanty~T.defense_ga|agree": [
+     false,
+     true
+    ],
+    "P.devore_1984~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.washer|agree": [
+     false,
+     true
+    ],
+    "O.no_data~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "G.warehouse~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.cover_gas|agree": [
+     false,
+     true
+    ],
+    "P.jeanty~T.verdict|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~V.jan_vehicles|agree": [
+     false,
+     true
+    ],
+    "D.order_frey~F.advocacy_claim|contradict": [
+     false,
+     true
+    ],
+    "T.anchor~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "D.order_actual~D.order_all|agree": [
+     true,
+     false
+    ],
+    "TA.truck_dec24~X.jacket_dry|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.dog_1018|agree": [
+     false,
+     true
+    ],
+    "T.cheng~T.finances|agree": [
+     true,
+     false
+    ],
+    "D.order_frey~F.recorded_admission|agree": [
+     true,
+     false
+    ],
+    "P.doubilet_same~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "T.marina_trips~TA.truck_dec24|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.late_fishing|agree": [
+     false,
+     true
+    ],
+    "T.boat_buy~T.cement_workbench|agree": [
+     false,
+     true
+    ],
+    "D.order_doubilet~P.jeanty|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~V.boat_towed|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.golf_plan|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.cover_boat_use|agree": [
+     false,
+     true
+    ],
+    "TA.truck_dec24~X.marina_receipt|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~V.boat_storage|agree": [
+     false,
+     true
+    ],
+    "T.cement_workbench~TA.moved|agree": [
+     false,
+     true
+    ],
+    "P.claim12~T.cement_workbench|agree": [
+     false,
+     true
+    ]
+   },
+   "whole_frustrated_contradictions": [
+    "D.laip~D.order_all|contradict",
+    "D.order_all~P.hab2025|contradict",
+    "D.order_doubilet~P.devore_leaf|contradict",
+    "D.order_feagin~P.feagin|contradict",
+    "D.order_frey~F.advocacy_claim|contradict",
+    "P.claim12~TA.cover_boat_use|contradict",
+    "P.doubilet~T.devore|contradict",
+    "P.feagin15~P.hab2015_ruling|contradict",
+    "P.feagin15~T.cheng|contradict",
+    "P.feagin~T.cheng|contradict",
+    "P.laci_boat~T.boat_buy|contradict",
+    "T.april_explain~T.post_actions|contradict",
+    "T.boat_buy~V.boat_reg_defense|contradict",
+    "T.boat_stability~T.boat_video|contradict",
+    "T.defense_ga~T.devore|contradict",
+    "T.dog_defense~T.dog_marina|contradict",
+    "TA.cover_boat_use~TA.cover_tests|contradict",
+    "V.concrete_defense~V.trailer_rings|contradict"
+   ],
+   "recombined_frustrated_contradictions": [
+    "D.da~D.laip|contradict",
+    "P.claim12~TA.cover_boat_use|contradict",
+    "P.doubilet~T.devore|contradict",
+    "P.hab2015_ruling~P.jeanty|contradict",
+    "P.laci_boat~T.boat_buy|contradict",
+    "T.april_explain~T.post_actions|contradict",
+    "T.boat_buy~V.boat_reg_defense|contradict",
+    "T.boat_stability~T.boat_video|contradict",
+    "T.cement_trailer~T.cement_workbench|contradict",
+    "T.dog_defense~T.dog_marina|contradict",
+    "TA.cover_boat_use~TA.cover_tests|contradict"
+   ],
+   "frustration_lost": [
+    "D.laip~D.order_all|contradict",
+    "D.order_all~P.hab2025|contradict",
+    "D.order_doubilet~P.devore_leaf|contradict",
+    "D.order_feagin~P.feagin|contradict",
+    "D.order_frey~F.advocacy_claim|contradict",
+    "P.feagin15~P.hab2015_ruling|contradict",
+    "P.feagin15~T.cheng|contradict",
+    "P.feagin~T.cheng|contradict",
+    "T.defense_ga~T.devore|contradict",
+    "V.concrete_defense~V.trailer_rings|contradict"
+   ],
+   "frustration_added": [
+    "D.da~D.laip|contradict",
+    "P.hab2015_ruling~P.jeanty|contradict",
+    "T.cement_trailer~T.cement_workbench|contradict"
+   ],
+   "commits_whole": 2,
+   "commits_recombined": 5,
+   "parts": [
+    {
+     "part": "24 vars (T.boat_buy...)",
+     "size": 24,
+     "status": "limit cycle, period 2",
+     "ticks": 11,
+     "sub_clusters": [
+      11,
+      8,
+      5
+     ],
+     "sub_members": {
+      "V.boat_towed": [
+       "V.boat_storage",
+       "V.trailer_boat",
+       "T.boat_buy",
+       "P.laci_boat",
+       "V.boat_spec",
+       "T.boat_stability",
+       "V.boat_anchor_origin",
+       "V.boat_towed",
+       "V.boat_reg_defense",
+       "T.boat_video",
+       "T.hair"
+      ],
+      "T.cement_trailer": [
+       "V.trailer_rings",
+       "T.cement_trailer",
+       "T.anchor",
+       "T.cement",
+       "T.cement_workbench"
+      ],
+      "D.order_claim12": [
+       "D.order_claim12",
+       "TA.moved",
+       "P.claim12",
+       "TA.cover_gas",
+       "TA.theory",
+       "TA.two_items",
+       "TA.cover_boat_use",
+       "TA.cover_tests"
+      ]
+     }
+    },
+    {
+     "part": "19 vars (T.frey_lies...)",
+     "size": 19,
+     "status": "limit cycle, period 2",
+     "ticks": 15,
+     "sub_clusters": [
+      8,
+      8,
+      3
+     ],
+     "sub_members": {
+      "T.frey_lies": [
+       "X.dec23_call",
+       "F.nye_paris",
+       "F.recorder",
+       "X.cell_messages",
+       "T.frey_lies",
+       "F.jan6_admission",
+       "F.maine_calls",
+       "F.police_contact"
+      ],
+      "V.boat_purchase": [
+       "F.motive_closing",
+       "X.frey_met",
+       "F.call_records",
+       "F.advocacy_claim",
+       "V.boat_purchase",
+       "F.nov19_records",
+       "F.wiretap",
+       "F.frey_cell_only"
+      ],
+      "D.order_frey": [
+       "F.recorded_admission",
+       "T.first_holiday",
+       "D.order_frey"
+      ]
+     }
+    },
+    {
+     "part": "16 vars (T.marina_trips...)",
+     "size": 16,
+     "status": "limit cycle, period 2",
+     "ticks": 11,
+     "sub_clusters": [
+      6,
+      5,
+      5
+     ],
+     "sub_members": {
+      "V.truck_sold": [
+       "X.jacket_dry",
+       "G.home",
+       "G.warehouse",
+       "TA.truck_dec24",
+       "V.truck_sold"
+      ],
+      "V.jan_vehicles": [
+       "X.dog_1018",
+       "T.post_actions",
+       "T.april_explain",
+       "T.marina_trips",
+       "V.jan_vehicles",
+       "V.mercedes"
+      ],
+      "X.washer": [
+       "X.washer",
+       "X.marina_receipt",
+       "X.late_fishing",
+       "V.concrete_defense",
+       "X.golf_plan"
+      ]
+     }
+    },
+    {
+     "part": "10 vars (T.cheng...)",
+     "size": 10,
+     "status": "limit cycle, period 2",
+     "ticks": 16,
+     "sub_clusters": [
+      5,
+      3,
+      2
+     ],
+     "sub_members": {
+      "P.feagin": [
+       "G.albany_bulb",
+       "T.clothing",
+       "P.feagin",
+       "X.duct_tape",
+       "G.point_isabel"
+      ],
+      "T.cheng": [
+       "P.cheng_decl",
+       "T.cheng",
+       "P.feagin15"
+      ],
+      "T.finances_def": [
+       "T.finances",
+       "T.finances_def"
+      ]
+     }
+    },
+    {
+     "part": "10 vars (T.defense_ga...)",
+     "size": 10,
+     "status": "limit cycle, period 2",
+     "ticks": 11,
+     "sub_clusters": [
+      5,
+      3,
+      2
+     ],
+     "sub_members": {
+      "D.order_feagin": [
+       "O.no_data",
+       "P.hab2015",
+       "T.verdict",
+       "P.hab2015_ruling",
+       "D.order_feagin"
+      ],
+      "D.order_doubilet": [
+       "P.doubilet_same",
+       "T.defense_ga",
+       "D.order_doubilet"
+      ],
+      "P.jeanty": [
+       "P.jeanty",
+       "P.devore_1984"
+      ]
+     }
+    },
+    {
+     "part": "8 vars (T.burglary_def...)",
+     "size": 8,
+     "status": "limit cycle, period 2",
+     "ticks": 21,
+     "sub_clusters": [
+      3,
+      3,
+      2
+     ],
+     "sub_members": {
+      "D.order_all": [
+       "D.da",
+       "D.order_actual",
+       "D.order_all"
+      ],
+      "O.appeal": [
+       "O.appeal",
+       "P.hab2025",
+       "D.laip"
+      ],
+      "P.burglary": [
+       "P.burglary",
+       "T.burglary_def"
+      ]
+     }
+    },
+    {
+     "part": "7 vars (T.fishing_story...)",
+     "size": 7,
+     "status": "limit cycle, period 2",
+     "ticks": 15,
+     "sub_clusters": [
+      5,
+      2
+     ],
+     "sub_members": {
+      "T.dog_marina": [
+       "G.berkeley_marina",
+       "T.dog_limits",
+       "T.dog_marina",
+       "T.bodies",
+       "T.dog_defense"
+      ],
+      "G.brooks_island": [
+       "G.brooks_island",
+       "T.fishing_story"
+      ]
+     }
+    },
+    {
+     "part": "3 vars (T.devore...)",
+     "size": 3,
+     "status": "limit cycle, period 2",
+     "ticks": 16,
+     "sub_clusters": [
+      3
+     ],
+     "sub_members": {
+      "P.doubilet": [
+       "P.devore_leaf",
+       "P.doubilet",
+       "T.devore"
+      ]
+     }
+    },
+    {
+     "part": "T.boat_search",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "T.boat_search": [
+       "T.boat_search"
+      ]
+     }
+    },
+    {
+     "part": "T.no_forced",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "T.no_forced": [
+       "T.no_forced"
+      ]
+     }
+    },
+    {
+     "part": "V.truck",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "V.truck": [
+       "V.truck"
+      ]
+     }
+    },
+    {
+     "part": "X.home_timing",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "X.home_timing": [
+       "X.home_timing"
+      ]
+     }
+    },
+    {
+     "part": "X.galloway",
+     "size": 1,
+     "status": "fixed point",
+     "ticks": 4,
+     "sub_clusters": [
+      1
+     ],
+     "sub_members": {
+      "X.galloway": [
+       "X.galloway"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "depth2": [
+  {
+   "parent": "24 vars (T.boat_buy...)",
+   "size": 11,
+   "members": [
+    "T.boat_buy",
+    "T.hair",
+    "T.boat_stability",
+    "T.boat_video",
+    "P.laci_boat",
+    "V.boat_spec",
+    "V.boat_anchor_origin",
+    "V.boat_towed",
+    "V.trailer_boat",
+    "V.boat_storage",
+    "V.boat_reg_defense"
+   ],
+   "sub_clusters": [
+    8,
+    3
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "24 vars (T.boat_buy...)",
+   "size": 5,
+   "members": [
+    "T.anchor",
+    "T.cement",
+    "T.cement_trailer",
+    "T.cement_workbench",
+    "V.trailer_rings"
+   ],
+   "sub_clusters": [
+    5
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "24 vars (T.boat_buy...)",
+   "size": 8,
+   "members": [
+    "TA.two_items",
+    "TA.moved",
+    "TA.cover_gas",
+    "TA.cover_tests",
+    "TA.theory",
+    "TA.cover_boat_use",
+    "P.claim12",
+    "D.order_claim12"
+   ],
+   "sub_clusters": [
+    6,
+    2
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "19 vars (T.frey_lies...)",
+   "size": 5,
+   "members": [
+    "T.frey_lies",
+    "F.maine_calls",
+    "F.nye_paris",
+    "X.dec23_call",
+    "X.cell_messages"
+   ],
+   "sub_clusters": [
+    5
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "19 vars (T.frey_lies...)",
+   "size": 3,
+   "members": [
+    "T.first_holiday",
+    "F.recorded_admission",
+    "D.order_frey"
+   ],
+   "sub_clusters": [
+    3
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "19 vars (T.frey_lies...)",
+   "size": 11,
+   "members": [
+    "F.nov19_records",
+    "F.call_records",
+    "F.frey_cell_only",
+    "F.police_contact",
+    "F.recorder",
+    "F.jan6_admission",
+    "F.wiretap",
+    "F.motive_closing",
+    "F.advocacy_claim",
+    "V.boat_purchase",
+    "X.frey_met"
+   ],
+   "sub_clusters": [
+    8,
+    3
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "16 vars (T.marina_trips...)",
+   "size": 6,
+   "members": [
+    "T.marina_trips",
+    "T.post_actions",
+    "T.april_explain",
+    "V.jan_vehicles",
+    "V.mercedes",
+    "X.dog_1018"
+   ],
+   "sub_clusters": [
+    4,
+    2
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "16 vars (T.marina_trips...)",
+   "size": 5,
+   "members": [
+    "V.concrete_defense",
+    "X.golf_plan",
+    "X.marina_receipt",
+    "X.washer",
+    "X.late_fishing"
+   ],
+   "sub_clusters": [
+    5
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "16 vars (T.marina_trips...)",
+   "size": 5,
+   "members": [
+    "V.truck_sold",
+    "TA.truck_dec24",
+    "X.jacket_dry",
+    "G.warehouse",
+    "G.home"
+   ],
+   "sub_clusters": [
+    3,
+    2
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "10 vars (T.cheng...)",
+   "size": 3,
+   "members": [
+    "T.cheng",
+    "P.feagin15",
+    "P.cheng_decl"
+   ],
+   "sub_clusters": [
+    3
+   ],
+   "status": "limit cycle, period 2"
+  },
+  {
+   "parent": "10 vars (T.cheng...)",
+   "size": 5,
+   "members": [
+    "T.clothing",
+    "P.feagin",
+    "X.duct_tape",
+    "G.point_isabel",
+    "G.albany_bulb"
+   ],
+   "sub_clusters": [
+    5
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "10 vars (T.cheng...)",
+   "size": 2,
+   "members": [
+    "T.finances",
+    "T.finances_def"
+   ],
+   "sub_clusters": [
+    2
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "10 vars (T.defense_ga...)",
+   "size": 3,
+   "members": [
+    "T.defense_ga",
+    "P.doubilet_same",
+    "D.order_doubilet"
+   ],
+   "sub_clusters": [
+    3
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "10 vars (T.defense_ga...)",
+   "size": 5,
+   "members": [
+    "T.verdict",
+    "P.hab2015",
+    "P.hab2015_ruling",
+    "D.order_feagin",
+    "O.no_data"
+   ],
+   "sub_clusters": [
+    5
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "10 vars (T.defense_ga...)",
+   "size": 2,
+   "members": [
+    "P.jeanty",
+    "P.devore_1984"
+   ],
+   "sub_clusters": [
+    2
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "8 vars (T.burglary_def...)",
+   "size": 2,
+   "members": [
+    "T.burglary_def",
+    "P.burglary"
+   ],
+   "sub_clusters": [
+    2
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "8 vars (T.burglary_def...)",
+   "size": 3,
+   "members": [
+    "P.hab2025",
+    "D.laip",
+    "O.appeal"
+   ],
+   "sub_clusters": [
+    3
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "8 vars (T.burglary_def...)",
+   "size": 3,
+   "members": [
+    "D.order_all",
+    "D.order_actual",
+    "D.da"
+   ],
+   "sub_clusters": [
+    3
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "7 vars (T.fishing_story...)",
+   "size": 2,
+   "members": [
+    "T.fishing_story",
+    "G.brooks_island"
+   ],
+   "sub_clusters": [
+    2
+   ],
+   "status": "fixed point"
+  },
+  {
+   "parent": "7 vars (T.fishing_story...)",
+   "size": 5,
+   "members": [
+    "T.dog_marina",
+    "T.dog_limits",
+    "T.dog_defense",
+    "T.bodies",
+    "G.berkeley_marina"
+   ],
+   "sub_clusters": [
+    3,
+    2
+   ],
+   "status": "limit cycle, period 2"
+  }
+ ]
+}
