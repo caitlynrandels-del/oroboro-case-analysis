@@ -1,0 +1,4201 @@
+{
+ "topo_edges": [
+  {
+   "a": "G.berkeley_marina",
+   "b": "G.cheng_path",
+   "type": "colocated_topo",
+   "km": 2.23,
+   "note": "structural: anchors 2.23 km apart on the DEM (<= 2.5 km); geometry only, not a drift path"
+  },
+  {
+   "a": "G.laci_recovery",
+   "b": "G.conner_recovery",
+   "type": "colocated_topo",
+   "km": 0.94,
+   "note": "structural: anchors 0.94 km apart on the DEM (<= 2.5 km); geometry only, not a drift path"
+  },
+  {
+   "a": "G.laci_recovery",
+   "b": "G.cheng_path",
+   "type": "colocated_topo",
+   "km": 2.3,
+   "note": "structural: anchors 2.30 km apart on the DEM (<= 2.5 km); geometry only, not a drift path"
+  },
+  {
+   "a": "G.laci_recovery",
+   "b": "G.feagin_origin",
+   "type": "colocated_topo",
+   "km": 1.17,
+   "note": "structural: anchors 1.17 km apart on the DEM (<= 2.5 km); geometry only, not a drift path"
+  },
+  {
+   "a": "G.conner_recovery",
+   "b": "G.feagin_origin",
+   "type": "colocated_topo",
+   "km": 2.11,
+   "note": "structural: anchors 2.11 km apart on the DEM (<= 2.5 km); geometry only, not a drift path"
+  },
+  {
+   "a": "G.cheng_path",
+   "b": "G.feagin_origin",
+   "type": "colocated_topo",
+   "km": 1.19,
+   "note": "structural: anchors 1.19 km apart on the DEM (<= 2.5 km); geometry only, not a drift path"
+  }
+ ],
+ "near_km": 2.5,
+ "cell_km": 1.0,
+ "bands": [
+  "below -3 m",
+  "-3 to -1 m",
+  "-1 to +1 m (shoreline/intertidal)",
+  "+1 to +10 m",
+  "above +10 m"
+ ],
+ "pass1T": {
+  "iters": 40,
+  "status": "limit cycle, period 10 (state repeats; weights within 1e-6)",
+  "period": 10,
+  "gates": {
+   "commit": 17,
+   "buffer": 65,
+   "recycle": 2
+  },
+  "frustrated": [
+   [
+    "T.cheng",
+    "P.feagin15",
+    "support"
+   ],
+   [
+    "T.cement",
+    "T.cement_workbench",
+    "support"
+   ]
+  ],
+  "n_frustrated": 2,
+  "clusters": 25,
+  "top": [
+   "D.da",
+   0.254
+  ],
+  "mesh": [
+   153,
+   163,
+   28
+  ],
+  "inversion_holds": true,
+  "nexus": 85,
+  "archive": 40,
+  "chronicles": 40,
+  "anon": 0,
+  "sponge": {
+   "final_held": 65,
+   "final_fill": 1.3,
+   "max_held": 66
+  },
+  "isolations": 40,
+  "pg": [
+   0,
+   0
+  ],
+  "maxp": 0.0,
+  "contradictions": 27,
+  "edge_types": {
+   "contradict": 27,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "levy_total": 3289.0,
+  "identical_to_pass1": true
+ },
+ "pass2T_warm": {
+  "iters": 17,
+  "status": "limit cycle, period 4 (state repeats; weights within 1e-6)",
+  "period": 4,
+  "gates": {
+   "commit": 15,
+   "buffer": 83,
+   "recycle": 2
+  },
+  "frustrated": [
+   [
+    "T.cheng",
+    "P.feagin15",
+    "support"
+   ],
+   [
+    "T.cement",
+    "T.cement_workbench",
+    "support"
+   ]
+  ],
+  "n_frustrated": 2,
+  "clusters": 25,
+  "top": [
+   "D.da",
+   0.253
+  ],
+  "mesh": [
+   185,
+   195,
+   44
+  ],
+  "inversion_holds": true,
+  "nexus": 101,
+  "archive": 17,
+  "chronicles": 17,
+  "anon": 0,
+  "sponge": {
+   "final_held": 83,
+   "final_fill": 1.66,
+   "max_held": 83
+  },
+  "isolations": 17,
+  "pg": [
+   0,
+   0
+  ],
+  "maxp": 0.0,
+  "contradictions": 27,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "colocated_topo": 6,
+   "contradict": 27,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "levy_total": 1666.0,
+  "rank_vs_pass2": 0.9992078257216588,
+  "gate_changes_vs_pass2": []
+ },
+ "pass2T_cold": {
+  "iters": 25,
+  "status": "limit cycle, period 6 (state repeats; weights within 1e-6)",
+  "period": 6,
+  "gates": {
+   "commit": 18,
+   "buffer": 80,
+   "recycle": 2
+  },
+  "frustrated": [
+   [
+    "T.cheng",
+    "P.feagin15",
+    "support"
+   ],
+   [
+    "T.cement",
+    "T.cement_workbench",
+    "support"
+   ]
+  ],
+  "n_frustrated": 2,
+  "clusters": 25,
+  "top": [
+   "P.claim12",
+   0.333
+  ],
+  "mesh": [
+   185,
+   195,
+   44
+  ],
+  "inversion_holds": true,
+  "nexus": 101,
+  "archive": 25,
+  "chronicles": 25,
+  "anon": 0,
+  "sponge": {
+   "final_held": 80,
+   "final_fill": 1.6,
+   "max_held": 81
+  },
+  "isolations": 25,
+  "pg": [
+   0,
+   0
+  ],
+  "maxp": 0.0,
+  "contradictions": 27,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "colocated_topo": 6,
+   "contradict": 27,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "levy_total": 2456.0,
+  "rank_vs_pass2": 0.9995919102202485,
+  "gate_changes_vs_pass2": []
+ },
+ "cells": {
+  "G.berkeley_marina": [
+   8,
+   1
+  ],
+  "G.brooks_area": [
+   5,
+   4
+  ],
+  "G.laci_recovery": [
+   7,
+   5
+  ],
+  "G.conner_recovery": [
+   7,
+   6
+  ],
+  "G.cheng_path": [
+   7,
+   2
+  ],
+  "G.feagin_origin": [
+   7,
+   3
+  ],
+  "G.warehouse": [
+   11,
+   1
+  ],
+  "G.home": [
+   11,
+   3
+  ]
+ },
+ "L1T_time_warm": {
+  "iters": 12,
+  "status": "limit cycle, period 2 (state repeats; weights within 1e-6)",
+  "period": 2,
+  "gates": {
+   "commit": 14,
+   "buffer": 84,
+   "recycle": 2
+  },
+  "frustrated": [
+   [
+    "T.cheng",
+    "P.feagin15",
+    "support"
+   ],
+   [
+    "T.cement",
+    "T.cement_workbench",
+    "support"
+   ]
+  ],
+  "n_frustrated": 2,
+  "clusters": 10,
+  "top": [
+   "D.da",
+   0.28
+  ],
+  "mesh": [
+   166,
+   223,
+   25
+  ],
+  "inversion_holds": true,
+  "nexus": 101,
+  "archive": 12,
+  "chronicles": 12,
+  "anon": 0,
+  "sponge": {
+   "final_held": 84,
+   "final_fill": 1.68,
+   "max_held": 84
+  },
+  "isolations": 6,
+  "pg": [
+   0,
+   0
+  ],
+  "maxp": 0.0,
+  "contradictions": 27,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "colocated_topo": 6,
+   "contradict": 27,
+   "lattice": 66,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "levy_total": 1176.0,
+  "rank_vs_L1": 0.9436903690369036,
+  "gate_changes_vs_L1": []
+ },
+ "L1T_time_cold": {
+  "iters": 17,
+  "status": "limit cycle, period 2 (state repeats; weights within 1e-6)",
+  "period": 2,
+  "gates": {
+   "commit": 17,
+   "buffer": 81,
+   "recycle": 2
+  },
+  "frustrated": [
+   [
+    "T.cheng",
+    "P.feagin15",
+    "support"
+   ],
+   [
+    "T.cement",
+    "T.cement_workbench",
+    "support"
+   ]
+  ],
+  "n_frustrated": 2,
+  "clusters": 10,
+  "top": [
+   "D.da",
+   0.289
+  ],
+  "mesh": [
+   166,
+   223,
+   25
+  ],
+  "inversion_holds": true,
+  "nexus": 101,
+  "archive": 17,
+  "chronicles": 17,
+  "anon": 0,
+  "sponge": {
+   "final_held": 81,
+   "final_fill": 1.62,
+   "max_held": 82
+  },
+  "isolations": 8,
+  "pg": [
+   0,
+   0
+  ],
+  "maxp": 0.0,
+  "contradictions": 27,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "colocated_topo": 6,
+   "contradict": 27,
+   "lattice": 66,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "levy_total": 1673.0,
+  "rank_vs_L1": 0.9343894389438941,
+  "gate_changes_vs_L1": [
+   [
+    "D.order_feagin",
+    "buffer",
+    "commit"
+   ]
+  ]
+ },
+ "L1T_time": {
+  "targets": {
+   "T.boat_buy": [
+    -3,
+    0,
+    0
+   ],
+   "T.boat_search": [
+    5,
+    4,
+    0
+   ],
+   "T.anchor": [
+    11,
+    1,
+    1
+   ],
+   "T.cement": [
+    11,
+    3,
+    5
+   ],
+   "T.cement_trailer": [
+    11,
+    1,
+    7
+   ],
+   "T.cement_workbench": [
+    11,
+    1,
+    7
+   ],
+   "T.hair": [
+    11,
+    1,
+    5
+   ],
+   "T.frey_lies": [
+    -3,
+    0,
+    1
+   ],
+   "T.first_holiday": [
+    -3,
+    0,
+    0
+   ],
+   "T.fishing_story": [
+    5,
+    4,
+    1
+   ],
+   "T.marina_trips": [
+    8,
+    1,
+    3
+   ],
+   "T.post_actions": [
+    -3,
+    0,
+    3
+   ],
+   "T.april_explain": [
+    -3,
+    0,
+    4
+   ],
+   "T.dog_marina": [
+    8,
+    1,
+    2
+   ],
+   "T.dog_limits": [
+    -3,
+    0,
+    5
+   ],
+   "T.dog_defense": [
+    8,
+    1,
+    2
+   ],
+   "T.cheng": [
+    7,
+    5,
+    5
+   ],
+   "T.bodies": [
+    7,
+    5,
+    4
+   ],
+   "T.devore": [
+    7,
+    6,
+    1
+   ],
+   "T.defense_ga": [
+    -3,
+    0,
+    1
+   ],
+   "T.burglary_def": [
+    11,
+    3,
+    5
+   ],
+   "T.no_forced": [
+    11,
+    3,
+    5
+   ],
+   "T.clothing": [
+    7,
+    5,
+    5
+   ],
+   "T.boat_stability": [
+    -3,
+    0,
+    5
+   ],
+   "T.boat_video": [
+    -3,
+    0,
+    5
+   ],
+   "T.finances": [
+    -3,
+    0,
+    5
+   ],
+   "T.finances_def": [
+    -3,
+    0,
+    5
+   ],
+   "T.verdict": [
+    -3,
+    0,
+    5
+   ],
+   "F.nov19_records": [
+    -3,
+    1,
+    0
+   ],
+   "F.call_records": [
+    -3,
+    1,
+    5
+   ],
+   "F.frey_cell_only": [
+    -3,
+    1,
+    5
+   ],
+   "F.police_contact": [
+    -3,
+    1,
+    2
+   ],
+   "F.recorder": [
+    -3,
+    1,
+    5
+   ],
+   "F.maine_calls": [
+    -3,
+    1,
+    1
+   ],
+   "F.nye_paris": [
+    -3,
+    1,
+    2
+   ],
+   "F.jan6_admission": [
+    -3,
+    1,
+    3
+   ],
+   "F.recorded_admission": [
+    -3,
+    1,
+    7
+   ],
+   "F.wiretap": [
+    -3,
+    1,
+    3
+   ],
+   "F.motive_closing": [
+    -3,
+    1,
+    5
+   ],
+   "F.advocacy_claim": [
+    -3,
+    1,
+    6
+   ],
+   "D.order_frey": [
+    -3,
+    5,
+    7
+   ],
+   "P.hab2015": [
+    -3,
+    4,
+    6
+   ],
+   "P.hab2015_ruling": [
+    -3,
+    4,
+    6
+   ],
+   "P.jeanty": [
+    -3,
+    4,
+    6
+   ],
+   "P.devore_1984": [
+    -3,
+    4,
+    1
+   ],
+   "P.doubilet": [
+    -3,
+    4,
+    7
+   ],
+   "P.doubilet_same": [
+    -3,
+    4,
+    7
+   ],
+   "P.devore_leaf": [
+    -3,
+    4,
+    7
+   ],
+   "P.feagin": [
+    7,
+    5,
+    7
+   ],
+   "P.feagin15": [
+    7,
+    5,
+    6
+   ],
+   "P.cheng_decl": [
+    7,
+    2,
+    6
+   ],
+   "P.laci_boat": [
+    -3,
+    4,
+    7
+   ],
+   "P.burglary": [
+    -3,
+    4,
+    6
+   ],
+   "P.hab2025": [
+    -3,
+    4,
+    7
+   ],
+   "D.order_all": [
+    -3,
+    5,
+    7
+   ],
+   "D.order_doubilet": [
+    -3,
+    5,
+    7
+   ],
+   "D.order_feagin": [
+    7,
+    3,
+    7
+   ],
+   "D.order_actual": [
+    -3,
+    5,
+    7
+   ],
+   "D.laip": [
+    -3,
+    6,
+    7
+   ],
+   "D.da": [
+    -3,
+    6,
+    7
+   ],
+   "O.appeal": [
+    -3,
+    7,
+    7
+   ],
+   "O.no_data": [
+    -3,
+    7,
+    7
+   ],
+   "V.boat_spec": [
+    -3,
+    2,
+    5
+   ],
+   "V.boat_purchase": [
+    -3,
+    2,
+    0
+   ],
+   "V.boat_anchor_origin": [
+    -3,
+    2,
+    0
+   ],
+   "V.boat_towed": [
+    8,
+    1,
+    7
+   ],
+   "V.trailer_boat": [
+    11,
+    1,
+    5
+   ],
+   "V.boat_storage": [
+    11,
+    1,
+    1
+   ],
+   "V.boat_reg_defense": [
+    -3,
+    2,
+    6
+   ],
+   "V.trailer_rings": [
+    11,
+    1,
+    5
+   ],
+   "V.concrete_defense": [
+    11,
+    1,
+    6
+   ],
+   "V.truck": [
+    -3,
+    2,
+    1
+   ],
+   "V.jan_vehicles": [
+    8,
+    1,
+    3
+   ],
+   "V.mercedes": [
+    -3,
+    2,
+    4
+   ],
+   "V.truck_sold": [
+    -3,
+    2,
+    5
+   ],
+   "TA.truck_dec24": [
+    -3,
+    3,
+    1
+   ],
+   "TA.two_items": [
+    -3,
+    3,
+    1
+   ],
+   "TA.moved": [
+    11,
+    3,
+    2
+   ],
+   "TA.cover_gas": [
+    11,
+    3,
+    2
+   ],
+   "TA.cover_tests": [
+    -3,
+    3,
+    2
+   ],
+   "TA.theory": [
+    11,
+    1,
+    5
+   ],
+   "TA.cover_boat_use": [
+    -3,
+    3,
+    7
+   ],
+   "P.claim12": [
+    -3,
+    4,
+    7
+   ],
+   "D.order_claim12": [
+    -3,
+    5,
+    7
+   ],
+   "G.berkeley_marina": [
+    8,
+    1,
+    -1
+   ],
+   "G.brooks_area": [
+    5,
+    4,
+    -1
+   ],
+   "G.laci_recovery": [
+    7,
+    5,
+    -1
+   ],
+   "G.conner_recovery": [
+    7,
+    6,
+    -1
+   ],
+   "G.cheng_path": [
+    7,
+    2,
+    -1
+   ],
+   "G.feagin_origin": [
+    7,
+    3,
+    -1
+   ],
+   "G.warehouse": [
+    11,
+    1,
+    -1
+   ],
+   "G.home": [
+    11,
+    3,
+    -1
+   ],
+   "TL.w1_nov19_dec9": [
+    -4,
+    0,
+    0
+   ],
+   "TL.w2_dec20_24": [
+    -4,
+    0,
+    1
+   ],
+   "TL.w3_dec26_31": [
+    -4,
+    0,
+    2
+   ],
+   "TL.w4_jan2003": [
+    -4,
+    0,
+    3
+   ],
+   "TL.w5_apr2003": [
+    -4,
+    0,
+    4
+   ],
+   "TL.w6_trial2004": [
+    -4,
+    0,
+    5
+   ],
+   "TL.w7_2015_2020": [
+    -4,
+    0,
+    6
+   ],
+   "TL.w8_2025_2026": [
+    -4,
+    0,
+    7
+   ]
+  },
+  "basis": {
+   "T.boat_buy": "non-spatial: document band, y = domain (trial); z = window 0",
+   "T.boat_search": "x,y from G.brooks_area; z = window 0",
+   "T.anchor": "x,y from G.warehouse; z = window 1",
+   "T.cement": "x,y from G.home; z = window 5",
+   "T.cement_trailer": "x,y from G.warehouse; z = window 7",
+   "T.cement_workbench": "x,y from G.warehouse; z = window 7",
+   "T.hair": "x,y from G.warehouse; z = window 5",
+   "T.frey_lies": "non-spatial: document band, y = domain (trial); z = window 1",
+   "T.first_holiday": "non-spatial: document band, y = domain (trial); z = window 0",
+   "T.fishing_story": "x,y from G.brooks_area; z = window 1",
+   "T.marina_trips": "x,y from G.berkeley_marina; z = window 3",
+   "T.post_actions": "non-spatial: document band, y = domain (trial); z = window 3",
+   "T.april_explain": "non-spatial: document band, y = domain (trial); z = window 4",
+   "T.dog_marina": "x,y from G.berkeley_marina; z = window 2",
+   "T.dog_limits": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.dog_defense": "x,y from G.berkeley_marina; z = window 2",
+   "T.cheng": "x,y from G.laci_recovery; z = window 5",
+   "T.bodies": "x,y from G.laci_recovery; z = window 4",
+   "T.devore": "x,y from G.conner_recovery; z = window 1",
+   "T.defense_ga": "non-spatial: document band, y = domain (trial); z = window 1",
+   "T.burglary_def": "x,y from G.home; z = window 5",
+   "T.no_forced": "x,y from G.home; z = window 5",
+   "T.clothing": "x,y from G.laci_recovery; z = window 5",
+   "T.boat_stability": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.boat_video": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.finances": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.finances_def": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.verdict": "non-spatial: document band, y = domain (trial); z = window 5",
+   "F.nov19_records": "non-spatial: document band, y = domain (phone); z = window 0",
+   "F.call_records": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.frey_cell_only": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.police_contact": "non-spatial: document band, y = domain (phone); z = window 2",
+   "F.recorder": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.maine_calls": "non-spatial: document band, y = domain (phone); z = window 1",
+   "F.nye_paris": "non-spatial: document band, y = domain (phone); z = window 2",
+   "F.jan6_admission": "non-spatial: document band, y = domain (phone); z = window 3",
+   "F.recorded_admission": "non-spatial: document band, y = domain (phone); z = window 7",
+   "F.wiretap": "non-spatial: document band, y = domain (phone); z = window 3",
+   "F.motive_closing": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.advocacy_claim": "non-spatial: document band, y = domain (phone); z = window 6",
+   "D.order_frey": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "P.hab2015": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.hab2015_ruling": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.jeanty": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.devore_1984": "non-spatial: document band, y = domain (claim); z = window 1",
+   "P.doubilet": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.doubilet_same": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.devore_leaf": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.feagin": "x,y from G.laci_recovery; z = window 7",
+   "P.feagin15": "x,y from G.laci_recovery; z = window 6",
+   "P.cheng_decl": "x,y from G.cheng_path; z = window 6",
+   "P.laci_boat": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.burglary": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.hab2025": "non-spatial: document band, y = domain (claim); z = window 7",
+   "D.order_all": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "D.order_doubilet": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "D.order_feagin": "x,y from G.feagin_origin; z = window 7",
+   "D.order_actual": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "D.laip": "non-spatial: document band, y = domain (party); z = window 7",
+   "D.da": "non-spatial: document band, y = domain (party); z = window 7",
+   "O.appeal": "non-spatial: document band, y = domain (open); z = window 7",
+   "O.no_data": "non-spatial: document band, y = domain (open); z = window 7",
+   "V.boat_spec": "non-spatial: document band, y = domain (vehicle); z = window 5",
+   "V.boat_purchase": "non-spatial: document band, y = domain (vehicle); z = window 0",
+   "V.boat_anchor_origin": "non-spatial: document band, y = domain (vehicle); z = window 0",
+   "V.boat_towed": "x,y from G.berkeley_marina; z = window 7",
+   "V.trailer_boat": "x,y from G.warehouse; z = window 5",
+   "V.boat_storage": "x,y from G.warehouse; z = window 1",
+   "V.boat_reg_defense": "non-spatial: document band, y = domain (vehicle); z = window 6",
+   "V.trailer_rings": "x,y from G.warehouse; z = window 5",
+   "V.concrete_defense": "x,y from G.warehouse; z = window 6",
+   "V.truck": "non-spatial: document band, y = domain (vehicle); z = window 1",
+   "V.jan_vehicles": "x,y from G.berkeley_marina; z = window 3",
+   "V.mercedes": "non-spatial: document band, y = domain (vehicle); z = window 4",
+   "V.truck_sold": "non-spatial: document band, y = domain (vehicle); z = window 5",
+   "TA.truck_dec24": "non-spatial: document band, y = domain (tarp); z = window 1",
+   "TA.two_items": "non-spatial: document band, y = domain (tarp); z = window 1",
+   "TA.moved": "x,y from G.home; z = window 2",
+   "TA.cover_gas": "x,y from G.home; z = window 2",
+   "TA.cover_tests": "non-spatial: document band, y = domain (tarp); z = window 2",
+   "TA.theory": "x,y from G.warehouse; z = window 5",
+   "TA.cover_boat_use": "non-spatial: document band, y = domain (tarp); z = window 7",
+   "P.claim12": "non-spatial: document band, y = domain (claim); z = window 7",
+   "D.order_claim12": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "G.berkeley_marina": "map anchor on the z=-1 map floor",
+   "G.brooks_area": "map anchor on the z=-1 map floor",
+   "G.laci_recovery": "map anchor on the z=-1 map floor",
+   "G.conner_recovery": "map anchor on the z=-1 map floor",
+   "G.cheng_path": "map anchor on the z=-1 map floor",
+   "G.feagin_origin": "map anchor on the z=-1 map floor",
+   "G.warehouse": "map anchor on the z=-1 map floor",
+   "G.home": "map anchor on the z=-1 map floor",
+   "TL.w1_nov19_dec9": "time spine",
+   "TL.w2_dec20_24": "time spine",
+   "TL.w3_dec26_31": "time spine",
+   "TL.w4_jan2003": "time spine",
+   "TL.w5_apr2003": "time spine",
+   "TL.w6_trial2004": "time spine",
+   "TL.w7_2015_2020": "time spine",
+   "TL.w8_2025_2026": "time spine"
+  },
+  "pos": {
+   "D.da": [
+    -4,
+    6,
+    7
+   ],
+   "D.laip": [
+    -3,
+    6,
+    7
+   ],
+   "D.order_actual": [
+    -3,
+    5,
+    7
+   ],
+   "D.order_all": [
+    -5,
+    5,
+    7
+   ],
+   "D.order_claim12": [
+    -4,
+    4,
+    7
+   ],
+   "D.order_doubilet": [
+    -3,
+    3,
+    7
+   ],
+   "D.order_feagin": [
+    7,
+    3,
+    7
+   ],
+   "D.order_frey": [
+    -3,
+    7,
+    7
+   ],
+   "F.advocacy_claim": [
+    -3,
+    1,
+    6
+   ],
+   "F.call_records": [
+    -3,
+    1,
+    5
+   ],
+   "F.frey_cell_only": [
+    -5,
+    1,
+    5
+   ],
+   "F.jan6_admission": [
+    -3,
+    1,
+    3
+   ],
+   "F.maine_calls": [
+    -3,
+    1,
+    1
+   ],
+   "F.motive_closing": [
+    -4,
+    0,
+    5
+   ],
+   "F.nov19_records": [
+    -4,
+    1,
+    0
+   ],
+   "F.nye_paris": [
+    -4,
+    1,
+    2
+   ],
+   "F.police_contact": [
+    -3,
+    0,
+    2
+   ],
+   "F.recorded_admission": [
+    -3,
+    1,
+    7
+   ],
+   "F.recorder": [
+    -4,
+    2,
+    5
+   ],
+   "F.wiretap": [
+    -5,
+    1,
+    3
+   ],
+   "O.appeal": [
+    -4,
+    7,
+    7
+   ],
+   "O.no_data": [
+    -5,
+    7,
+    7
+   ],
+   "P.burglary": [
+    -4,
+    4,
+    6
+   ],
+   "P.cheng_decl": [
+    6,
+    2,
+    6
+   ],
+   "P.claim12": [
+    -3,
+    4,
+    7
+   ],
+   "P.devore_1984": [
+    -3,
+    4,
+    1
+   ],
+   "P.devore_leaf": [
+    -5,
+    4,
+    7
+   ],
+   "P.doubilet": [
+    -4,
+    3,
+    7
+   ],
+   "P.doubilet_same": [
+    -2,
+    4,
+    7
+   ],
+   "P.feagin": [
+    6,
+    5,
+    7
+   ],
+   "P.feagin15": [
+    7,
+    5,
+    6
+   ],
+   "P.hab2015": [
+    -3,
+    4,
+    6
+   ],
+   "P.hab2015_ruling": [
+    -5,
+    4,
+    6
+   ],
+   "P.hab2025": [
+    -4,
+    5,
+    7
+   ],
+   "P.jeanty": [
+    -3,
+    3,
+    6
+   ],
+   "P.laci_boat": [
+    -3,
+    2,
+    7
+   ],
+   "T.anchor": [
+    11,
+    1,
+    1
+   ],
+   "T.april_explain": [
+    -4,
+    0,
+    4
+   ],
+   "T.boat_buy": [
+    -3,
+    0,
+    0
+   ],
+   "T.boat_search": [
+    5,
+    4,
+    0
+   ],
+   "T.boat_stability": [
+    -3,
+    0,
+    5
+   ],
+   "T.boat_video": [
+    -3,
+    -1,
+    5
+   ],
+   "T.bodies": [
+    6,
+    5,
+    4
+   ],
+   "T.burglary_def": [
+    10,
+    3,
+    5
+   ],
+   "T.cement": [
+    11,
+    3,
+    5
+   ],
+   "T.cement_trailer": [
+    11,
+    1,
+    7
+   ],
+   "T.cement_workbench": [
+    10,
+    1,
+    7
+   ],
+   "T.cheng": [
+    7,
+    5,
+    5
+   ],
+   "T.clothing": [
+    5,
+    5,
+    5
+   ],
+   "T.defense_ga": [
+    -3,
+    0,
+    1
+   ],
+   "T.devore": [
+    6,
+    6,
+    1
+   ],
+   "T.dog_defense": [
+    7,
+    1,
+    2
+   ],
+   "T.dog_limits": [
+    -2,
+    0,
+    5
+   ],
+   "T.dog_marina": [
+    8,
+    1,
+    2
+   ],
+   "T.finances": [
+    -5,
+    0,
+    5
+   ],
+   "T.finances_def": [
+    -3,
+    0,
+    4
+   ],
+   "T.first_holiday": [
+    -5,
+    0,
+    0
+   ],
+   "T.fishing_story": [
+    4,
+    4,
+    1
+   ],
+   "T.frey_lies": [
+    -4,
+    0,
+    1
+   ],
+   "T.hair": [
+    11,
+    1,
+    5
+   ],
+   "T.marina_trips": [
+    7,
+    1,
+    3
+   ],
+   "T.no_forced": [
+    9,
+    3,
+    5
+   ],
+   "T.post_actions": [
+    -4,
+    0,
+    3
+   ],
+   "T.verdict": [
+    -3,
+    0,
+    6
+   ],
+   "TA.cover_boat_use": [
+    -5,
+    3,
+    7
+   ],
+   "TA.cover_gas": [
+    10,
+    3,
+    2
+   ],
+   "TA.cover_tests": [
+    -3,
+    3,
+    2
+   ],
+   "TA.moved": [
+    11,
+    2,
+    2
+   ],
+   "TA.theory": [
+    9,
+    1,
+    5
+   ],
+   "TA.truck_dec24": [
+    -3,
+    3,
+    1
+   ],
+   "TA.two_items": [
+    -4,
+    3,
+    1
+   ],
+   "TL.w1_nov19_dec9": [
+    -4,
+    -1,
+    0
+   ],
+   "TL.w2_dec20_24": [
+    -6,
+    0,
+    1
+   ],
+   "TL.w3_dec26_31": [
+    -5,
+    0,
+    2
+   ],
+   "TL.w4_jan2003": [
+    -6,
+    0,
+    3
+   ],
+   "TL.w5_apr2003": [
+    -5,
+    0,
+    4
+   ],
+   "TL.w6_trial2004": [
+    -6,
+    0,
+    5
+   ],
+   "TL.w7_2015_2020": [
+    -5,
+    0,
+    6
+   ],
+   "TL.w8_2025_2026": [
+    -4,
+    0,
+    7
+   ],
+   "V.boat_anchor_origin": [
+    -3,
+    2,
+    0
+   ],
+   "V.boat_purchase": [
+    -5,
+    2,
+    0
+   ],
+   "V.boat_reg_defense": [
+    -4,
+    2,
+    6
+   ],
+   "V.boat_spec": [
+    -3,
+    3,
+    5
+   ],
+   "V.boat_storage": [
+    9,
+    1,
+    1
+   ],
+   "V.boat_towed": [
+    7,
+    1,
+    7
+   ],
+   "V.concrete_defense": [
+    11,
+    1,
+    6
+   ],
+   "V.jan_vehicles": [
+    8,
+    0,
+    3
+   ],
+   "V.mercedes": [
+    -3,
+    2,
+    4
+   ],
+   "V.trailer_boat": [
+    10,
+    0,
+    5
+   ],
+   "V.trailer_rings": [
+    10,
+    2,
+    5
+   ],
+   "V.truck": [
+    -4,
+    2,
+    1
+   ],
+   "V.truck_sold": [
+    -2,
+    2,
+    5
+   ],
+   "G.berkeley_marina": [
+    7,
+    1,
+    -1
+   ],
+   "G.brooks_area": [
+    4,
+    4,
+    -1
+   ],
+   "G.cheng_path": [
+    6,
+    2,
+    -1
+   ],
+   "G.conner_recovery": [
+    6,
+    6,
+    -1
+   ],
+   "G.feagin_origin": [
+    7,
+    3,
+    -1
+   ],
+   "G.home": [
+    11,
+    3,
+    -1
+   ],
+   "G.laci_recovery": [
+    7,
+    5,
+    -1
+   ],
+   "G.warehouse": [
+    11,
+    1,
+    -1
+   ]
+  },
+  "lattice_edges": [
+   {
+    "a": "D.da",
+    "b": "D.laip",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.da",
+    "b": "O.appeal",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.laip",
+    "b": "D.order_frey",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_actual",
+    "b": "D.laip",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_all",
+    "b": "P.hab2025",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_claim12",
+    "b": "P.claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_claim12",
+    "b": "P.hab2025",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_doubilet",
+    "b": "P.claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.advocacy_claim",
+    "b": "F.recorded_admission",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.call_records",
+    "b": "F.advocacy_claim",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.motive_closing",
+    "b": "T.boat_stability",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.recorded_admission",
+    "b": "P.laci_boat",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.recorder",
+    "b": "V.boat_reg_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "O.appeal",
+    "b": "D.order_frey",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "O.no_data",
+    "b": "O.appeal",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.burglary",
+    "b": "P.hab2015",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.burglary",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.claim12",
+    "b": "P.doubilet_same",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.claim12",
+    "b": "D.order_actual",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.devore_leaf",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.devore_leaf",
+    "b": "D.order_all",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.doubilet",
+    "b": "D.order_doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.doubilet",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015",
+    "b": "P.claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015_ruling",
+    "b": "P.burglary",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015_ruling",
+    "b": "P.devore_leaf",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2025",
+    "b": "D.order_actual",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2025",
+    "b": "D.da",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.jeanty",
+    "b": "P.hab2015",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.jeanty",
+    "b": "D.order_doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.laci_boat",
+    "b": "D.order_doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.april_explain",
+    "b": "T.finances_def",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.april_explain",
+    "b": "F.motive_closing",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_buy",
+    "b": "T.defense_ga",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_stability",
+    "b": "T.dog_limits",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_stability",
+    "b": "F.call_records",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_stability",
+    "b": "T.verdict",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_video",
+    "b": "T.boat_stability",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.burglary_def",
+    "b": "T.cement",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.cement_workbench",
+    "b": "T.cement_trailer",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.cheng",
+    "b": "P.feagin15",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.defense_ga",
+    "b": "F.maine_calls",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.defense_ga",
+    "b": "F.police_contact",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.dog_defense",
+    "b": "T.dog_marina",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.dog_defense",
+    "b": "T.marina_trips",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances",
+    "b": "F.motive_closing",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances",
+    "b": "F.frey_cell_only",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances",
+    "b": "TL.w7_2015_2020",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances_def",
+    "b": "T.boat_stability",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.frey_lies",
+    "b": "T.defense_ga",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.hair",
+    "b": "V.concrete_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.no_forced",
+    "b": "T.burglary_def",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.post_actions",
+    "b": "T.april_explain",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.verdict",
+    "b": "F.advocacy_claim",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.cover_boat_use",
+    "b": "P.doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.cover_boat_use",
+    "b": "P.devore_leaf",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.truck_dec24",
+    "b": "P.devore_1984",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.truck_dec24",
+    "b": "TA.cover_tests",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.two_items",
+    "b": "TA.truck_dec24",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TL.w5_apr2003",
+    "b": "T.april_explain",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TL.w5_apr2003",
+    "b": "T.finances",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TL.w6_trial2004",
+    "b": "T.finances",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.boat_spec",
+    "b": "P.jeanty",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.concrete_defense",
+    "b": "T.cement_trailer",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.trailer_rings",
+    "b": "T.burglary_def",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.truck",
+    "b": "TA.two_items",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   }
+  ],
+  "n_bonds": 66,
+  "displaced": 68,
+  "mean_disp": 0.95,
+  "max_disp": 2,
+  "loops_n": 331,
+  "loops_frustrated": 4,
+  "loop_classes": {
+   "pure_claim": [
+    17,
+    2
+   ],
+   "mixed": [
+    301,
+    2
+   ],
+   "pure_lattice": [
+    13,
+    0
+   ]
+  },
+  "frustrated_loops": [
+   {
+    "len": 2,
+    "nodes": [
+     "T.cheng",
+     "P.feagin15"
+    ],
+    "kinds": [
+     "contradict",
+     "support"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 6,
+    "nodes": [
+     "D.order_all",
+     "T.cement_trailer",
+     "T.cement_workbench",
+     "T.cement",
+     "T.burglary_def",
+     "P.burglary"
+    ],
+    "kinds": [
+     "support",
+     "contradict",
+     "support",
+     "lattice",
+     "support",
+     "contradict"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 3,
+    "nodes": [
+     "T.cement_workbench",
+     "T.cement",
+     "T.cement_trailer"
+    ],
+    "kinds": [
+     "support",
+     "support",
+     "contradict"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 6,
+    "nodes": [
+     "T.cement_workbench",
+     "T.cement",
+     "T.burglary_def",
+     "V.trailer_rings",
+     "V.concrete_defense",
+     "T.cement_trailer"
+    ],
+    "kinds": [
+     "support",
+     "lattice",
+     "lattice",
+     "contradict",
+     "lattice",
+     "contradict"
+    ],
+    "frustrated": true
+   }
+  ],
+  "fi_ub": 2,
+  "clusters_n": 25,
+  "clusters_sizes": [
+   75,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "geometry": {
+   "contradict": {
+    "n": 27,
+    "adjacent": 10,
+    "same_layer": 15,
+    "same_column": 2,
+    "mean_manhattan": 4.925925925925926
+   },
+   "support": {
+    "n": 40,
+    "adjacent": 1,
+    "same_layer": 11,
+    "same_column": 1,
+    "mean_manhattan": 7.4
+   },
+   "same_lever": {
+    "n": 36,
+    "adjacent": 1,
+    "same_layer": 12,
+    "same_column": 2,
+    "mean_manhattan": 7.944444444444445
+   },
+   "provenance": {
+    "n": 15,
+    "adjacent": 1,
+    "same_layer": 13,
+    "same_column": 0,
+    "mean_manhattan": 5.133333333333334
+   }
+  },
+  "charges": {
+   "D.order_all": 1,
+   "T.boat_search": 1,
+   "T.fishing_story": 1,
+   "T.clothing": 1,
+   "F.nov19_records": 1,
+   "F.wiretap": 1,
+   "V.boat_purchase": 1,
+   "V.boat_anchor_origin": 1,
+   "V.boat_towed": 1,
+   "V.boat_storage": 1,
+   "V.mercedes": 1,
+   "V.truck_sold": 1,
+   "G.berkeley_marina": 1,
+   "G.brooks_area": 1,
+   "G.laci_recovery": 1,
+   "G.conner_recovery": 1,
+   "G.cheng_path": 1,
+   "G.feagin_origin": 1,
+   "G.warehouse": 1,
+   "G.home": 1,
+   "TL.w1_nov19_dec9": 1,
+   "TL.w2_dec20_24": 1,
+   "TL.w3_dec26_31": 1,
+   "TL.w4_jan2003": 1,
+   "TL.w8_2025_2026": 1,
+   "P.burglary": -1,
+   "P.hab2025": -1,
+   "D.laip": -1,
+   "P.devore_leaf": -1,
+   "P.hab2015": 1,
+   "D.order_claim12": 1,
+   "P.hab2015_ruling": 1,
+   "D.order_actual": 1,
+   "D.da": 1,
+   "T.hair": 1,
+   "T.cement_trailer": 1,
+   "T.frey_lies": 1,
+   "D.order_frey": 1,
+   "D.order_doubilet": 1,
+   "TA.cover_boat_use": 1,
+   "V.trailer_boat": 1,
+   "T.burglary_def": -1,
+   "P.claim12": -1,
+   "P.jeanty": -1,
+   "P.doubilet": -1,
+   "P.feagin15": -1,
+   "O.appeal": -1,
+   "V.concrete_defense": -1,
+   "T.cement_workbench": -1,
+   "T.defense_ga": -1,
+   "F.advocacy_claim": -1,
+   "P.laci_boat": -1,
+   "TA.cover_tests": -1,
+   "T.no_forced": 1,
+   "T.cement": 1,
+   "V.trailer_rings": 1,
+   "P.doubilet_same": 1,
+   "T.devore": 1,
+   "V.boat_spec": 1,
+   "D.order_feagin": 1,
+   "T.cheng": 1,
+   "O.no_data": 1,
+   "F.nye_paris": 1,
+   "F.maine_calls": 1,
+   "F.jan6_admission": 1,
+   "T.boat_buy": 1,
+   "F.police_contact": 1,
+   "F.recorded_admission": 1,
+   "T.first_holiday": 1,
+   "F.call_records": 1,
+   "T.verdict": 1,
+   "TA.truck_dec24": 1,
+   "TA.theory": 1,
+   "P.devore_1984": -1,
+   "P.feagin": -1,
+   "P.cheng_decl": -1,
+   "V.boat_reg_defense": -1,
+   "T.boat_stability": -1,
+   "TA.two_items": -1,
+   "T.anchor": 1,
+   "T.bodies": 1,
+   "F.recorder": 1,
+   "T.boat_video": 1,
+   "F.motive_closing": 1,
+   "T.dog_limits": 1,
+   "T.finances_def": 1,
+   "TA.moved": 1,
+   "V.truck": 1,
+   "TA.cover_gas": 1,
+   "T.april_explain": -1,
+   "T.finances": -1,
+   "T.dog_marina": 1,
+   "T.post_actions": 1,
+   "TL.w5_apr2003": 1,
+   "F.frey_cell_only": 1,
+   "TL.w7_2015_2020": 1,
+   "TL.w6_trial2004": 1,
+   "T.dog_defense": -1,
+   "T.marina_trips": 1,
+   "V.jan_vehicles": 1
+  }
+ },
+ "L3D_depth_warm": {
+  "iters": 12,
+  "status": "limit cycle, period 2 (state repeats; weights within 1e-6)",
+  "period": 2,
+  "gates": {
+   "commit": 14,
+   "buffer": 84,
+   "recycle": 2
+  },
+  "frustrated": [
+   [
+    "T.cheng",
+    "P.feagin15",
+    "support"
+   ],
+   [
+    "T.cement",
+    "T.cement_workbench",
+    "support"
+   ]
+  ],
+  "n_frustrated": 2,
+  "clusters": 8,
+  "top": [
+   "P.feagin",
+   0.259
+  ],
+  "mesh": [
+   159,
+   227,
+   18
+  ],
+  "inversion_holds": true,
+  "nexus": 101,
+  "archive": 12,
+  "chronicles": 12,
+  "anon": 0,
+  "sponge": {
+   "final_held": 84,
+   "final_fill": 1.68,
+   "max_held": 84
+  },
+  "isolations": 0,
+  "pg": [
+   0,
+   0
+  ],
+  "maxp": 0.0,
+  "contradictions": 27,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "colocated_topo": 6,
+   "contradict": 27,
+   "lattice": 84,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "levy_total": 1176.0,
+  "rank_vs_L1": 0.9248244824482448,
+  "gate_changes_vs_L1": []
+ },
+ "L3D_depth_cold": {
+  "iters": 17,
+  "status": "limit cycle, period 2 (state repeats; weights within 1e-6)",
+  "period": 2,
+  "gates": {
+   "commit": 17,
+   "buffer": 81,
+   "recycle": 2
+  },
+  "frustrated": [
+   [
+    "T.cheng",
+    "P.feagin15",
+    "support"
+   ],
+   [
+    "T.cement",
+    "T.cement_workbench",
+    "support"
+   ]
+  ],
+  "n_frustrated": 2,
+  "clusters": 8,
+  "top": [
+   "P.feagin",
+   0.254
+  ],
+  "mesh": [
+   159,
+   227,
+   18
+  ],
+  "inversion_holds": true,
+  "nexus": 101,
+  "archive": 17,
+  "chronicles": 17,
+  "anon": 0,
+  "sponge": {
+   "final_held": 81,
+   "final_fill": 1.62,
+   "max_held": 82
+  },
+  "isolations": 1,
+  "pg": [
+   0,
+   0
+  ],
+  "maxp": 0.0,
+  "contradictions": 27,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "colocated_topo": 6,
+   "contradict": 27,
+   "lattice": 84,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "levy_total": 1673.0,
+  "rank_vs_L1": 0.9278607860786078,
+  "gate_changes_vs_L1": [
+   [
+    "D.order_feagin",
+    "buffer",
+    "commit"
+   ]
+  ]
+ },
+ "L3D_depth": {
+  "targets": {
+   "T.boat_buy": [
+    -3,
+    0,
+    0
+   ],
+   "T.boat_search": [
+    5,
+    4,
+    4
+   ],
+   "T.anchor": [
+    11,
+    1,
+    3
+   ],
+   "T.cement": [
+    11,
+    3,
+    3
+   ],
+   "T.cement_trailer": [
+    11,
+    1,
+    3
+   ],
+   "T.cement_workbench": [
+    11,
+    1,
+    3
+   ],
+   "T.hair": [
+    11,
+    1,
+    3
+   ],
+   "T.frey_lies": [
+    -3,
+    0,
+    1
+   ],
+   "T.first_holiday": [
+    -3,
+    0,
+    0
+   ],
+   "T.fishing_story": [
+    5,
+    4,
+    4
+   ],
+   "T.marina_trips": [
+    8,
+    1,
+    3
+   ],
+   "T.post_actions": [
+    -3,
+    0,
+    3
+   ],
+   "T.april_explain": [
+    -3,
+    0,
+    4
+   ],
+   "T.dog_marina": [
+    8,
+    1,
+    3
+   ],
+   "T.dog_limits": [
+    -3,
+    0,
+    5
+   ],
+   "T.dog_defense": [
+    8,
+    1,
+    3
+   ],
+   "T.cheng": [
+    7,
+    5,
+    3
+   ],
+   "T.bodies": [
+    7,
+    5,
+    3
+   ],
+   "T.devore": [
+    7,
+    6,
+    3
+   ],
+   "T.defense_ga": [
+    -3,
+    0,
+    1
+   ],
+   "T.burglary_def": [
+    11,
+    3,
+    3
+   ],
+   "T.no_forced": [
+    11,
+    3,
+    3
+   ],
+   "T.clothing": [
+    7,
+    5,
+    3
+   ],
+   "T.boat_stability": [
+    -3,
+    0,
+    5
+   ],
+   "T.boat_video": [
+    -3,
+    0,
+    5
+   ],
+   "T.finances": [
+    -3,
+    0,
+    5
+   ],
+   "T.finances_def": [
+    -3,
+    0,
+    5
+   ],
+   "T.verdict": [
+    -3,
+    0,
+    5
+   ],
+   "F.nov19_records": [
+    -3,
+    1,
+    0
+   ],
+   "F.call_records": [
+    -3,
+    1,
+    5
+   ],
+   "F.frey_cell_only": [
+    -3,
+    1,
+    5
+   ],
+   "F.police_contact": [
+    -3,
+    1,
+    2
+   ],
+   "F.recorder": [
+    -3,
+    1,
+    5
+   ],
+   "F.maine_calls": [
+    -3,
+    1,
+    1
+   ],
+   "F.nye_paris": [
+    -3,
+    1,
+    2
+   ],
+   "F.jan6_admission": [
+    -3,
+    1,
+    3
+   ],
+   "F.recorded_admission": [
+    -3,
+    1,
+    7
+   ],
+   "F.wiretap": [
+    -3,
+    1,
+    3
+   ],
+   "F.motive_closing": [
+    -3,
+    1,
+    5
+   ],
+   "F.advocacy_claim": [
+    -3,
+    1,
+    6
+   ],
+   "D.order_frey": [
+    -3,
+    5,
+    7
+   ],
+   "P.hab2015": [
+    -3,
+    4,
+    6
+   ],
+   "P.hab2015_ruling": [
+    -3,
+    4,
+    6
+   ],
+   "P.jeanty": [
+    -3,
+    4,
+    6
+   ],
+   "P.devore_1984": [
+    -3,
+    4,
+    1
+   ],
+   "P.doubilet": [
+    -3,
+    4,
+    7
+   ],
+   "P.doubilet_same": [
+    -3,
+    4,
+    7
+   ],
+   "P.devore_leaf": [
+    -3,
+    4,
+    7
+   ],
+   "P.feagin": [
+    7,
+    5,
+    3
+   ],
+   "P.feagin15": [
+    7,
+    5,
+    3
+   ],
+   "P.cheng_decl": [
+    7,
+    2,
+    1
+   ],
+   "P.laci_boat": [
+    -3,
+    4,
+    7
+   ],
+   "P.burglary": [
+    -3,
+    4,
+    6
+   ],
+   "P.hab2025": [
+    -3,
+    4,
+    7
+   ],
+   "D.order_all": [
+    -3,
+    5,
+    7
+   ],
+   "D.order_doubilet": [
+    -3,
+    5,
+    7
+   ],
+   "D.order_feagin": [
+    7,
+    3,
+    4
+   ],
+   "D.order_actual": [
+    -3,
+    5,
+    7
+   ],
+   "D.laip": [
+    -3,
+    6,
+    7
+   ],
+   "D.da": [
+    -3,
+    6,
+    7
+   ],
+   "O.appeal": [
+    -3,
+    7,
+    7
+   ],
+   "O.no_data": [
+    -3,
+    7,
+    7
+   ],
+   "V.boat_spec": [
+    -3,
+    2,
+    5
+   ],
+   "V.boat_purchase": [
+    -3,
+    2,
+    0
+   ],
+   "V.boat_anchor_origin": [
+    -3,
+    2,
+    0
+   ],
+   "V.boat_towed": [
+    8,
+    1,
+    3
+   ],
+   "V.trailer_boat": [
+    11,
+    1,
+    3
+   ],
+   "V.boat_storage": [
+    11,
+    1,
+    3
+   ],
+   "V.boat_reg_defense": [
+    -3,
+    2,
+    6
+   ],
+   "V.trailer_rings": [
+    11,
+    1,
+    3
+   ],
+   "V.concrete_defense": [
+    11,
+    1,
+    3
+   ],
+   "V.truck": [
+    -3,
+    2,
+    1
+   ],
+   "V.jan_vehicles": [
+    8,
+    1,
+    3
+   ],
+   "V.mercedes": [
+    -3,
+    2,
+    4
+   ],
+   "V.truck_sold": [
+    -3,
+    2,
+    5
+   ],
+   "TA.truck_dec24": [
+    -3,
+    3,
+    1
+   ],
+   "TA.two_items": [
+    -3,
+    3,
+    1
+   ],
+   "TA.moved": [
+    11,
+    3,
+    3
+   ],
+   "TA.cover_gas": [
+    11,
+    3,
+    3
+   ],
+   "TA.cover_tests": [
+    -3,
+    3,
+    2
+   ],
+   "TA.theory": [
+    11,
+    1,
+    3
+   ],
+   "TA.cover_boat_use": [
+    -3,
+    3,
+    7
+   ],
+   "P.claim12": [
+    -3,
+    4,
+    7
+   ],
+   "D.order_claim12": [
+    -3,
+    5,
+    7
+   ],
+   "G.berkeley_marina": [
+    8,
+    1,
+    3
+   ],
+   "G.brooks_area": [
+    5,
+    4,
+    4
+   ],
+   "G.laci_recovery": [
+    7,
+    5,
+    3
+   ],
+   "G.conner_recovery": [
+    7,
+    6,
+    3
+   ],
+   "G.cheng_path": [
+    7,
+    2,
+    1
+   ],
+   "G.feagin_origin": [
+    7,
+    3,
+    4
+   ],
+   "G.warehouse": [
+    11,
+    1,
+    3
+   ],
+   "G.home": [
+    11,
+    3,
+    3
+   ],
+   "TL.w1_nov19_dec9": [
+    -4,
+    0,
+    0
+   ],
+   "TL.w2_dec20_24": [
+    -4,
+    0,
+    1
+   ],
+   "TL.w3_dec26_31": [
+    -4,
+    0,
+    2
+   ],
+   "TL.w4_jan2003": [
+    -4,
+    0,
+    3
+   ],
+   "TL.w5_apr2003": [
+    -4,
+    0,
+    4
+   ],
+   "TL.w6_trial2004": [
+    -4,
+    0,
+    5
+   ],
+   "TL.w7_2015_2020": [
+    -4,
+    0,
+    6
+   ],
+   "TL.w8_2025_2026": [
+    -4,
+    0,
+    7
+   ]
+  },
+  "basis": {
+   "T.boat_buy": "non-spatial: document band, y = domain (trial); z = window 0",
+   "T.boat_search": "x,y from G.brooks_area; z = DEM depth band 4 (above +10 m, 34.23 m)",
+   "T.anchor": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "T.cement": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "T.cement_trailer": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "T.cement_workbench": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "T.hair": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "T.frey_lies": "non-spatial: document band, y = domain (trial); z = window 1",
+   "T.first_holiday": "non-spatial: document band, y = domain (trial); z = window 0",
+   "T.fishing_story": "x,y from G.brooks_area; z = DEM depth band 4 (above +10 m, 34.23 m)",
+   "T.marina_trips": "x,y from G.berkeley_marina; z = DEM depth band 3 (+1 to +10 m, 3.35 m)",
+   "T.post_actions": "non-spatial: document band, y = domain (trial); z = window 3",
+   "T.april_explain": "non-spatial: document band, y = domain (trial); z = window 4",
+   "T.dog_marina": "x,y from G.berkeley_marina; z = DEM depth band 3 (+1 to +10 m, 3.35 m)",
+   "T.dog_limits": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.dog_defense": "x,y from G.berkeley_marina; z = DEM depth band 3 (+1 to +10 m, 3.35 m)",
+   "T.cheng": "x,y from G.laci_recovery; z = DEM depth band 3 (+1 to +10 m, 7.02 m)",
+   "T.bodies": "x,y from G.laci_recovery; z = DEM depth band 3 (+1 to +10 m, 7.02 m)",
+   "T.devore": "x,y from G.conner_recovery; z = DEM depth band 3 (+1 to +10 m, 2.53 m)",
+   "T.defense_ga": "non-spatial: document band, y = domain (trial); z = window 1",
+   "T.burglary_def": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "T.no_forced": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "T.clothing": "x,y from G.laci_recovery; z = DEM depth band 3 (+1 to +10 m, 7.02 m)",
+   "T.boat_stability": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.boat_video": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.finances": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.finances_def": "non-spatial: document band, y = domain (trial); z = window 5",
+   "T.verdict": "non-spatial: document band, y = domain (trial); z = window 5",
+   "F.nov19_records": "non-spatial: document band, y = domain (phone); z = window 0",
+   "F.call_records": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.frey_cell_only": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.police_contact": "non-spatial: document band, y = domain (phone); z = window 2",
+   "F.recorder": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.maine_calls": "non-spatial: document band, y = domain (phone); z = window 1",
+   "F.nye_paris": "non-spatial: document band, y = domain (phone); z = window 2",
+   "F.jan6_admission": "non-spatial: document band, y = domain (phone); z = window 3",
+   "F.recorded_admission": "non-spatial: document band, y = domain (phone); z = window 7",
+   "F.wiretap": "non-spatial: document band, y = domain (phone); z = window 3",
+   "F.motive_closing": "non-spatial: document band, y = domain (phone); z = window 5",
+   "F.advocacy_claim": "non-spatial: document band, y = domain (phone); z = window 6",
+   "D.order_frey": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "P.hab2015": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.hab2015_ruling": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.jeanty": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.devore_1984": "non-spatial: document band, y = domain (claim); z = window 1",
+   "P.doubilet": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.doubilet_same": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.devore_leaf": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.feagin": "x,y from G.laci_recovery; z = DEM depth band 3 (+1 to +10 m, 7.02 m)",
+   "P.feagin15": "x,y from G.laci_recovery; z = DEM depth band 3 (+1 to +10 m, 7.02 m)",
+   "P.cheng_decl": "x,y from G.cheng_path; z = DEM depth band 1 (-3 to -1 m, -1.73 m)",
+   "P.laci_boat": "non-spatial: document band, y = domain (claim); z = window 7",
+   "P.burglary": "non-spatial: document band, y = domain (claim); z = window 6",
+   "P.hab2025": "non-spatial: document band, y = domain (claim); z = window 7",
+   "D.order_all": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "D.order_doubilet": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "D.order_feagin": "x,y from G.feagin_origin; z = DEM depth band 4 (above +10 m, 13.58 m)",
+   "D.order_actual": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "D.laip": "non-spatial: document band, y = domain (party); z = window 7",
+   "D.da": "non-spatial: document band, y = domain (party); z = window 7",
+   "O.appeal": "non-spatial: document band, y = domain (open); z = window 7",
+   "O.no_data": "non-spatial: document band, y = domain (open); z = window 7",
+   "V.boat_spec": "non-spatial: document band, y = domain (vehicle); z = window 5",
+   "V.boat_purchase": "non-spatial: document band, y = domain (vehicle); z = window 0",
+   "V.boat_anchor_origin": "non-spatial: document band, y = domain (vehicle); z = window 0",
+   "V.boat_towed": "x,y from G.berkeley_marina; z = DEM depth band 3 (+1 to +10 m, 3.35 m)",
+   "V.trailer_boat": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "V.boat_storage": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "V.boat_reg_defense": "non-spatial: document band, y = domain (vehicle); z = window 6",
+   "V.trailer_rings": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "V.concrete_defense": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "V.truck": "non-spatial: document band, y = domain (vehicle); z = window 1",
+   "V.jan_vehicles": "x,y from G.berkeley_marina; z = DEM depth band 3 (+1 to +10 m, 3.35 m)",
+   "V.mercedes": "non-spatial: document band, y = domain (vehicle); z = window 4",
+   "V.truck_sold": "non-spatial: document band, y = domain (vehicle); z = window 5",
+   "TA.truck_dec24": "non-spatial: document band, y = domain (tarp); z = window 1",
+   "TA.two_items": "non-spatial: document band, y = domain (tarp); z = window 1",
+   "TA.moved": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "TA.cover_gas": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "TA.cover_tests": "non-spatial: document band, y = domain (tarp); z = window 2",
+   "TA.theory": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "TA.cover_boat_use": "non-spatial: document band, y = domain (tarp); z = window 7",
+   "P.claim12": "non-spatial: document band, y = domain (claim); z = window 7",
+   "D.order_claim12": "non-spatial: document band, y = domain (disposition); z = window 7",
+   "G.berkeley_marina": "x,y from G.berkeley_marina; z = DEM depth band 3 (+1 to +10 m, 3.35 m)",
+   "G.brooks_area": "x,y from G.brooks_area; z = DEM depth band 4 (above +10 m, 34.23 m)",
+   "G.laci_recovery": "x,y from G.laci_recovery; z = DEM depth band 3 (+1 to +10 m, 7.02 m)",
+   "G.conner_recovery": "x,y from G.conner_recovery; z = DEM depth band 3 (+1 to +10 m, 2.53 m)",
+   "G.cheng_path": "x,y from G.cheng_path; z = DEM depth band 1 (-3 to -1 m, -1.73 m)",
+   "G.feagin_origin": "x,y from G.feagin_origin; z = DEM depth band 4 (above +10 m, 13.58 m)",
+   "G.warehouse": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "G.home": "Modesto column, off the DEM: z fixed at band 3 (labelled)",
+   "TL.w1_nov19_dec9": "time spine",
+   "TL.w2_dec20_24": "time spine",
+   "TL.w3_dec26_31": "time spine",
+   "TL.w4_jan2003": "time spine",
+   "TL.w5_apr2003": "time spine",
+   "TL.w6_trial2004": "time spine",
+   "TL.w7_2015_2020": "time spine",
+   "TL.w8_2025_2026": "time spine"
+  },
+  "pos": {
+   "D.da": [
+    -4,
+    6,
+    7
+   ],
+   "D.laip": [
+    -3,
+    6,
+    7
+   ],
+   "D.order_actual": [
+    -3,
+    5,
+    7
+   ],
+   "D.order_all": [
+    -5,
+    5,
+    7
+   ],
+   "D.order_claim12": [
+    -4,
+    4,
+    7
+   ],
+   "D.order_doubilet": [
+    -3,
+    3,
+    7
+   ],
+   "D.order_feagin": [
+    6,
+    3,
+    4
+   ],
+   "D.order_frey": [
+    -3,
+    7,
+    7
+   ],
+   "F.advocacy_claim": [
+    -3,
+    1,
+    6
+   ],
+   "F.call_records": [
+    -3,
+    1,
+    5
+   ],
+   "F.frey_cell_only": [
+    -5,
+    1,
+    5
+   ],
+   "F.jan6_admission": [
+    -3,
+    1,
+    3
+   ],
+   "F.maine_calls": [
+    -3,
+    1,
+    1
+   ],
+   "F.motive_closing": [
+    -4,
+    0,
+    5
+   ],
+   "F.nov19_records": [
+    -4,
+    1,
+    0
+   ],
+   "F.nye_paris": [
+    -4,
+    1,
+    2
+   ],
+   "F.police_contact": [
+    -3,
+    0,
+    2
+   ],
+   "F.recorded_admission": [
+    -3,
+    1,
+    7
+   ],
+   "F.recorder": [
+    -4,
+    2,
+    5
+   ],
+   "F.wiretap": [
+    -5,
+    1,
+    3
+   ],
+   "O.appeal": [
+    -4,
+    7,
+    7
+   ],
+   "O.no_data": [
+    -5,
+    7,
+    7
+   ],
+   "P.burglary": [
+    -4,
+    4,
+    6
+   ],
+   "P.cheng_decl": [
+    7,
+    2,
+    1
+   ],
+   "P.claim12": [
+    -3,
+    4,
+    7
+   ],
+   "P.devore_1984": [
+    -3,
+    4,
+    1
+   ],
+   "P.devore_leaf": [
+    -5,
+    4,
+    7
+   ],
+   "P.doubilet": [
+    -4,
+    3,
+    7
+   ],
+   "P.doubilet_same": [
+    -2,
+    4,
+    7
+   ],
+   "P.feagin": [
+    6,
+    5,
+    3
+   ],
+   "P.feagin15": [
+    7,
+    4,
+    3
+   ],
+   "P.hab2015": [
+    -3,
+    4,
+    6
+   ],
+   "P.hab2015_ruling": [
+    -5,
+    4,
+    6
+   ],
+   "P.hab2025": [
+    -4,
+    5,
+    7
+   ],
+   "P.jeanty": [
+    -3,
+    3,
+    6
+   ],
+   "P.laci_boat": [
+    -3,
+    2,
+    7
+   ],
+   "T.anchor": [
+    11,
+    1,
+    3
+   ],
+   "T.april_explain": [
+    -4,
+    0,
+    4
+   ],
+   "T.boat_buy": [
+    -3,
+    0,
+    0
+   ],
+   "T.boat_search": [
+    5,
+    4,
+    4
+   ],
+   "T.boat_stability": [
+    -3,
+    0,
+    5
+   ],
+   "T.boat_video": [
+    -3,
+    -1,
+    5
+   ],
+   "T.bodies": [
+    7,
+    5,
+    3
+   ],
+   "T.burglary_def": [
+    10,
+    3,
+    3
+   ],
+   "T.cement": [
+    11,
+    3,
+    3
+   ],
+   "T.cement_trailer": [
+    9,
+    1,
+    3
+   ],
+   "T.cement_workbench": [
+    10,
+    1,
+    3
+   ],
+   "T.cheng": [
+    5,
+    5,
+    3
+   ],
+   "T.clothing": [
+    6,
+    4,
+    3
+   ],
+   "T.defense_ga": [
+    -3,
+    0,
+    1
+   ],
+   "T.devore": [
+    6,
+    6,
+    3
+   ],
+   "T.dog_defense": [
+    8,
+    1,
+    3
+   ],
+   "T.dog_limits": [
+    -2,
+    0,
+    5
+   ],
+   "T.dog_marina": [
+    7,
+    1,
+    3
+   ],
+   "T.finances": [
+    -5,
+    0,
+    5
+   ],
+   "T.finances_def": [
+    -3,
+    0,
+    4
+   ],
+   "T.first_holiday": [
+    -5,
+    0,
+    0
+   ],
+   "T.fishing_story": [
+    3,
+    4,
+    4
+   ],
+   "T.frey_lies": [
+    -4,
+    0,
+    1
+   ],
+   "T.hair": [
+    10,
+    0,
+    3
+   ],
+   "T.marina_trips": [
+    8,
+    0,
+    3
+   ],
+   "T.no_forced": [
+    9,
+    3,
+    3
+   ],
+   "T.post_actions": [
+    -4,
+    0,
+    3
+   ],
+   "T.verdict": [
+    -3,
+    0,
+    6
+   ],
+   "TA.cover_boat_use": [
+    -5,
+    3,
+    7
+   ],
+   "TA.cover_gas": [
+    10,
+    2,
+    3
+   ],
+   "TA.cover_tests": [
+    -3,
+    3,
+    2
+   ],
+   "TA.moved": [
+    10,
+    4,
+    3
+   ],
+   "TA.theory": [
+    11,
+    -1,
+    3
+   ],
+   "TA.truck_dec24": [
+    -3,
+    3,
+    1
+   ],
+   "TA.two_items": [
+    -4,
+    3,
+    1
+   ],
+   "TL.w1_nov19_dec9": [
+    -4,
+    -1,
+    0
+   ],
+   "TL.w2_dec20_24": [
+    -6,
+    0,
+    1
+   ],
+   "TL.w3_dec26_31": [
+    -5,
+    0,
+    2
+   ],
+   "TL.w4_jan2003": [
+    -6,
+    0,
+    3
+   ],
+   "TL.w5_apr2003": [
+    -5,
+    0,
+    4
+   ],
+   "TL.w6_trial2004": [
+    -6,
+    0,
+    5
+   ],
+   "TL.w7_2015_2020": [
+    -5,
+    0,
+    6
+   ],
+   "TL.w8_2025_2026": [
+    -4,
+    0,
+    7
+   ],
+   "V.boat_anchor_origin": [
+    -3,
+    2,
+    0
+   ],
+   "V.boat_purchase": [
+    -5,
+    2,
+    0
+   ],
+   "V.boat_reg_defense": [
+    -4,
+    2,
+    6
+   ],
+   "V.boat_spec": [
+    -3,
+    3,
+    5
+   ],
+   "V.boat_storage": [
+    12,
+    0,
+    3
+   ],
+   "V.boat_towed": [
+    8,
+    2,
+    3
+   ],
+   "V.concrete_defense": [
+    11,
+    0,
+    3
+   ],
+   "V.jan_vehicles": [
+    8,
+    1,
+    2
+   ],
+   "V.mercedes": [
+    -3,
+    2,
+    4
+   ],
+   "V.trailer_boat": [
+    12,
+    2,
+    3
+   ],
+   "V.trailer_rings": [
+    13,
+    1,
+    3
+   ],
+   "V.truck": [
+    -4,
+    2,
+    1
+   ],
+   "V.truck_sold": [
+    -2,
+    2,
+    5
+   ],
+   "G.berkeley_marina": [
+    8,
+    1,
+    4
+   ],
+   "G.brooks_area": [
+    4,
+    3,
+    4
+   ],
+   "G.cheng_path": [
+    6,
+    2,
+    1
+   ],
+   "G.conner_recovery": [
+    7,
+    7,
+    3
+   ],
+   "G.feagin_origin": [
+    7,
+    2,
+    4
+   ],
+   "G.home": [
+    11,
+    5,
+    3
+   ],
+   "G.laci_recovery": [
+    7,
+    3,
+    3
+   ],
+   "G.warehouse": [
+    10,
+    1,
+    2
+   ]
+  },
+  "lattice_edges": [
+   {
+    "a": "D.da",
+    "b": "D.laip",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.da",
+    "b": "O.appeal",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.laip",
+    "b": "D.order_frey",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_actual",
+    "b": "D.laip",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_all",
+    "b": "P.hab2025",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_claim12",
+    "b": "P.claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_claim12",
+    "b": "P.hab2025",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "D.order_doubilet",
+    "b": "P.claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.advocacy_claim",
+    "b": "F.recorded_admission",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.call_records",
+    "b": "F.advocacy_claim",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.motive_closing",
+    "b": "T.boat_stability",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.recorded_admission",
+    "b": "P.laci_boat",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.recorder",
+    "b": "V.boat_reg_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "O.appeal",
+    "b": "D.order_frey",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "O.no_data",
+    "b": "O.appeal",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.burglary",
+    "b": "P.hab2015",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.burglary",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.claim12",
+    "b": "P.doubilet_same",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.claim12",
+    "b": "D.order_actual",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.devore_leaf",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.devore_leaf",
+    "b": "D.order_all",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.doubilet",
+    "b": "D.order_doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.doubilet",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.feagin",
+    "b": "T.bodies",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.feagin",
+    "b": "T.devore",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.feagin15",
+    "b": "T.bodies",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015",
+    "b": "P.claim12",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015_ruling",
+    "b": "P.burglary",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015_ruling",
+    "b": "P.devore_leaf",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2025",
+    "b": "D.order_actual",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2025",
+    "b": "D.da",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.jeanty",
+    "b": "P.hab2015",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.jeanty",
+    "b": "D.order_doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.laci_boat",
+    "b": "D.order_doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.april_explain",
+    "b": "T.finances_def",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.april_explain",
+    "b": "F.motive_closing",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_buy",
+    "b": "T.defense_ga",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_stability",
+    "b": "T.dog_limits",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_stability",
+    "b": "F.call_records",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_stability",
+    "b": "T.verdict",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_video",
+    "b": "T.boat_stability",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.burglary_def",
+    "b": "T.cement",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.burglary_def",
+    "b": "TA.moved",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.cement_trailer",
+    "b": "T.cement_workbench",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.cement_workbench",
+    "b": "T.anchor",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.cement_workbench",
+    "b": "TA.cover_gas",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.cheng",
+    "b": "P.feagin",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.clothing",
+    "b": "P.feagin15",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.clothing",
+    "b": "P.feagin",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.defense_ga",
+    "b": "F.maine_calls",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.defense_ga",
+    "b": "F.police_contact",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.dog_defense",
+    "b": "T.cement_trailer",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.dog_defense",
+    "b": "V.boat_towed",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.dog_defense",
+    "b": "G.berkeley_marina",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.dog_marina",
+    "b": "T.dog_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances",
+    "b": "F.motive_closing",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances",
+    "b": "F.frey_cell_only",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances",
+    "b": "TL.w7_2015_2020",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.finances_def",
+    "b": "T.boat_stability",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.frey_lies",
+    "b": "T.defense_ga",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.hair",
+    "b": "V.concrete_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.hair",
+    "b": "T.cement_workbench",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.marina_trips",
+    "b": "T.dog_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.no_forced",
+    "b": "T.burglary_def",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.post_actions",
+    "b": "T.april_explain",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.verdict",
+    "b": "F.advocacy_claim",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.cover_boat_use",
+    "b": "P.doubilet",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.cover_boat_use",
+    "b": "P.devore_leaf",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.cover_gas",
+    "b": "T.burglary_def",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.theory",
+    "b": "V.concrete_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.truck_dec24",
+    "b": "P.devore_1984",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.truck_dec24",
+    "b": "TA.cover_tests",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.two_items",
+    "b": "TA.truck_dec24",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TL.w5_apr2003",
+    "b": "T.april_explain",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TL.w5_apr2003",
+    "b": "T.finances",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TL.w6_trial2004",
+    "b": "T.finances",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.boat_spec",
+    "b": "P.jeanty",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.concrete_defense",
+    "b": "V.boat_storage",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.concrete_defense",
+    "b": "T.anchor",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.jan_vehicles",
+    "b": "T.dog_defense",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "V.truck",
+    "b": "TA.two_items",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "G.cheng_path",
+    "b": "P.cheng_decl",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "G.laci_recovery",
+    "b": "P.feagin15",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "G.warehouse",
+    "b": "T.cement_workbench",
+    "type": "lattice",
+    "note": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   }
+  ],
+  "n_bonds": 84,
+  "displaced": 76,
+  "mean_disp": 1.13,
+  "max_disp": 2,
+  "loops_n": 378,
+  "loops_frustrated": 9,
+  "loop_classes": {
+   "pure_claim": [
+    17,
+    2
+   ],
+   "mixed": [
+    346,
+    7
+   ],
+   "pure_lattice": [
+    15,
+    0
+   ]
+  },
+  "frustrated_loops": [
+   {
+    "len": 2,
+    "nodes": [
+     "T.cheng",
+     "P.feagin15"
+    ],
+    "kinds": [
+     "contradict",
+     "support"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 5,
+    "nodes": [
+     "D.order_all",
+     "T.cement_trailer",
+     "T.cement",
+     "T.cement_workbench",
+     "T.hair"
+    ],
+    "kinds": [
+     "support",
+     "support",
+     "support",
+     "lattice",
+     "support"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 6,
+    "nodes": [
+     "D.order_all",
+     "T.cement_trailer",
+     "T.cement_workbench",
+     "T.cement",
+     "T.burglary_def",
+     "P.burglary"
+    ],
+    "kinds": [
+     "support",
+     "contradict",
+     "support",
+     "lattice",
+     "support",
+     "contradict"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 6,
+    "nodes": [
+     "D.order_all",
+     "P.burglary",
+     "T.burglary_def",
+     "T.cement",
+     "T.cement_workbench",
+     "T.hair"
+    ],
+    "kinds": [
+     "contradict",
+     "support",
+     "lattice",
+     "support",
+     "lattice",
+     "support"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 6,
+    "nodes": [
+     "TA.cover_gas",
+     "T.cement_workbench",
+     "T.cement",
+     "T.anchor",
+     "V.concrete_defense",
+     "TA.theory"
+    ],
+    "kinds": [
+     "lattice",
+     "support",
+     "support",
+     "lattice",
+     "lattice",
+     "support"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 4,
+    "nodes": [
+     "TA.cover_gas",
+     "T.cement_workbench",
+     "T.cement",
+     "T.burglary_def"
+    ],
+    "kinds": [
+     "lattice",
+     "support",
+     "lattice",
+     "lattice"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 3,
+    "nodes": [
+     "T.anchor",
+     "T.cement",
+     "T.cement_workbench"
+    ],
+    "kinds": [
+     "support",
+     "support",
+     "lattice"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 5,
+    "nodes": [
+     "T.anchor",
+     "T.cement",
+     "T.cement_workbench",
+     "T.hair",
+     "V.concrete_defense"
+    ],
+    "kinds": [
+     "support",
+     "support",
+     "lattice",
+     "lattice",
+     "lattice"
+    ],
+    "frustrated": true
+   },
+   {
+    "len": 3,
+    "nodes": [
+     "T.cement_workbench",
+     "T.cement",
+     "T.cement_trailer"
+    ],
+    "kinds": [
+     "support",
+     "support",
+     "contradict"
+    ],
+    "frustrated": true
+   }
+  ],
+  "fi_ub": 2,
+  "clusters_n": 18,
+  "clusters_sizes": [
+   83,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "geometry": {
+   "contradict": {
+    "n": 27,
+    "adjacent": 10,
+    "same_layer": 15,
+    "same_column": 1,
+    "mean_manhattan": 4.925925925925926
+   },
+   "support": {
+    "n": 40,
+    "adjacent": 0,
+    "same_layer": 17,
+    "same_column": 0,
+    "mean_manhattan": 7.5
+   },
+   "same_lever": {
+    "n": 36,
+    "adjacent": 1,
+    "same_layer": 15,
+    "same_column": 1,
+    "mean_manhattan": 8.166666666666666
+   },
+   "provenance": {
+    "n": 15,
+    "adjacent": 1,
+    "same_layer": 9,
+    "same_column": 0,
+    "mean_manhattan": 6.066666666666666
+   }
+  },
+  "charges": {
+   "D.order_all": 1,
+   "T.boat_search": 1,
+   "T.fishing_story": 1,
+   "F.nov19_records": 1,
+   "F.wiretap": 1,
+   "V.boat_purchase": 1,
+   "V.boat_anchor_origin": 1,
+   "V.mercedes": 1,
+   "V.truck_sold": 1,
+   "G.brooks_area": 1,
+   "G.conner_recovery": 1,
+   "G.feagin_origin": 1,
+   "G.home": 1,
+   "TL.w1_nov19_dec9": 1,
+   "TL.w2_dec20_24": 1,
+   "TL.w3_dec26_31": 1,
+   "TL.w4_jan2003": 1,
+   "TL.w8_2025_2026": 1,
+   "P.burglary": -1,
+   "P.hab2025": -1,
+   "D.laip": -1,
+   "P.devore_leaf": -1,
+   "P.hab2015": 1,
+   "D.order_claim12": 1,
+   "P.hab2015_ruling": 1,
+   "D.order_actual": 1,
+   "D.da": 1,
+   "T.hair": 1,
+   "T.cement_trailer": 1,
+   "T.frey_lies": 1,
+   "D.order_frey": 1,
+   "D.order_doubilet": 1,
+   "TA.cover_boat_use": 1,
+   "T.burglary_def": -1,
+   "P.claim12": -1,
+   "P.jeanty": -1,
+   "P.doubilet": -1,
+   "P.feagin15": -1,
+   "O.appeal": -1,
+   "V.concrete_defense": -1,
+   "T.cement_workbench": -1,
+   "T.dog_defense": -1,
+   "T.defense_ga": -1,
+   "F.advocacy_claim": -1,
+   "P.laci_boat": -1,
+   "TA.cover_tests": -1,
+   "T.no_forced": 1,
+   "T.cement": 1,
+   "TA.moved": 1,
+   "TA.cover_gas": 1,
+   "P.doubilet_same": 1,
+   "T.devore": 1,
+   "V.boat_spec": 1,
+   "D.order_feagin": 1,
+   "T.cheng": 1,
+   "T.bodies": 1,
+   "T.clothing": 1,
+   "G.laci_recovery": 1,
+   "O.no_data": 1,
+   "V.trailer_rings": 1,
+   "TA.theory": 1,
+   "V.boat_storage": 1,
+   "T.anchor": 1,
+   "G.warehouse": 1,
+   "T.dog_marina": 1,
+   "V.boat_towed": 1,
+   "G.berkeley_marina": 1,
+   "T.marina_trips": 1,
+   "V.jan_vehicles": 1,
+   "F.nye_paris": 1,
+   "F.maine_calls": 1,
+   "F.jan6_admission": 1,
+   "T.boat_buy": 1,
+   "F.police_contact": 1,
+   "F.recorded_admission": 1,
+   "T.first_holiday": 1,
+   "F.call_records": 1,
+   "T.verdict": 1,
+   "TA.truck_dec24": 1,
+   "P.feagin": -1,
+   "P.devore_1984": -1,
+   "P.cheng_decl": -1,
+   "V.boat_reg_defense": -1,
+   "T.boat_stability": -1,
+   "TA.two_items": -1,
+   "G.cheng_path": 1,
+   "T.dog_limits": 1,
+   "V.trailer_boat": 1,
+   "F.recorder": 1,
+   "T.boat_video": 1,
+   "F.motive_closing": 1,
+   "T.finances_def": 1,
+   "V.truck": 1,
+   "T.april_explain": -1,
+   "T.finances": -1,
+   "T.post_actions": 1,
+   "TL.w5_apr2003": 1,
+   "F.frey_cell_only": 1,
+   "TL.w7_2015_2020": 1,
+   "TL.w6_trial2004": 1
+  }
+ }
+}
