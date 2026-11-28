@@ -1,0 +1,21 @@
+// Minimal Markdown renderer for the Grok canvas components used by the two Pages.
+const SEC = "\u0001";
+const flat = (c) => (Array.isArray(c) ? c.flat(Infinity).filter((x) => x != null && x !== false).join("\n\n") : c == null || c === false ? "" : String(c));
+const esc = (x) => String(x ?? "").replace(/\|/g, "\\|").replace(/\n/g, " ");
+const IMG = { "p-coassoc.png": "coassoc_peterson", "p-map.png": "peterson_map", "p-midi.png": "midi_peterson", "p-plan.png": "peterson_plan", "r-3d.png": "ramsey_3d", "r-binary.png": "binary_note", "r-coassoc.png": "coassoc_ramsey", "r-floors.png": "ramsey_floors", "r-midi.png": "midi_ramsey", "stability.png": "stability" };
+export const useState = (v) => [v, () => {}];
+export const Page = ({ title, summary, children }) => `# ${title}\n\n${summary ? "_" + summary + "_\n\n" : ""}` + flat(children).replace(new RegExp(SEC + "#", "g"), SEC + "##").replace(new RegExp(SEC, "g"), "");
+export const Section = ({ heading, children }) => `${SEC}# ${heading}\n\n` + flat(children).replace(new RegExp(SEC + "#", "g"), SEC + "##");
+export const Text = ({ children }) => flat(children);
+export const Callout = ({ lead, tone, children }) => `> **${lead || tone || "Note"}.** ` + flat(children).replace(/\n/g, "\n> ");
+export const Quote = ({ cite, children }) => `> ${flat(children)}\n>\n> (${cite})`;
+export const BulletList = ({ items }) => items.map((i) => "- " + flat(i)).join("\n");
+export const Properties = ({ items }) => items.map((i) => `- **${i.label}:** ${i.value}`).join("\n");
+export const Table = ({ columns, rows }) => `| ${columns.map(esc).join(" | ")} |\n|${columns.map(() => "---").join("|")}|\n` + rows.map((r) => `| ${r.map(esc).join(" | ")} |`).join("\n");
+export const LinkCards = ({ links }) => links.map((l) => `- [${l.title}](${l.href}) (${l.site})`).join("\n");
+export const TableOfContents = () => "";
+export const Segmented = () => "";
+export const Bars = ({ bars }) => `| Item | Value |\n|---|---|\n` + bars.map((b) => `| ${esc(b.label)} | ${esc(b.display ?? b.value)} |`).join("\n");
+export const LineChart = ({ points, labels, unit }) => `${(labels && labels[0]) || "Series"} (${unit || ""}): ` + points.map((p, i) => `${i + 1}: ${p.value}`).join(", ");
+export const Diagram = ({ nodes, edges }) => "Flow: " + nodes.map((n) => `**${n.label}**${n.detail ? " (" + n.detail + ")" : ""}`).join(" -> ") + (edges ? "\n\nLinks: " + edges.map((e) => `${e.from}->${e.to}${e.label ? " [" + e.label + "]" : ""}`).join("; ") : "");
+export const Image = ({ src, alt }) => { const n = IMG[src.replace("asset:", "")]; return n ? `![${alt}](../ecosystem/figs/${n}.svg)` : `_[figure: ${alt}]_`; };
