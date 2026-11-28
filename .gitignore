@@ -1,0 +1,24 @@
+# bytecode and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# heavy run artefacts (regenerate with ecosystem/runner.py)
+ecosystem/out/runs/
+ecosystem/out/arrays.pkl
+*.pkl
+# downloaded sources: link, do not store
+*.pdf
+*.zip
+*.tif
+*.tiff
+*.npy
+ecosystem/plans/
+**/sources/
+*.ocr.txt
+# binaries that can be rebuilt from text forms
+*.mid
+node_modules/
+tools/node_modules/
+.DS_Store
