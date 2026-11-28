@@ -1,0 +1,5270 @@
+{
+ "deterministic": true,
+ "W": {
+  "label": "W",
+  "ids": [
+   "O.pad",
+   "O.pen",
+   "O.false",
+   "O.brush",
+   "O.cord",
+   "O.tapecord",
+   "O.tapebuy",
+   "O.flash",
+   "O.bowl",
+   "O.bowlprint",
+   "O.gown",
+   "O.blanket",
+   "O.shoe",
+   "O.palm",
+   "O.items",
+   "O.bed",
+   "O.garland",
+   "T.last",
+   "T.kid",
+   "T.note",
+   "T.noteloc",
+   "T.911",
+   "T.open",
+   "T.french",
+   "T.white",
+   "T.j10",
+   "T.found",
+   "T.handled",
+   "T.rigor",
+   "T.nocall",
+   "T.scream",
+   "T.burke",
+   "F.cod",
+   "F.skull",
+   "F.order",
+   "F.lig",
+   "F.genital",
+   "F.pine",
+   "F.stun",
+   "F.uw",
+   "F.nail",
+   "F.codis",
+   "F.bode",
+   "F.lacy",
+   "F.multi",
+   "F.retest",
+   "F.clothes",
+   "L.text",
+   "L.long",
+   "L.amt",
+   "L.film",
+   "L.south",
+   "L.noprint",
+   "L.six",
+   "L.cbi",
+   "L.know",
+   "L.house",
+   "P.noforce",
+   "P.locked",
+   "P.win",
+   "P.well",
+   "P.winold",
+   "P.web",
+   "P.pry",
+   "P.latch",
+   "P.layout",
+   "P.porch",
+   "P.keys",
+   "P.heard",
+   "P.light",
+   "S.clothes",
+   "S.pine",
+   "S.burke",
+   "S.audio",
+   "S.read",
+   "S.same",
+   "S.int",
+   "S.deny",
+   "J.gj",
+   "J.lacy",
+   "J.later",
+   "J.wolf",
+   "J.open",
+   "C.std",
+   "C.file",
+   "C.proc",
+   "C.people"
+  ],
+  "gate": [
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   2,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "labels": [
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.brush",
+   "O.brush",
+   "O.brush",
+   "O.brush",
+   "F.cod",
+   "F.cod",
+   "F.cod",
+   "O.blanket",
+   "O.blanket",
+   "F.codis",
+   "F.codis",
+   "O.brush",
+   "O.brush",
+   "O.blanket",
+   "T.note",
+   "_recycled",
+   "T.note",
+   "T.noteloc",
+   "T.found",
+   "T.found",
+   "T.found",
+   "T.found",
+   "F.codis",
+   "T.found",
+   "T.found",
+   "T.found",
+   "O.false",
+   "T.note",
+   "_recycled",
+   "F.cod",
+   "F.cod",
+   "F.cod",
+   "F.cod",
+   "F.cod",
+   "F.cod",
+   "F.cod",
+   "_recycled",
+   "F.codis",
+   "F.codis",
+   "F.codis",
+   "F.codis",
+   "F.codis",
+   "F.codis",
+   "O.blanket",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "_recycled",
+   "_recycled",
+   "P.keys",
+   "P.keys",
+   "F.codis",
+   "F.codis",
+   "F.codis",
+   "F.codis",
+   "P.keys",
+   "T.found",
+   "T.found",
+   "_recycled",
+   "P.keys",
+   "_recycled",
+   "T.found",
+   "T.note",
+   "T.note",
+   "T.note",
+   "T.note",
+   "T.note",
+   "T.found",
+   "J.lacy",
+   "J.lacy",
+   "J.lacy",
+   "F.codis",
+   "J.lacy",
+   "J.lacy",
+   "F.codis",
+   "J.lacy",
+   "F.codis",
+   "T.found",
+   "_recycled"
+  ],
+  "w": [
+   0.01755386337651242,
+   0.01682191947893304,
+   0.017705917643919163,
+   0.028324186623942527,
+   0.017061704869349225,
+   0.007222950424379903,
+   0.006192164048880147,
+   0.0061837607720113905,
+   0.005085274623488004,
+   0.0028184114639842163,
+   0.01582701413743664,
+   0.0170149172351387,
+   0.008581538062632234,
+   0.008029701695076738,
+   0.007686170757329408,
+   0.008878272781803689,
+   0.012341638035717079,
+   0.013752524380525042,
+   0.0,
+   0.014215821478102393,
+   0.0023722333689081584,
+   0.009319317321139746,
+   0.014492534336941133,
+   0.010598869583828057,
+   0.009950435406098026,
+   0.014774492438262989,
+   0.015583570242706011,
+   0.015301475629145207,
+   0.010573149141069372,
+   0.009298424525259929,
+   0.007751525444529287,
+   0.005328592447503456,
+   0.033242418784864565,
+   0.017285357783885322,
+   0.010511409867145593,
+   0.02088653071172618,
+   0.02312996164878265,
+   0.00589182569862669,
+   0.01073509886510237,
+   0.0,
+   0.013962405659014085,
+   0.03969698770283669,
+   0.015814739797405174,
+   0.024052748961408875,
+   0.00829724250126894,
+   0.01140131503544462,
+   0.012027502312214894,
+   0.014257001857315573,
+   0.016081657766826424,
+   0.0076126980234362835,
+   0.0072031225317054845,
+   0.014420058680413041,
+   0.00834753267830413,
+   0.011615966073758423,
+   0.008171381049627181,
+   0.005496146322101713,
+   0.005940118246777486,
+   0.008510102945236967,
+   0.006124544286724809,
+   0.014351282307700866,
+   0.01553118000005032,
+   0.009214475246061673,
+   0.007306001684547695,
+   0.004826254363960282,
+   0.010446598122585403,
+   0.01336628544317402,
+   0.005815154964795432,
+   0.00910082661600282,
+   0.006251231506562187,
+   0.008448140144556826,
+   0.009230234284486145,
+   0.0049705375303484055,
+   0.005302899733488874,
+   0.0038829413801557177,
+   0.008651352068130681,
+   0.011012455199686338,
+   0.011473038698273607,
+   0.017098128459969043,
+   0.01573128602113164,
+   0.026577090991346437,
+   0.008948678098391491,
+   0.010158939823934555,
+   0.01449018371211068,
+   0.009016776117822648,
+   0.00686673188636995,
+   0.007799565186013441,
+   0.006773482841835235
+  ],
+  "iterations": 22,
+  "converged": true,
+  "hist": [
+   {
+    "it": 1,
+    "thr": 0.65,
+    "H": 1.0,
+    "committed": 10,
+    "buffered": 73,
+    "recycled": 4,
+    "vetoes": 0,
+    "pulse": 810.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": false,
+    "isolated": "T.burke",
+    "n_clusters": 10,
+    "dw": 0.021638330757341576,
+    "dp": 0.0,
+    "census_delta": 0.06339
+   },
+   {
+    "it": 2,
+    "thr": 0.65,
+    "H": 0.875,
+    "committed": 7,
+    "buffered": 73,
+    "recycled": 7,
+    "vetoes": 0,
+    "pulse": 768.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 12,
+    "dw": 0.006921838904557737,
+    "dp": 0.0,
+    "census_delta": 0.02929
+   },
+   {
+    "it": 3,
+    "thr": 0.65,
+    "H": 0.9125,
+    "committed": 7,
+    "buffered": 72,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 0.004030406959308564,
+    "dp": 0.0,
+    "census_delta": 0.02663
+   },
+   {
+    "it": 4,
+    "thr": 0.65,
+    "H": 0.9125,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 0.0010843376973703397,
+    "dp": 0.0,
+    "census_delta": 0.0269
+   },
+   {
+    "it": 5,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 0.0003367817904874164,
+    "dp": 0.0,
+    "census_delta": 0.02757
+   },
+   {
+    "it": 6,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 0.00020259622001129324,
+    "dp": 0.0,
+    "census_delta": 0.02741
+   },
+   {
+    "it": 7,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 6.224031600986224e-05,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 8,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 3.840121616043718e-05,
+    "dp": 0.0,
+    "census_delta": 0.02746
+   },
+   {
+    "it": 9,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 1.276436344797155e-05,
+    "dp": 0.0,
+    "census_delta": 0.02749
+   },
+   {
+    "it": 10,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 7.467169503699855e-06,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 11,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 2.6564662851460974e-06,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 12,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 1.4864823309201913e-06,
+    "dp": 0.0,
+    "census_delta": 0.02747
+   },
+   {
+    "it": 13,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 5.582625754035897e-07,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 14,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 3.0108917764559706e-07,
+    "dp": 0.0,
+    "census_delta": 0.02749
+   },
+   {
+    "it": 15,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 1.179308691950931e-07,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 16,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 6.171892868306328e-08,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 17,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 2.4971428487507996e-08,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 18,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 1.2754206794862721e-08,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 19,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 5.291927916706296e-09,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 20,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 2.650219592392755e-09,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 21,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 1.121507949009004e-09,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   },
+   {
+    "it": 22,
+    "thr": 0.65,
+    "H": 0.925,
+    "committed": 6,
+    "buffered": 73,
+    "recycled": 8,
+    "vetoes": 0,
+    "pulse": 754.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 5.528080146421921e-10,
+    "dp": 0.0,
+    "census_delta": 0.02748
+   }
+  ],
+  "vetoes": 0,
+  "frust": [
+   [
+    "S.clothes",
+    "F.clothes",
+    "contradict"
+   ],
+   [
+    "S.burke",
+    "S.audio",
+    "contradict"
+   ],
+   [
+    "P.noforce",
+    "P.pry",
+    "contradict"
+   ],
+   [
+    "L.six",
+    "L.cbi",
+    "contradict"
+   ],
+   [
+    "J.lacy",
+    "J.later",
+    "contradict"
+   ],
+   [
+    "F.stun",
+    "F.cod",
+    "contradict"
+   ],
+   [
+    "T.white",
+    "T.911",
+    "contradict"
+   ],
+   [
+    "S.read",
+    "T.note",
+    "contradict"
+   ],
+   [
+    "L.know",
+    "P.keys",
+    "support"
+   ],
+   [
+    "O.brush",
+    "O.cord",
+    "support"
+   ],
+   [
+    "F.order",
+    "F.cod",
+    "support"
+   ],
+   [
+    "F.order",
+    "F.skull",
+    "support"
+   ],
+   [
+    "O.gown",
+    "O.blanket",
+    "support"
+   ],
+   [
+    "F.lacy",
+    "F.codis",
+    "support"
+   ],
+   [
+    "F.retest",
+    "F.multi",
+    "support"
+   ],
+   [
+    "F.retest",
+    "F.codis",
+    "support"
+   ],
+   [
+    "T.french",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.white",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.white",
+    "P.light",
+    "support"
+   ],
+   [
+    "T.j10",
+    "P.win",
+    "support"
+   ],
+   [
+    "T.found",
+    "P.latch",
+    "support"
+   ],
+   [
+    "P.noforce",
+    "P.porch",
+    "support"
+   ],
+   [
+    "P.noforce",
+    "P.keys",
+    "support"
+   ],
+   [
+    "P.win",
+    "P.winold",
+    "support"
+   ],
+   [
+    "P.latch",
+    "P.layout",
+    "support"
+   ],
+   [
+    "O.bowl",
+    "F.pine",
+    "support"
+   ],
+   [
+    "O.flash",
+    "F.skull",
+    "support"
+   ],
+   [
+    "F.genital",
+    "O.brush",
+    "support"
+   ],
+   [
+    "P.win",
+    "L.know",
+    "same_lever"
+   ],
+   [
+    "P.win",
+    "P.noforce",
+    "same_lever"
+   ],
+   [
+    "P.win",
+    "P.pry",
+    "same_lever"
+   ],
+   [
+    "P.win",
+    "P.layout",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.shoe",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.palm",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.well",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.web",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.latch",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.light",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.uw",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.nail",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.codis",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.bode",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.multi",
+    "same_lever"
+   ],
+   [
+    "T.rigor",
+    "F.pine",
+    "same_lever"
+   ],
+   [
+    "L.south",
+    "P.keys",
+    "same_lever"
+   ]
+  ],
+  "frust_before": [
+   [
+    "F.uw",
+    "F.codis",
+    "supersede"
+   ],
+   [
+    "S.clothes",
+    "F.clothes",
+    "contradict"
+   ],
+   [
+    "S.burke",
+    "S.audio",
+    "contradict"
+   ],
+   [
+    "P.noforce",
+    "P.pry",
+    "contradict"
+   ],
+   [
+    "L.six",
+    "L.cbi",
+    "contradict"
+   ],
+   [
+    "J.lacy",
+    "J.later",
+    "contradict"
+   ],
+   [
+    "J.wolf",
+    "J.gj",
+    "contradict"
+   ],
+   [
+    "F.stun",
+    "F.cod",
+    "contradict"
+   ],
+   [
+    "T.white",
+    "T.911",
+    "contradict"
+   ],
+   [
+    "S.read",
+    "T.note",
+    "contradict"
+   ],
+   [
+    "L.know",
+    "P.keys",
+    "support"
+   ],
+   [
+    "O.brush",
+    "O.cord",
+    "support"
+   ],
+   [
+    "F.order",
+    "F.cod",
+    "support"
+   ],
+   [
+    "F.order",
+    "F.skull",
+    "support"
+   ],
+   [
+    "O.gown",
+    "O.blanket",
+    "support"
+   ],
+   [
+    "F.lacy",
+    "F.codis",
+    "support"
+   ],
+   [
+    "F.retest",
+    "F.multi",
+    "support"
+   ],
+   [
+    "F.retest",
+    "F.codis",
+    "support"
+   ],
+   [
+    "T.french",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.white",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.white",
+    "P.light",
+    "support"
+   ],
+   [
+    "T.j10",
+    "P.win",
+    "support"
+   ],
+   [
+    "T.found",
+    "P.latch",
+    "support"
+   ],
+   [
+    "P.noforce",
+    "P.porch",
+    "support"
+   ],
+   [
+    "P.noforce",
+    "P.keys",
+    "support"
+   ],
+   [
+    "P.win",
+    "P.winold",
+    "support"
+   ],
+   [
+    "P.latch",
+    "P.layout",
+    "support"
+   ],
+   [
+    "O.bowl",
+    "F.pine",
+    "support"
+   ],
+   [
+    "O.flash",
+    "F.skull",
+    "support"
+   ],
+   [
+    "F.genital",
+    "O.brush",
+    "support"
+   ],
+   [
+    "P.win",
+    "L.know",
+    "same_lever"
+   ],
+   [
+    "P.win",
+    "P.noforce",
+    "same_lever"
+   ],
+   [
+    "P.win",
+    "P.pry",
+    "same_lever"
+   ],
+   [
+    "P.win",
+    "P.layout",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.shoe",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.palm",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.well",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.web",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.latch",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.light",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.uw",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.nail",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.codis",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.bode",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.multi",
+    "same_lever"
+   ],
+   [
+    "T.rigor",
+    "F.pine",
+    "same_lever"
+   ],
+   [
+    "L.south",
+    "P.keys",
+    "same_lever"
+   ]
+  ],
+  "locked": [
+   [
+    "T.kid",
+    "F.cod",
+    "supersede"
+   ],
+   [
+    "F.uw",
+    "F.codis",
+    "supersede"
+   ],
+   [
+    "S.pine",
+    "F.pine",
+    "contradict"
+   ],
+   [
+    "P.locked",
+    "P.win",
+    "contradict"
+   ],
+   [
+    "P.noforce",
+    "P.well",
+    "contradict"
+   ],
+   [
+    "P.well",
+    "P.winold",
+    "contradict"
+   ],
+   [
+    "O.tapecord",
+    "O.brush",
+    "contradict"
+   ],
+   [
+    "F.bode",
+    "F.lacy",
+    "contradict"
+   ],
+   [
+    "F.lacy",
+    "F.multi",
+    "contradict"
+   ],
+   [
+    "J.wolf",
+    "J.gj",
+    "contradict"
+   ],
+   [
+    "T.noteloc",
+    "T.note",
+    "contradict"
+   ],
+   [
+    "P.light",
+    "P.noforce",
+    "contradict"
+   ]
+  ],
+  "resolved": {
+   "J.wolf|J.gj": [
+    "C.std"
+   ]
+  },
+  "supersede": [
+   [
+    "T.kid",
+    "F.cod",
+    "kidnapping frame replaced by homicide reclassification once the body was found (French conclusion; autopsy)"
+   ],
+   [
+    "F.uw",
+    "F.codis",
+    "1997 mixture-only exclusion statement superseded as the working profile by the 2003 developed 10-marker profile from the same stain"
+   ]
+  ],
+  "lock_frac": {
+   "O.pad": 1.0,
+   "O.pen": 1.0,
+   "O.false": 1.0,
+   "O.brush": 0.5,
+   "O.cord": 0.8333333333333334,
+   "O.tapecord": 1.0,
+   "O.tapebuy": 1.0,
+   "O.flash": 0.6666666666666666,
+   "O.bowl": 0.75,
+   "O.bowlprint": 1.0,
+   "O.gown": 0.75,
+   "O.blanket": 0.5,
+   "O.shoe": 0.6666666666666666,
+   "O.palm": 0.75,
+   "O.items": 1.0,
+   "O.bed": 1.0,
+   "O.garland": 1.0,
+   "T.last": 1.0,
+   "T.kid": 1.0,
+   "T.note": 0.9285714285714286,
+   "T.noteloc": 1.0,
+   "T.911": 0.75,
+   "T.open": 1.0,
+   "T.french": 0.6666666666666666,
+   "T.white": 0.4,
+   "T.j10": 0.36363636363636365,
+   "T.found": 0.8333333333333334,
+   "T.handled": 1.0,
+   "T.rigor": 0.75,
+   "T.nocall": 1.0,
+   "T.scream": 1.0,
+   "T.burke": 1.0,
+   "F.cod": 0.6666666666666666,
+   "F.skull": 0.6666666666666666,
+   "F.order": 0.3333333333333333,
+   "F.lig": 1.0,
+   "F.genital": 0.6666666666666666,
+   "F.pine": 0.3333333333333333,
+   "F.stun": 0.6666666666666666,
+   "F.uw": 0.8,
+   "F.nail": 0.6666666666666666,
+   "F.codis": 0.5714285714285714,
+   "F.bode": 0.8,
+   "F.lacy": 0.8,
+   "F.multi": 0.6,
+   "F.retest": 0.6,
+   "F.clothes": 0.6666666666666666,
+   "L.text": 1.0,
+   "L.long": 1.0,
+   "L.amt": 1.0,
+   "L.film": 1.0,
+   "L.south": 0.8333333333333334,
+   "L.noprint": 1.0,
+   "L.six": 0.6666666666666666,
+   "L.cbi": 0.5,
+   "L.know": 0.6,
+   "L.house": 1.0,
+   "P.noforce": 0.42857142857142855,
+   "P.locked": 1.0,
+   "P.win": 0.5384615384615384,
+   "P.well": 0.9333333333333333,
+   "P.winold": 0.75,
+   "P.web": 0.5,
+   "P.pry": 0.3333333333333333,
+   "P.latch": 0.2857142857142857,
+   "P.layout": 0.6,
+   "P.porch": 0.5,
+   "P.keys": 0.25,
+   "P.heard": 1.0,
+   "P.light": 0.5,
+   "S.clothes": 0.6666666666666666,
+   "S.pine": 1.0,
+   "S.burke": 0.75,
+   "S.audio": 0.6666666666666666,
+   "S.read": 0.6666666666666666,
+   "S.same": 1.0,
+   "S.int": 1.0,
+   "S.deny": 1.0,
+   "J.gj": 1.0,
+   "J.lacy": 0.4,
+   "J.later": 0.5,
+   "J.wolf": 1.0,
+   "J.open": 1.0,
+   "C.std": 1.0,
+   "C.file": 1.0,
+   "C.proc": 1.0,
+   "C.people": 1.0
+  },
+  "nov": {
+   "O.pad": 0.5465116279069767,
+   "O.pen": 0.5697674418604651,
+   "O.false": 0.7558139534883721,
+   "O.brush": 0.5116279069767442,
+   "O.cord": 0.3023255813953488,
+   "O.tapecord": 0.7790697674418605,
+   "O.tapebuy": 0.5930232558139535,
+   "O.flash": 0.5232558139534884,
+   "O.bowl": 0.5,
+   "O.bowlprint": 0.9883720930232558,
+   "O.gown": 0.5348837209302325,
+   "O.blanket": 0.4883720930232558,
+   "O.shoe": 0.5813953488372093,
+   "O.palm": 0.5581395348837209,
+   "O.items": 0.7674418604651163,
+   "O.bed": 0.7441860465116279,
+   "O.garland": 0.313953488372093,
+   "T.last": 0.22093023255813954,
+   "T.kid": 0.20930232558139536,
+   "T.note": 0.2441860465116279,
+   "T.noteloc": 0.2558139534883721,
+   "T.911": 0.16279069767441862,
+   "T.open": 0.26744186046511625,
+   "T.french": 0.19767441860465115,
+   "T.white": 0.38372093023255816,
+   "T.j10": 0.813953488372093,
+   "T.found": 0.18604651162790697,
+   "T.handled": 0.37209302325581395,
+   "T.rigor": 0.27906976744186046,
+   "T.nocall": 0.23255813953488372,
+   "T.scream": 0.8255813953488372,
+   "T.burke": 0.1744186046511628,
+   "F.cod": 0.4186046511627907,
+   "F.skull": 0.47674418604651164,
+   "F.order": 0.45348837209302323,
+   "F.lig": 0.4418604651162791,
+   "F.genital": 0.43023255813953487,
+   "F.pine": 0.46511627906976744,
+   "F.stun": 0.686046511627907,
+   "F.uw": 0.4069767441860465,
+   "F.nail": 0.3953488372093023,
+   "F.codis": 0.8488372093023255,
+   "F.bode": 0.8372093023255814,
+   "F.lacy": 0.8604651162790697,
+   "F.multi": 0.8953488372093024,
+   "F.retest": 0.9069767441860465,
+   "F.clothes": 0.011627906976744186,
+   "L.text": 0.046511627906976744,
+   "L.long": 0.7093023255813954,
+   "L.amt": 0.9534883720930233,
+   "L.film": 0.9651162790697675,
+   "L.south": 0.7325581395348837,
+   "L.noprint": 0.9767441860465116,
+   "L.six": 0.7209302325581395,
+   "L.cbi": 0.023255813953488372,
+   "L.know": 0.03488372093023256,
+   "L.house": 0.29069767441860467,
+   "P.noforce": 0.11627906976744186,
+   "P.locked": 0.10465116279069768,
+   "P.win": 0.6162790697674418,
+   "P.well": 0.7906976744186046,
+   "P.winold": 0.3372093023255814,
+   "P.web": 0.6046511627906976,
+   "P.pry": 1.0,
+   "P.latch": 0.08139534883720931,
+   "P.layout": 0.09302325581395349,
+   "P.porch": 0.12790697674418605,
+   "P.keys": 0.06976744186046512,
+   "P.heard": 0.05813953488372093,
+   "P.light": 0.32558139534883723,
+   "S.clothes": 0.1511627906976744,
+   "S.pine": 0.6395348837209303,
+   "S.burke": 0.13953488372093023,
+   "S.audio": 0.627906976744186,
+   "S.read": 0.36046511627906974,
+   "S.same": 0.6511627906976745,
+   "S.int": 0.3488372093023256,
+   "S.deny": 0.8023255813953488,
+   "J.gj": 0.8837209302325582,
+   "J.lacy": 0.872093023255814,
+   "J.later": 0.9418604651162791,
+   "J.wolf": 0.6976744186046512,
+   "J.open": 0.9302325581395349,
+   "C.std": 0.6744186046511628,
+   "C.file": 0.9186046511627907,
+   "C.proc": 0.6627906976744186,
+   "C.people": 0.0
+  },
+  "ten": {
+   "O.pad": 0.0,
+   "O.pen": 0.0,
+   "O.false": 0.0,
+   "O.brush": 0.7,
+   "O.cord": 0.16666666666666663,
+   "O.tapecord": 0.2,
+   "O.tapebuy": 0.0,
+   "O.flash": 0.33333333333333337,
+   "O.bowl": 0.25,
+   "O.bowlprint": 0.0,
+   "O.gown": 0.25,
+   "O.blanket": 0.5,
+   "O.shoe": 0.33333333333333337,
+   "O.palm": 0.25,
+   "O.items": 0.0,
+   "O.bed": 0.0,
+   "O.garland": 0.0,
+   "T.last": 0.0,
+   "T.kid": 0.16666666666666666,
+   "T.note": 0.20476190476190473,
+   "T.noteloc": 0.5,
+   "T.911": 0.45,
+   "T.open": 0.0,
+   "T.french": 0.33333333333333337,
+   "T.white": 0.7666666666666666,
+   "T.j10": 0.6363636363636364,
+   "T.found": 0.16666666666666663,
+   "T.handled": 0.0,
+   "T.rigor": 0.25,
+   "T.nocall": 0.0,
+   "T.scream": 0.0,
+   "T.burke": 0.0,
+   "F.cod": 0.6190476190476191,
+   "F.skull": 0.33333333333333337,
+   "F.order": 0.6666666666666667,
+   "F.lig": 0.0,
+   "F.genital": 0.33333333333333337,
+   "F.pine": 0.9166666666666667,
+   "F.stun": 0.5833333333333334,
+   "F.uw": 0.3666666666666666,
+   "F.nail": 0.33333333333333337,
+   "F.codis": 0.5535714285714286,
+   "F.bode": 0.3666666666666666,
+   "F.lacy": 0.5333333333333332,
+   "F.multi": 0.5666666666666667,
+   "F.retest": 0.4,
+   "F.clothes": 0.5833333333333334,
+   "L.text": 0.0,
+   "L.long": 0.0,
+   "L.amt": 0.0,
+   "L.film": 0.0,
+   "L.south": 0.16666666666666663,
+   "L.noprint": 0.0,
+   "L.six": 0.5833333333333334,
+   "L.cbi": 0.8333333333333333,
+   "L.know": 0.4,
+   "L.house": 0.0,
+   "P.noforce": 0.9464285714285714,
+   "P.locked": 0.2,
+   "P.win": 0.532967032967033,
+   "P.well": 0.19166666666666665,
+   "P.winold": 0.45,
+   "P.web": 0.5,
+   "P.pry": 0.9166666666666667,
+   "P.latch": 0.7142857142857143,
+   "P.layout": 0.4,
+   "P.porch": 0.5,
+   "P.keys": 0.75,
+   "P.heard": 0.0,
+   "P.light": 0.7,
+   "S.clothes": 0.5833333333333334,
+   "S.pine": 0.25,
+   "S.burke": 0.45,
+   "S.audio": 0.5833333333333334,
+   "S.read": 0.5833333333333334,
+   "S.same": 0.0,
+   "S.int": 0.0,
+   "S.deny": 0.0,
+   "J.gj": 0.25,
+   "J.lacy": 0.6909090909090909,
+   "J.later": 0.8333333333333333,
+   "J.wolf": 0.25,
+   "J.open": 0.0,
+   "C.std": 0.0,
+   "C.file": 0.0,
+   "C.proc": 0.0,
+   "C.people": 0.0
+  },
+  "coh": {
+   "O.pad": 1.0,
+   "O.pen": 0.8333333333333333,
+   "O.false": 0.8333333333333333,
+   "O.brush": 0.75,
+   "O.cord": 0.9166666666666667,
+   "O.tapecord": 0.6666666666666666,
+   "O.tapebuy": 0.6666666666666666,
+   "O.flash": 0.5,
+   "O.bowl": 0.7083333333333333,
+   "O.bowlprint": 0.6666666666666666,
+   "O.gown": 0.7083333333333333,
+   "O.blanket": 0.5833333333333333,
+   "O.shoe": 0.6666666666666666,
+   "O.palm": 0.7083333333333333,
+   "O.items": 0.6666666666666666,
+   "O.bed": 0.6666666666666666,
+   "O.garland": 1.0,
+   "T.last": 1.0,
+   "T.kid": 1.0,
+   "T.note": 0.9642857142857143,
+   "T.noteloc": 1.0,
+   "T.911": 0.875,
+   "T.open": 1.0,
+   "T.french": 0.8333333333333333,
+   "T.white": 0.5333333333333333,
+   "T.j10": 0.5151515151515151,
+   "T.found": 0.9166666666666667,
+   "T.handled": 1.0,
+   "T.rigor": 0.875,
+   "T.nocall": 1.0,
+   "T.scream": 0.8333333333333333,
+   "T.burke": 0.8333333333333333,
+   "F.cod": 0.8333333333333333,
+   "F.skull": 0.8333333333333333,
+   "F.order": 0.3333333333333333,
+   "F.lig": 1.0,
+   "F.genital": 0.8333333333333333,
+   "F.pine": 0.5,
+   "F.stun": 0.5,
+   "F.uw": 0.9,
+   "F.nail": 0.6666666666666666,
+   "F.codis": 0.7857142857142857,
+   "F.bode": 0.5666666666666667,
+   "F.lacy": 0.7333333333333334,
+   "F.multi": 0.6333333333333333,
+   "F.retest": 0.6333333333333333,
+   "F.clothes": 0.8333333333333333,
+   "L.text": 1.0,
+   "L.long": 0.8333333333333333,
+   "L.amt": 0.6666666666666666,
+   "L.film": 0.6666666666666666,
+   "L.south": 0.5833333333333334,
+   "L.noprint": 0.6666666666666666,
+   "L.six": 0.5,
+   "L.cbi": 0.75,
+   "L.know": 0.4666666666666667,
+   "L.house": 0.6666666666666666,
+   "P.noforce": 0.7142857142857143,
+   "P.locked": 1.0,
+   "P.win": 0.7692307692307692,
+   "P.well": 0.6333333333333333,
+   "P.winold": 0.7083333333333333,
+   "P.web": 0.5833333333333333,
+   "P.pry": 0.3333333333333333,
+   "P.latch": 0.6428571428571428,
+   "P.layout": 0.8,
+   "P.porch": 0.41666666666666663,
+   "P.keys": 0.4583333333333333,
+   "P.heard": 0.8333333333333333,
+   "P.light": 0.5833333333333333,
+   "S.clothes": 0.8333333333333333,
+   "S.pine": 0.8333333333333333,
+   "S.burke": 0.7083333333333333,
+   "S.audio": 0.6666666666666666,
+   "S.read": 0.6666666666666666,
+   "S.same": 0.8333333333333333,
+   "S.int": 1.0,
+   "S.deny": 1.0,
+   "J.gj": 1.0,
+   "J.lacy": 0.7,
+   "J.later": 0.41666666666666663,
+   "J.wolf": 0.8333333333333333,
+   "J.open": 0.8333333333333333,
+   "C.std": 1.0,
+   "C.file": 0.8333333333333333,
+   "C.proc": 1.0,
+   "C.people": 0.8333333333333333
+  },
+  "unattached": [
+   "T.noteloc"
+  ],
+  "inversion": true,
+  "n_comp": 1,
+  "frust_level": 0.23076923076923078,
+  "levy_total": 16658.0,
+  "transcriber": {
+   "n": 110,
+   "critical": 22,
+   "kinds": [
+    "colonize",
+    "exit"
+   ]
+  },
+  "relay_critical_texts": 0,
+  "sponge": {
+   "fill_final": {
+    "census_delta": 0.0,
+    "levy": 0.0,
+    "heat": 0.0,
+    "load": 0.0
+   },
+   "inflow": {
+    "census_delta": 0.13169999999999948,
+    "levy": 16658.0,
+    "heat": 46.0,
+    "load": 21.575000000000003
+   },
+   "out": {
+    "census_delta": 0.13169999999999948,
+    "levy": 16658.0,
+    "heat": 46.0,
+    "load": 3.962951479051794
+   },
+   "spill": {
+    "census_delta": 0.0,
+    "levy": 0.0,
+    "heat": 0.0,
+    "load": 17.612048520948207
+   },
+   "sat_steps": {
+    "census_delta": 0,
+    "levy": 0,
+    "heat": 0,
+    "load": 0
+   },
+   "conservation_ok": true
+  },
+  "genesis_closed": true
+ },
+ "pip_loops": [
+  {
+   "loop": 1,
+   "main_n": 70,
+   "main_clusters": 9,
+   "main_frust": 26,
+   "pip_in": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.house",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "S.audio",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "mini": [
+    [
+     "C.people"
+    ],
+    [
+     "F.multi"
+    ],
+    [
+     "F.stun"
+    ],
+    [
+     "F.uw"
+    ],
+    [
+     "J.later"
+    ],
+    [
+     "L.cbi"
+    ],
+    [
+     "L.house",
+     "L.know"
+    ],
+    [
+     "O.tapecord"
+    ],
+    [
+     "P.heard"
+    ],
+    [
+     "P.light"
+    ],
+    [
+     "P.porch"
+    ],
+    [
+     "P.pry"
+    ],
+    [
+     "S.audio"
+    ],
+    [
+     "T.burke"
+    ],
+    [
+     "T.kid"
+    ],
+    [
+     "T.noteloc"
+    ]
+   ],
+   "congealed": [
+    [
+     "L.house",
+     "L.know"
+    ]
+   ],
+   "singletons": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "S.audio",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "new_entrants": {
+    "S.burke": [
+     "Oasis recycle (in loop 1 main)"
+    ]
+   },
+   "candidates": [
+    "L.house",
+    "L.know"
+   ],
+   "reemerged": {
+    "L.house": {
+     "cluster": "O.false",
+     "cluster_size": 13,
+     "cluster_main_members": [
+      "L.amt",
+      "L.film",
+      "L.long",
+      "L.noprint",
+      "L.six",
+      "L.south",
+      "L.text",
+      "O.false",
+      "O.pad",
+      "O.pen",
+      "S.read",
+      "T.nocall"
+     ],
+     "agree_neighbours_in_main": [
+      "L.south",
+      "L.text",
+      "S.read",
+      "T.last"
+     ]
+    },
+    "L.know": {
+     "cluster": "P.layout",
+     "cluster_size": 3,
+     "cluster_main_members": [
+      "P.layout",
+      "T.scream"
+     ],
+     "agree_neighbours_in_main": [
+      "L.south",
+      "P.keys",
+      "P.layout",
+      "P.win"
+     ]
+    }
+   },
+   "pip_out": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "S.audio",
+    "S.burke",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "reentry_unattached": [],
+   "reentry_frust": 31
+  },
+  {
+   "loop": 2,
+   "main_n": 71,
+   "main_clusters": 9,
+   "main_frust": 29,
+   "pip_in": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "S.audio",
+    "S.burke",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "mini": [
+    [
+     "C.people"
+    ],
+    [
+     "F.multi"
+    ],
+    [
+     "F.stun"
+    ],
+    [
+     "F.uw"
+    ],
+    [
+     "J.later"
+    ],
+    [
+     "L.cbi"
+    ],
+    [
+     "O.tapecord"
+    ],
+    [
+     "P.heard"
+    ],
+    [
+     "P.light"
+    ],
+    [
+     "P.porch"
+    ],
+    [
+     "P.pry"
+    ],
+    [
+     "S.audio",
+     "S.burke",
+     "T.burke"
+    ],
+    [
+     "T.kid"
+    ],
+    [
+     "T.noteloc"
+    ]
+   ],
+   "congealed": [
+    [
+     "S.audio",
+     "S.burke",
+     "T.burke"
+    ]
+   ],
+   "singletons": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "new_entrants": {
+    "L.know": [
+     "Oasis recycle (in loop 2 main)"
+    ]
+   },
+   "candidates": [
+    "S.audio",
+    "S.burke",
+    "T.burke"
+   ],
+   "reemerged": {
+    "S.audio": {
+     "cluster": "T.note",
+     "cluster_size": 8,
+     "cluster_main_members": [
+      "S.clothes",
+      "S.pine",
+      "T.911",
+      "T.last",
+      "T.note"
+     ],
+     "agree_neighbours_in_main": [
+      "T.last"
+     ]
+    },
+    "S.burke": {
+     "cluster": "T.note",
+     "cluster_size": 8,
+     "cluster_main_members": [
+      "S.clothes",
+      "S.pine",
+      "T.911",
+      "T.last",
+      "T.note"
+     ],
+     "agree_neighbours_in_main": [
+      "T.last"
+     ]
+    },
+    "T.burke": {
+     "cluster": "T.note",
+     "cluster_size": 8,
+     "cluster_main_members": [
+      "S.clothes",
+      "S.pine",
+      "T.911",
+      "T.last",
+      "T.note"
+     ],
+     "agree_neighbours_in_main": [
+      "T.last",
+      "T.note"
+     ]
+    }
+   },
+   "pip_out": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "reentry_unattached": [],
+   "reentry_frust": 32
+  },
+  {
+   "loop": 3,
+   "main_n": 73,
+   "main_clusters": 9,
+   "main_frust": 29,
+   "pip_in": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "mini": [
+    [
+     "C.people"
+    ],
+    [
+     "F.multi"
+    ],
+    [
+     "F.stun"
+    ],
+    [
+     "F.uw"
+    ],
+    [
+     "J.later"
+    ],
+    [
+     "L.cbi"
+    ],
+    [
+     "L.know"
+    ],
+    [
+     "O.tapecord"
+    ],
+    [
+     "P.heard"
+    ],
+    [
+     "P.light"
+    ],
+    [
+     "P.porch"
+    ],
+    [
+     "P.pry"
+    ],
+    [
+     "T.kid"
+    ],
+    [
+     "T.noteloc"
+    ]
+   ],
+   "congealed": [],
+   "singletons": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "new_entrants": {
+    "T.burke": [
+     "Oasis recycle (in loop 3 main)"
+    ]
+   },
+   "candidates": [],
+   "reemerged": {},
+   "pip_out": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "reentry_unattached": [],
+   "reentry_frust": 29
+  },
+  {
+   "loop": 4,
+   "main_n": 72,
+   "main_clusters": 9,
+   "main_frust": 29,
+   "pip_in": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "mini": [
+    [
+     "C.people"
+    ],
+    [
+     "F.multi"
+    ],
+    [
+     "F.stun"
+    ],
+    [
+     "F.uw"
+    ],
+    [
+     "J.later"
+    ],
+    [
+     "L.cbi"
+    ],
+    [
+     "L.know"
+    ],
+    [
+     "O.tapecord"
+    ],
+    [
+     "P.heard"
+    ],
+    [
+     "P.light"
+    ],
+    [
+     "P.porch"
+    ],
+    [
+     "P.pry"
+    ],
+    [
+     "T.burke"
+    ],
+    [
+     "T.kid"
+    ],
+    [
+     "T.noteloc"
+    ]
+   ],
+   "congealed": [],
+   "singletons": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "new_entrants": {},
+   "candidates": [],
+   "reemerged": {},
+   "pip_out": [
+    "C.people",
+    "F.multi",
+    "F.stun",
+    "F.uw",
+    "J.later",
+    "L.cbi",
+    "L.know",
+    "O.tapecord",
+    "P.heard",
+    "P.light",
+    "P.porch",
+    "P.pry",
+    "T.burke",
+    "T.kid",
+    "T.noteloc"
+   ],
+   "reentry_unattached": [],
+   "reentry_frust": 29
+  }
+ ],
+ "pip_entered0": [
+  {
+   "loop": 0,
+   "entered": {
+    "C.people": [
+     "Oasis recycle"
+    ],
+    "F.multi": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "F.stun": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "F.uw": [
+     "Oasis recycle"
+    ],
+    "J.later": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "L.cbi": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "L.house": [
+     "Oasis recycle"
+    ],
+    "L.know": [
+     "Oasis recycle"
+    ],
+    "O.tapecord": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "P.heard": [
+     "Oasis recycle"
+    ],
+    "P.light": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "P.porch": [
+     "Oasis recycle"
+    ],
+    "P.pry": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "S.audio": [
+     "open node (extract/fail kind on an unresolved contradiction)"
+    ],
+    "T.burke": [
+     "Oasis recycle"
+    ],
+    "T.kid": [
+     "Oasis recycle"
+    ],
+    "T.noteloc": [
+     "unattached (no admitted neighbour cluster of size>=3)"
+    ]
+   }
+  }
+ ],
+ "pip_final": [
+  "C.people",
+  "F.multi",
+  "F.stun",
+  "F.uw",
+  "J.later",
+  "L.cbi",
+  "L.know",
+  "O.tapecord",
+  "P.heard",
+  "P.light",
+  "P.porch",
+  "P.pry",
+  "T.burke",
+  "T.kid",
+  "T.noteloc"
+ ],
+ "final_main": {
+  "label": "final_main",
+  "ids": [
+   "C.file",
+   "C.proc",
+   "C.std",
+   "F.bode",
+   "F.clothes",
+   "F.cod",
+   "F.codis",
+   "F.genital",
+   "F.lacy",
+   "F.lig",
+   "F.nail",
+   "F.order",
+   "F.pine",
+   "F.retest",
+   "F.skull",
+   "J.gj",
+   "J.lacy",
+   "J.open",
+   "J.wolf",
+   "L.amt",
+   "L.film",
+   "L.house",
+   "L.long",
+   "L.noprint",
+   "L.six",
+   "L.south",
+   "L.text",
+   "O.bed",
+   "O.blanket",
+   "O.bowl",
+   "O.bowlprint",
+   "O.brush",
+   "O.cord",
+   "O.false",
+   "O.flash",
+   "O.garland",
+   "O.gown",
+   "O.items",
+   "O.pad",
+   "O.palm",
+   "O.pen",
+   "O.shoe",
+   "O.tapebuy",
+   "P.keys",
+   "P.latch",
+   "P.layout",
+   "P.locked",
+   "P.noforce",
+   "P.web",
+   "P.well",
+   "P.win",
+   "P.winold",
+   "S.audio",
+   "S.burke",
+   "S.clothes",
+   "S.deny",
+   "S.int",
+   "S.pine",
+   "S.read",
+   "S.same",
+   "T.911",
+   "T.found",
+   "T.french",
+   "T.handled",
+   "T.j10",
+   "T.last",
+   "T.nocall",
+   "T.note",
+   "T.open",
+   "T.rigor",
+   "T.scream",
+   "T.white"
+  ],
+  "gate": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "labels": [
+   "F.codis",
+   "T.found",
+   "J.lacy",
+   "F.codis",
+   "O.blanket",
+   "F.lig",
+   "F.codis",
+   "F.lig",
+   "J.lacy",
+   "F.lig",
+   "J.lacy",
+   "F.lig",
+   "F.lig",
+   "F.codis",
+   "F.lig",
+   "J.lacy",
+   "J.lacy",
+   "F.codis",
+   "J.lacy",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "O.false",
+   "F.lig",
+   "O.blanket",
+   "F.lig",
+   "F.lig",
+   "F.lig",
+   "F.lig",
+   "O.false",
+   "F.lig",
+   "O.blanket",
+   "O.blanket",
+   "F.lig",
+   "O.false",
+   "P.win",
+   "O.false",
+   "P.win",
+   "F.lig",
+   "P.keys",
+   "P.win",
+   "P.win",
+   "P.keys",
+   "P.keys",
+   "P.win",
+   "P.win",
+   "P.win",
+   "P.win",
+   "T.note",
+   "T.note",
+   "T.note",
+   "J.lacy",
+   "J.lacy",
+   "T.note",
+   "O.false",
+   "T.found",
+   "T.note",
+   "T.found",
+   "P.win",
+   "T.found",
+   "P.win",
+   "T.note",
+   "O.false",
+   "T.note",
+   "T.found",
+   "T.found",
+   "P.win",
+   "P.win"
+  ],
+  "w": [
+   0.008482841936465885,
+   0.009184067956139129,
+   0.01219752098771927,
+   0.017904873669349126,
+   0.012668915864164873,
+   0.017296713593931017,
+   0.0261744878707243,
+   0.017499146398223687,
+   0.02288362907843015,
+   0.025078266961667497,
+   0.020539481641030775,
+   0.008899231197947043,
+   0.006153168493787366,
+   0.012437869495543537,
+   0.015273816476604595,
+   0.018642710868839583,
+   0.026886798970585112,
+   0.015196003162340026,
+   0.013102602435273567,
+   0.009059969643125167,
+   0.008687688328708485,
+   0.011533991857265094,
+   0.015776508935862965,
+   0.009578225364191686,
+   0.01237452929963553,
+   0.014934637088292011,
+   0.014585313033867918,
+   0.010325841781425761,
+   0.01703382645275286,
+   0.00537113442810076,
+   0.003398287699788679,
+   0.017490371427233583,
+   0.01691314679110697,
+   0.01725844191721673,
+   0.006795196019154426,
+   0.012820834730930396,
+   0.015607014113660158,
+   0.009924486438921177,
+   0.01712281174259564,
+   0.010591148434740585,
+   0.016119079634545147,
+   0.011357870011160698,
+   0.01002398165065744,
+   0.012589303968095896,
+   0.012543084598571477,
+   0.01580358202769882,
+   0.009021204531744135,
+   0.011416124300445293,
+   0.014606724389591609,
+   0.01778628779328365,
+   0.02496541456271203,
+   0.014920227289829167,
+   0.005226789906764411,
+   0.006483355710783293,
+   0.010516290905885455,
+   0.025867185774938087,
+   0.014109124011539608,
+   0.00571570083016282,
+   0.010998830831948737,
+   0.012236409875817257,
+   0.012713422973639414,
+   0.015414868947068167,
+   0.013029918744466702,
+   0.01503964075886314,
+   0.02472358935681446,
+   0.01469925367579379,
+   0.012583570688174223,
+   0.01581305679182322,
+   0.015037314673586225,
+   0.0106448066413609,
+   0.011278512810424897,
+   0.013029918744466702
+  ],
+  "iterations": 37,
+  "converged": true,
+  "hist": [
+   {
+    "it": 1,
+    "thr": 0.65,
+    "H": 1.0,
+    "committed": 9,
+    "buffered": 62,
+    "recycled": 1,
+    "vetoes": 0,
+    "pulse": 729.0,
+    "levy_spike": 0.0,
+    "pressure": 0.0,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 6,
+    "dw": 0.012220368453464879,
+    "dp": 0.0,
+    "census_delta": 0.02042
+   },
+   {
+    "it": 2,
+    "thr": 0.65,
+    "H": 0.8875,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0054869684499314125,
+    "pressure": 0.00015363511659807953,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 10,
+    "dw": 0.0051948038108676625,
+    "dp": 0.00015363511659807953,
+    "census_delta": 0.01951
+   },
+   {
+    "it": 3,
+    "thr": 0.6501536351165981,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0035596933187293386,
+    "pressure": 0.00019953423871317316,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 0.0026914930032409957,
+    "dp": 4.589912211509363e-05,
+    "census_delta": 0.02293
+   },
+   {
+    "it": 4,
+    "thr": 0.6501995342387132,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0023109214970394782,
+    "pressure": 0.00019440305708066794,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 0.0011204685875247783,
+    "dp": 5.131181632505222e-06,
+    "census_delta": 0.02277
+   },
+   {
+    "it": 5,
+    "thr": 0.6501944030570806,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0015008850234627807,
+    "pressure": 0.000168386767759392,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 0.000562599380204018,
+    "dp": 2.6016289321275938e-05,
+    "census_delta": 0.02341
+   },
+   {
+    "it": 6,
+    "thr": 0.6501683867677595,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0009750630551131235,
+    "pressure": 0.00013675316458677225,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 0.0002709473266860815,
+    "dp": 3.163360317261975e-05,
+    "census_delta": 0.02356
+   },
+   {
+    "it": 7,
+    "thr": 0.6501367531645867,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0006335747644525692,
+    "pressure": 0.00010662965038607391,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 0.00014027631433092408,
+    "dp": 3.0123514200698347e-05,
+    "census_delta": 0.0237
+   },
+   {
+    "it": 8,
+    "thr": 0.6501066296503861,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.00041173229477697306,
+    "pressure": 8.08377770047033e-05,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 8.175480897849993e-05,
+    "dp": 2.5791873381370614e-05,
+    "census_delta": 0.02382
+   },
+   {
+    "it": 9,
+    "thr": 0.6500808377770048,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0002675874305695757,
+    "pressure": 6.003700310900526e-05,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 4.0497619234759405e-05,
+    "dp": 2.080077389569803e-05,
+    "census_delta": 0.02386
+   },
+   {
+    "it": 10,
+    "thr": 0.650060037003109,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.0001739155417056405,
+    "pressure": 4.3893687188611355e-05,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 2.391150625632825e-05,
+    "dp": 1.6143315920393908e-05,
+    "census_delta": 0.0239
+   },
+   {
+    "it": 11,
+    "thr": 0.6500438936871886,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 0.00011303822142241382,
+    "pressure": 3.1695966872424965e-05,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 1.1580517998589085e-05,
+    "dp": 1.219772031618639e-05,
+    "census_delta": 0.02389
+   },
+   {
+    "it": 12,
+    "thr": 0.6500316959668725,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 7.347193712653066e-05,
+    "pressure": 2.2659592706619087e-05,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 6.905594794415302e-06,
+    "dp": 9.036374165805879e-06,
+    "census_delta": 0.02393
+   },
+   {
+    "it": 13,
+    "thr": 0.6500226595927067,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 4.775553109019293e-05,
+    "pressure": 1.606589012982781e-05,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 3.3079278684540817e-06,
+    "dp": 6.593702576791276e-06,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 14,
+    "thr": 0.6500160658901298,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 3.1040576382855196e-05,
+    "pressure": 1.1311964723108023e-05,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 1.989016208025357e-06,
+    "dp": 4.753925406719787e-06,
+    "census_delta": 0.02393
+   },
+   {
+    "it": 15,
+    "thr": 0.6500113119647232,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 2.017615545103284e-05,
+    "pressure": 7.917709422649136e-06,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 9.473367521386014e-07,
+    "dp": 3.3942553004588876e-06,
+    "census_delta": 0.02393
+   },
+   {
+    "it": 16,
+    "thr": 0.6500079177094227,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 1.311440843364265e-05,
+    "pressure": 5.513714560863933e-06,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 5.738120679261646e-07,
+    "dp": 2.403994861785203e-06,
+    "census_delta": 0.0239
+   },
+   {
+    "it": 17,
+    "thr": 0.6500055137145608,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 8.524326354797089e-06,
+    "pressure": 3.822595602495875e-06,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 2.7248413860501974e-07,
+    "dp": 1.691118958368058e-06,
+    "census_delta": 0.02392
+   },
+   {
+    "it": 18,
+    "thr": 0.6500038225956025,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 5.540795599490319e-06,
+    "pressure": 2.6398294184080474e-06,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 1.6614414518776807e-07,
+    "dp": 1.1827661840878272e-06,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 19,
+    "thr": 0.6500026398294184,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 3.6015101552911102e-06,
+    "pressure": 1.816731406313382e-06,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 8.252952522075363e-08,
+    "dp": 8.230980120946655e-07,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 20,
+    "thr": 0.6500018167314063,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 2.3409786501153176e-06,
+    "pressure": 1.2464228163069273e-06,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 4.913332554354333e-08,
+    "dp": 5.703085900064547e-07,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 21,
+    "thr": 0.6500012464228163,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 1.521634875788262e-06,
+    "pressure": 8.527806071215741e-07,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 2.5430699216594244e-08,
+    "dp": 3.936422091853532e-07,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 22,
+    "thr": 0.6500008527806072,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 9.890621424998526e-07,
+    "pressure": 5.820011346190191e-07,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 1.491390793501024e-08,
+    "dp": 2.70779472502555e-07,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 23,
+    "thr": 0.6500005820011346,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 6.42890170089999e-07,
+    "pressure": 3.9630166226488236e-07,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 7.827656398062821e-09,
+    "dp": 1.856994723541367e-07,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 24,
+    "thr": 0.6500003963016623,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 4.1787851645345353e-07,
+    "pressure": 2.6929667893287024e-07,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 4.538261409031685e-09,
+    "dp": 1.2700498333201212e-07,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 25,
+    "thr": 0.650000269296679,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 2.7162099589059315e-07,
+    "pressure": 1.8264822919130228e-07,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 2.4075522304933816e-09,
+    "dp": 8.664844974156796e-08,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 26,
+    "thr": 0.6500001826482292,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 1.765536304513412e-07,
+    "pressure": 1.2366485062698403e-07,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 1.3834655990252465e-09,
+    "dp": 5.8983378564318245e-08,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 27,
+    "thr": 0.6500001236648506,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 1.1475985270192776e-07,
+    "pressure": 8.35954287831936e-08,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 7.400747063790458e-10,
+    "dp": 4.006942184379043e-08,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 28,
+    "thr": 0.6500000835954288,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 7.459390130664766e-08,
+    "pressure": 5.642565794566198e-08,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 4.222997992964217e-10,
+    "dp": 2.7169770837531624e-08,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 29,
+    "thr": 0.650000056425658,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 4.84860345369247e-08,
+    "pressure": 3.8034286631714175e-08,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 2.273975244215798e-10,
+    "dp": 1.8391371313947804e-08,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 30,
+    "thr": 0.6500000380342866,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 3.151592182886842e-08,
+    "pressure": 2.560473212182253e-08,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 1.2903343671322176e-10,
+    "dp": 1.2429554509891646e-08,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 31,
+    "thr": 0.6500000256047321,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 2.0485348962799345e-08,
+    "pressure": 1.7216665650143024e-08,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 6.984640296692213e-11,
+    "dp": 8.388066471679505e-09,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 32,
+    "thr": 0.6500000172166657,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 1.3315476590761099e-08,
+    "pressure": 1.1563666017134277e-08,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 3.9455674838428934e-11,
+    "dp": 5.6529996330087475e-09,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 33,
+    "thr": 0.650000011563666,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 8.655059681619327e-09,
+    "pressure": 7.75872458222262e-09,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 2.1447611048275306e-11,
+    "dp": 3.804941434911657e-09,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 34,
+    "thr": 0.6500000077587246,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 5.62578869846152e-09,
+    "pressure": 5.200693062001626e-09,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 1.2071676991354252e-11,
+    "dp": 2.558031520220994e-09,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 35,
+    "thr": 0.6500000052006931,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 3.656762584760525e-09,
+    "pressure": 3.482839842674352e-09,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 6.5843545893340405e-12,
+    "dp": 1.717853219327274e-09,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 36,
+    "thr": 0.6500000034828398,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 2.376895545218926e-09,
+    "pressure": 2.3303989730044584e-09,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 3.69506855668611e-12,
+    "dp": 1.1524408696698935e-09,
+    "census_delta": 0.02391
+   },
+   {
+    "it": 37,
+    "thr": 0.650000002330399,
+    "H": 0.9,
+    "committed": 8,
+    "buffered": 64,
+    "recycled": 0,
+    "vetoes": 0,
+    "pulse": 733.0,
+    "levy_spike": 1.5449821031070106e-09,
+    "pressure": 1.5580188313398944e-09,
+    "relay_pressure": 0.0,
+    "relay_limit": 0.2,
+    "relay_coherent": true,
+    "isolated": null,
+    "n_clusters": 9,
+    "dw": 2.020980605088596e-12,
+    "dp": 7.723801416645641e-10,
+    "census_delta": 0.02391
+   }
+  ],
+  "vetoes": 0,
+  "frust": [
+   [
+    "S.clothes",
+    "F.clothes",
+    "contradict"
+   ],
+   [
+    "S.burke",
+    "S.audio",
+    "contradict"
+   ],
+   [
+    "T.white",
+    "T.911",
+    "contradict"
+   ],
+   [
+    "S.read",
+    "T.note",
+    "contradict"
+   ],
+   [
+    "O.brush",
+    "O.cord",
+    "support"
+   ],
+   [
+    "F.lig",
+    "F.cod",
+    "support"
+   ],
+   [
+    "O.gown",
+    "O.blanket",
+    "support"
+   ],
+   [
+    "F.lacy",
+    "F.codis",
+    "support"
+   ],
+   [
+    "F.retest",
+    "F.codis",
+    "support"
+   ],
+   [
+    "T.french",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.white",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.j10",
+    "P.win",
+    "support"
+   ],
+   [
+    "T.found",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.scream",
+    "P.layout",
+    "support"
+   ],
+   [
+    "P.noforce",
+    "P.keys",
+    "support"
+   ],
+   [
+    "P.win",
+    "P.winold",
+    "support"
+   ],
+   [
+    "O.bowl",
+    "F.pine",
+    "support"
+   ],
+   [
+    "P.win",
+    "P.noforce",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.shoe",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.palm",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.well",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.web",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.latch",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.nail",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.codis",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.bode",
+    "same_lever"
+   ],
+   [
+    "T.rigor",
+    "F.pine",
+    "same_lever"
+   ],
+   [
+    "F.skull",
+    "F.lig",
+    "same_lever"
+   ],
+   [
+    "L.south",
+    "P.keys",
+    "same_lever"
+   ]
+  ],
+  "frust_before": [
+   [
+    "S.clothes",
+    "F.clothes",
+    "contradict"
+   ],
+   [
+    "S.burke",
+    "S.audio",
+    "contradict"
+   ],
+   [
+    "J.wolf",
+    "J.gj",
+    "contradict"
+   ],
+   [
+    "T.white",
+    "T.911",
+    "contradict"
+   ],
+   [
+    "S.read",
+    "T.note",
+    "contradict"
+   ],
+   [
+    "O.brush",
+    "O.cord",
+    "support"
+   ],
+   [
+    "F.lig",
+    "F.cod",
+    "support"
+   ],
+   [
+    "O.gown",
+    "O.blanket",
+    "support"
+   ],
+   [
+    "F.lacy",
+    "F.codis",
+    "support"
+   ],
+   [
+    "F.retest",
+    "F.codis",
+    "support"
+   ],
+   [
+    "T.french",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.white",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.j10",
+    "P.win",
+    "support"
+   ],
+   [
+    "T.found",
+    "P.latch",
+    "support"
+   ],
+   [
+    "T.scream",
+    "P.layout",
+    "support"
+   ],
+   [
+    "P.noforce",
+    "P.keys",
+    "support"
+   ],
+   [
+    "P.win",
+    "P.winold",
+    "support"
+   ],
+   [
+    "O.bowl",
+    "F.pine",
+    "support"
+   ],
+   [
+    "P.win",
+    "P.noforce",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.shoe",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "O.palm",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.well",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.web",
+    "same_lever"
+   ],
+   [
+    "T.j10",
+    "P.latch",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.nail",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.codis",
+    "same_lever"
+   ],
+   [
+    "J.lacy",
+    "F.bode",
+    "same_lever"
+   ],
+   [
+    "T.rigor",
+    "F.pine",
+    "same_lever"
+   ],
+   [
+    "F.skull",
+    "F.lig",
+    "same_lever"
+   ],
+   [
+    "L.south",
+    "P.keys",
+    "same_lever"
+   ]
+  ],
+  "locked": [
+   [
+    "S.pine",
+    "F.pine",
+    "contradict"
+   ],
+   [
+    "P.locked",
+    "P.win",
+    "contradict"
+   ],
+   [
+    "P.noforce",
+    "P.well",
+    "contradict"
+   ],
+   [
+    "P.well",
+    "P.winold",
+    "contradict"
+   ],
+   [
+    "F.bode",
+    "F.lacy",
+    "contradict"
+   ],
+   [
+    "J.wolf",
+    "J.gj",
+    "contradict"
+   ]
+  ],
+  "resolved": {
+   "J.wolf|J.gj": [
+    "C.std"
+   ]
+  },
+  "supersede": [],
+  "lock_frac": {
+   "C.file": 1.0,
+   "C.proc": 1.0,
+   "C.std": 1.0,
+   "F.bode": 0.75,
+   "F.clothes": 0.6666666666666666,
+   "F.cod": 0.75,
+   "F.codis": 0.4,
+   "F.genital": 1.0,
+   "F.lacy": 0.75,
+   "F.lig": 0.3333333333333333,
+   "F.nail": 0.5,
+   "F.order": 1.0,
+   "F.pine": 0.3333333333333333,
+   "F.retest": 0.75,
+   "F.skull": 0.8,
+   "J.gj": 1.0,
+   "J.lacy": 0.5714285714285714,
+   "J.open": 1.0,
+   "J.wolf": 1.0,
+   "L.amt": 1.0,
+   "L.film": 1.0,
+   "L.house": 1.0,
+   "L.long": 1.0,
+   "L.noprint": 1.0,
+   "L.six": 1.0,
+   "L.south": 0.8,
+   "L.text": 1.0,
+   "O.bed": 1.0,
+   "O.blanket": 0.5,
+   "O.bowl": 0.75,
+   "O.bowlprint": 1.0,
+   "O.brush": 0.6666666666666666,
+   "O.cord": 0.8,
+   "O.false": 1.0,
+   "O.flash": 1.0,
+   "O.garland": 1.0,
+   "O.gown": 0.75,
+   "O.items": 1.0,
+   "O.pad": 1.0,
+   "O.palm": 0.75,
+   "O.pen": 1.0,
+   "O.shoe": 0.6666666666666666,
+   "O.tapebuy": 1.0,
+   "P.keys": 0.3333333333333333,
+   "P.latch": 0.42857142857142855,
+   "P.layout": 0.6666666666666666,
+   "P.locked": 1.0,
+   "P.noforce": 0.5,
+   "P.web": 0.5,
+   "P.well": 0.9166666666666666,
+   "P.win": 0.6666666666666666,
+   "P.winold": 0.75,
+   "S.audio": 0.6666666666666666,
+   "S.burke": 0.6666666666666666,
+   "S.clothes": 0.6666666666666666,
+   "S.deny": 1.0,
+   "S.int": 1.0,
+   "S.pine": 1.0,
+   "S.read": 0.6666666666666666,
+   "S.same": 1.0,
+   "T.911": 0.6666666666666666,
+   "T.found": 0.8333333333333334,
+   "T.french": 0.6666666666666666,
+   "T.handled": 1.0,
+   "T.j10": 0.4,
+   "T.last": 1.0,
+   "T.nocall": 1.0,
+   "T.note": 0.9,
+   "T.open": 1.0,
+   "T.rigor": 0.75,
+   "T.scream": 0.5,
+   "T.white": 0.5
+  },
+  "nov": {
+   "C.file": 0.9186046511627907,
+   "C.proc": 0.6627906976744186,
+   "C.std": 0.6744186046511628,
+   "F.bode": 0.8372093023255814,
+   "F.clothes": 0.011627906976744186,
+   "F.cod": 0.4186046511627907,
+   "F.codis": 0.8488372093023255,
+   "F.genital": 0.43023255813953487,
+   "F.lacy": 0.8604651162790697,
+   "F.lig": 0.4418604651162791,
+   "F.nail": 0.3953488372093023,
+   "F.order": 0.45348837209302323,
+   "F.pine": 0.46511627906976744,
+   "F.retest": 0.9069767441860465,
+   "F.skull": 0.47674418604651164,
+   "J.gj": 0.8837209302325582,
+   "J.lacy": 0.872093023255814,
+   "J.open": 0.9302325581395349,
+   "J.wolf": 0.6976744186046512,
+   "L.amt": 0.9534883720930233,
+   "L.film": 0.9651162790697675,
+   "L.house": 0.29069767441860467,
+   "L.long": 0.7093023255813954,
+   "L.noprint": 0.9767441860465116,
+   "L.six": 0.7209302325581395,
+   "L.south": 0.7325581395348837,
+   "L.text": 0.046511627906976744,
+   "O.bed": 0.7441860465116279,
+   "O.blanket": 0.4883720930232558,
+   "O.bowl": 0.5,
+   "O.bowlprint": 0.9883720930232558,
+   "O.brush": 0.5116279069767442,
+   "O.cord": 0.3023255813953488,
+   "O.false": 0.7558139534883721,
+   "O.flash": 0.5232558139534884,
+   "O.garland": 0.313953488372093,
+   "O.gown": 0.5348837209302325,
+   "O.items": 0.7674418604651163,
+   "O.pad": 0.5465116279069767,
+   "O.palm": 0.5581395348837209,
+   "O.pen": 0.5697674418604651,
+   "O.shoe": 0.5813953488372093,
+   "O.tapebuy": 0.5930232558139535,
+   "P.keys": 0.06976744186046512,
+   "P.latch": 0.08139534883720931,
+   "P.layout": 0.09302325581395349,
+   "P.locked": 0.10465116279069768,
+   "P.noforce": 0.11627906976744186,
+   "P.web": 0.6046511627906976,
+   "P.well": 0.7906976744186046,
+   "P.win": 0.6162790697674418,
+   "P.winold": 0.3372093023255814,
+   "S.audio": 0.627906976744186,
+   "S.burke": 0.13953488372093023,
+   "S.clothes": 0.1511627906976744,
+   "S.deny": 0.8023255813953488,
+   "S.int": 0.3488372093023256,
+   "S.pine": 0.6395348837209303,
+   "S.read": 0.36046511627906974,
+   "S.same": 0.6511627906976745,
+   "T.911": 0.16279069767441862,
+   "T.found": 0.18604651162790697,
+   "T.french": 0.19767441860465115,
+   "T.handled": 0.37209302325581395,
+   "T.j10": 0.813953488372093,
+   "T.last": 0.22093023255813954,
+   "T.nocall": 0.23255813953488372,
+   "T.note": 0.2441860465116279,
+   "T.open": 0.26744186046511625,
+   "T.rigor": 0.27906976744186046,
+   "T.scream": 0.8255813953488372,
+   "T.white": 0.38372093023255816
+  },
+  "ten": {
+   "C.file": 0.0,
+   "C.proc": 0.0,
+   "C.std": 0.0,
+   "F.bode": 0.45,
+   "F.clothes": 0.5833333333333334,
+   "F.cod": 0.25,
+   "F.codis": 0.6,
+   "F.genital": 0.0,
+   "F.lacy": 0.45,
+   "F.lig": 0.6666666666666667,
+   "F.nail": 0.5,
+   "F.order": 0.0,
+   "F.pine": 0.9166666666666667,
+   "F.retest": 0.25,
+   "F.skull": 0.19999999999999996,
+   "J.gj": 0.25,
+   "J.lacy": 0.4285714285714286,
+   "J.open": 0.0,
+   "J.wolf": 0.25,
+   "L.amt": 0.0,
+   "L.film": 0.0,
+   "L.house": 0.0,
+   "L.long": 0.0,
+   "L.noprint": 0.0,
+   "L.six": 0.0,
+   "L.south": 0.19999999999999996,
+   "L.text": 0.0,
+   "O.bed": 0.0,
+   "O.blanket": 0.5,
+   "O.bowl": 0.25,
+   "O.bowlprint": 0.0,
+   "O.brush": 0.33333333333333337,
+   "O.cord": 0.19999999999999996,
+   "O.false": 0.0,
+   "O.flash": 0.0,
+   "O.garland": 0.0,
+   "O.gown": 0.25,
+   "O.items": 0.0,
+   "O.pad": 0.0,
+   "O.palm": 0.25,
+   "O.pen": 0.0,
+   "O.shoe": 0.33333333333333337,
+   "O.tapebuy": 0.0,
+   "P.keys": 0.6666666666666667,
+   "P.latch": 0.5714285714285714,
+   "P.layout": 0.33333333333333337,
+   "P.locked": 0.25,
+   "P.noforce": 0.7,
+   "P.web": 0.5,
+   "P.well": 0.23717948717948723,
+   "P.win": 0.43333333333333335,
+   "P.winold": 0.45,
+   "S.audio": 0.5833333333333334,
+   "S.burke": 0.5833333333333334,
+   "S.clothes": 0.5833333333333334,
+   "S.deny": 0.0,
+   "S.int": 0.0,
+   "S.pine": 0.25,
+   "S.read": 0.5833333333333334,
+   "S.same": 0.0,
+   "T.911": 0.5833333333333334,
+   "T.found": 0.16666666666666663,
+   "T.french": 0.33333333333333337,
+   "T.handled": 0.0,
+   "T.j10": 0.6,
+   "T.last": 0.0,
+   "T.nocall": 0.0,
+   "T.note": 0.1909090909090909,
+   "T.open": 0.0,
+   "T.rigor": 0.25,
+   "T.scream": 0.5,
+   "T.white": 0.7
+  },
+  "coh": {
+   "C.file": 0.8333333333333333,
+   "C.proc": 1.0,
+   "C.std": 1.0,
+   "F.bode": 0.5416666666666666,
+   "F.clothes": 0.8333333333333333,
+   "F.cod": 0.875,
+   "F.codis": 0.7,
+   "F.genital": 1.0,
+   "F.lacy": 0.7083333333333333,
+   "F.lig": 0.6666666666666666,
+   "F.nail": 0.5833333333333333,
+   "F.order": 0.6666666666666666,
+   "F.pine": 0.5,
+   "F.retest": 0.7083333333333333,
+   "F.skull": 0.9,
+   "J.gj": 1.0,
+   "J.lacy": 0.7857142857142857,
+   "J.open": 0.8333333333333333,
+   "J.wolf": 0.8333333333333333,
+   "L.amt": 0.6666666666666666,
+   "L.film": 0.6666666666666666,
+   "L.house": 0.6666666666666666,
+   "L.long": 0.8333333333333333,
+   "L.noprint": 0.6666666666666666,
+   "L.six": 0.6666666666666666,
+   "L.south": 0.5666666666666667,
+   "L.text": 1.0,
+   "O.bed": 0.6666666666666666,
+   "O.blanket": 0.5833333333333333,
+   "O.bowl": 0.7083333333333333,
+   "O.bowlprint": 0.6666666666666666,
+   "O.brush": 0.8333333333333333,
+   "O.cord": 0.9,
+   "O.false": 0.8333333333333333,
+   "O.flash": 0.6666666666666666,
+   "O.garland": 1.0,
+   "O.gown": 0.7083333333333333,
+   "O.items": 0.6666666666666666,
+   "O.pad": 1.0,
+   "O.palm": 0.7083333333333333,
+   "O.pen": 0.8333333333333333,
+   "O.shoe": 0.6666666666666666,
+   "O.tapebuy": 0.6666666666666666,
+   "P.keys": 0.5,
+   "P.latch": 0.7142857142857143,
+   "P.layout": 0.8333333333333333,
+   "P.locked": 1.0,
+   "P.noforce": 0.75,
+   "P.web": 0.5833333333333333,
+   "P.well": 0.625,
+   "P.win": 0.8333333333333333,
+   "P.winold": 0.7083333333333333,
+   "S.audio": 0.6666666666666666,
+   "S.burke": 0.6666666666666666,
+   "S.clothes": 0.8333333333333333,
+   "S.deny": 1.0,
+   "S.int": 1.0,
+   "S.pine": 0.8333333333333333,
+   "S.read": 0.6666666666666666,
+   "S.same": 0.8333333333333333,
+   "T.911": 0.8333333333333333,
+   "T.found": 0.9166666666666667,
+   "T.french": 0.8333333333333333,
+   "T.handled": 1.0,
+   "T.j10": 0.5333333333333333,
+   "T.last": 1.0,
+   "T.nocall": 1.0,
+   "T.note": 0.95,
+   "T.open": 1.0,
+   "T.rigor": 0.875,
+   "T.scream": 0.5833333333333333,
+   "T.white": 0.5833333333333333
+  },
+  "unattached": [],
+  "inversion": true,
+  "n_comp": 1,
+  "frust_level": 0.19863013698630136,
+  "levy_total": 27117.0,
+  "transcriber": {
+   "n": 185,
+   "critical": 37,
+   "kinds": [
+    "colonize",
+    "exit"
+   ]
+  },
+  "relay_critical_texts": 0,
+  "sponge": {
+   "fill_final": {
+    "census_delta": 0.0,
+    "levy": 0.0,
+    "heat": 0.0,
+    "load": 0.0
+   },
+   "inflow": {
+    "census_delta": 0.22606999999999655,
+    "levy": 27117.0,
+    "heat": 29.0,
+    "load": 29.575000000000017
+   },
+   "out": {
+    "census_delta": 0.22606999999999658,
+    "levy": 27117.0,
+    "heat": 29.000000000000007,
+    "load": 6.660103845937171
+   },
+   "spill": {
+    "census_delta": 0.0,
+    "levy": 0.0,
+    "heat": 0.0,
+    "load": 22.91489615406283
+   },
+   "sat_steps": {
+    "census_delta": 0,
+    "levy": 0,
+    "heat": 0,
+    "load": 0
+   },
+   "conservation_ok": true
+  },
+  "genesis_closed": true
+ },
+ "census": {
+  "main": 72,
+  "pip": 15,
+  "total": 87,
+  "ok": true
+ },
+ "final_congeal": [
+  [
+   "C.people"
+  ],
+  [
+   "F.multi"
+  ],
+  [
+   "F.stun"
+  ],
+  [
+   "F.uw"
+  ],
+  [
+   "J.later"
+  ],
+  [
+   "L.cbi"
+  ],
+  [
+   "L.know"
+  ],
+  [
+   "O.tapecord"
+  ],
+  [
+   "P.heard"
+  ],
+  [
+   "P.light"
+  ],
+  [
+   "P.porch"
+  ],
+  [
+   "P.pry"
+  ],
+  [
+   "T.burke"
+  ],
+  [
+   "T.kid"
+  ],
+  [
+   "T.noteloc"
+  ]
+ ],
+ "decomp": {
+  "domains": [
+   "Context",
+   "Forensic",
+   "Legal",
+   "Note",
+   "Object",
+   "Space",
+   "Statement",
+   "Timeline"
+  ],
+  "Wsh": {
+   "Context": {
+    "members": [
+     "C.std",
+     "C.file",
+     "C.proc",
+     "C.people"
+    ],
+    "share": 0.0061823802163833074,
+    "w_mass": 0.030456556032041275,
+    "d_mass": 0.006182380216383307,
+    "gate_mismatch": 0
+   },
+   "Forensic": {
+    "members": [
+     "F.cod",
+     "F.skull",
+     "F.order",
+     "F.lig",
+     "F.genital",
+     "F.pine",
+     "F.stun",
+     "F.uw",
+     "F.nail",
+     "F.codis",
+     "F.bode",
+     "F.lacy",
+     "F.multi",
+     "F.retest",
+     "F.clothes"
+    ],
+    "share": 0.20600574078162948,
+    "w_mass": 0.24693554532972664,
+    "d_mass": 0.20600574078162945,
+    "gate_mismatch": 1
+   },
+   "Legal": {
+    "members": [
+     "J.gj",
+     "J.lacy",
+     "J.later",
+     "J.wolf",
+     "J.open"
+    ],
+    "share": 0.06668138661956283,
+    "w_mass": 0.0759061786469148,
+    "d_mass": 0.06668138661956283,
+    "gate_mismatch": 0
+   },
+   "Note": {
+    "members": [
+     "L.text",
+     "L.long",
+     "L.amt",
+     "L.film",
+     "L.south",
+     "L.noprint",
+     "L.six",
+     "L.cbi",
+     "L.know",
+     "L.house"
+    ],
+    "share": 0.09947008169573858,
+    "w_mass": 0.09914568323026574,
+    "d_mass": 0.09947008169573858,
+    "gate_mismatch": 1
+   },
+   "Object": {
+    "members": [
+     "O.pad",
+     "O.pen",
+     "O.false",
+     "O.brush",
+     "O.cord",
+     "O.tapecord",
+     "O.tapebuy",
+     "O.flash",
+     "O.bowl",
+     "O.bowlprint",
+     "O.gown",
+     "O.blanket",
+     "O.shoe",
+     "O.palm",
+     "O.items",
+     "O.bed",
+     "O.garland"
+    ],
+    "share": 0.2020313534996688,
+    "w_mass": 0.20332940603053454,
+    "d_mass": 0.20203135349966878,
+    "gate_mismatch": 0
+   },
+   "Space": {
+    "members": [
+     "P.noforce",
+     "P.locked",
+     "P.win",
+     "P.well",
+     "P.winold",
+     "P.web",
+     "P.pry",
+     "P.latch",
+     "P.layout",
+     "P.porch",
+     "P.keys",
+     "P.heard",
+     "P.light"
+    ],
+    "share": 0.13866195628173988,
+    "w_mass": 0.1192920776319593,
+    "d_mass": 0.13866195628173988,
+    "gate_mismatch": 1
+   },
+   "Statement": {
+    "members": [
+     "S.clothes",
+     "S.pine",
+     "S.burke",
+     "S.audio",
+     "S.read",
+     "S.same",
+     "S.int",
+     "S.deny"
+    ],
+    "share": 0.0684477809671009,
+    "w_mass": 0.07162158735453882,
+    "d_mass": 0.0684477809671009,
+    "gate_mismatch": 1
+   },
+   "Timeline": {
+    "members": [
+     "T.last",
+     "T.kid",
+     "T.note",
+     "T.noteloc",
+     "T.911",
+     "T.open",
+     "T.french",
+     "T.white",
+     "T.j10",
+     "T.found",
+     "T.handled",
+     "T.rigor",
+     "T.nocall",
+     "T.scream",
+     "T.burke"
+    ],
+    "share": 0.2125193199381762,
+    "w_mass": 0.15331296574401881,
+    "d_mass": 0.2125193199381762,
+    "gate_mismatch": 2
+   }
+  },
+  "deltas": {
+   "Context": 0.7971109652002626,
+   "Forensic": 0.2657487648821576,
+   "Legal": 0.1215913581873271,
+   "Note": 0.10322743318204741,
+   "Object": 0.006393547435203856,
+   "Space": 0.2623773996143851,
+   "Statement": 0.14426137950293216,
+   "Timeline": 0.48621094514382623
+  },
+  "reg": {
+   "Context": {
+    "flights": 3046,
+    "status": "ok"
+   },
+   "Forensic": {
+    "flights": 24694,
+    "status": "ok"
+   },
+   "Legal": {
+    "flights": 7591,
+    "status": "ok"
+   },
+   "Note": {
+    "flights": 9915,
+    "status": "ok"
+   },
+   "Object": {
+    "flights": 20333,
+    "status": "ok"
+   },
+   "Space": {
+    "flights": 11929,
+    "status": "ok"
+   },
+   "Statement": {
+    "flights": 7162,
+    "status": "ok"
+   },
+   "Timeline": {
+    "flights": 15331,
+    "status": "ok"
+   }
+  },
+  "loc": {
+   "Context": {
+    "flights": 618,
+    "status": "ok"
+   },
+   "Forensic": {
+    "flights": 20601,
+    "status": "degraded"
+   },
+   "Legal": {
+    "flights": 6668,
+    "status": "ok"
+   },
+   "Note": {
+    "flights": 9947,
+    "status": "degraded"
+   },
+   "Object": {
+    "flights": 20203,
+    "status": "ok"
+   },
+   "Space": {
+    "flights": 13866,
+    "status": "degraded"
+   },
+   "Statement": {
+    "flights": 6845,
+    "status": "degraded"
+   },
+   "Timeline": {
+    "flights": 21252,
+    "status": "degraded"
+   }
+  },
+  "relay_ticks": [
+   {
+    "tick": 1,
+    "pulse": 79,
+    "pressure": 0,
+    "limit": 0.2,
+    "coherent": false,
+    "isolated": "Context",
+    "total": 99382
+   },
+   {
+    "tick": 2,
+    "pulse": 79,
+    "pressure": 0,
+    "limit": 0.2,
+    "coherent": false,
+    "isolated": "Context",
+    "total": 99382
+   },
+   {
+    "tick": 3,
+    "pulse": 79,
+    "pressure": 0,
+    "limit": 0.2,
+    "coherent": false,
+    "isolated": "Context",
+    "total": 99382
+   },
+   {
+    "tick": 4,
+    "pulse": 79,
+    "pressure": 0,
+    "limit": 0.2,
+    "coherent": false,
+    "isolated": "Context",
+    "total": 99382
+   },
+   {
+    "tick": 5,
+    "pulse": 79,
+    "pressure": 0,
+    "limit": 0.2,
+    "coherent": false,
+    "isolated": "Context",
+    "total": 99382
+   },
+   {
+    "tick": 6,
+    "pulse": 79,
+    "pressure": 0,
+    "limit": 0.2,
+    "coherent": false,
+    "isolated": "Context",
+    "total": 99382
+   }
+  ],
+  "D_summary": {
+   "Context": {
+    "n": 4,
+    "iters": 4,
+    "clusters": 3,
+    "frust": 0,
+    "committed": 2,
+    "recycled": 1
+   },
+   "Forensic": {
+    "n": 15,
+    "iters": 23,
+    "clusters": 4,
+    "frust": 5,
+    "committed": 3,
+    "recycled": 2
+   },
+   "Legal": {
+    "n": 5,
+    "iters": 4,
+    "clusters": 5,
+    "frust": 0,
+    "committed": 3,
+    "recycled": 0
+   },
+   "Note": {
+    "n": 10,
+    "iters": 20,
+    "clusters": 1,
+    "frust": 1,
+    "committed": 1,
+    "recycled": 1
+   },
+   "Object": {
+    "n": 17,
+    "iters": 34,
+    "clusters": 4,
+    "frust": 4,
+    "committed": 1,
+    "recycled": 0
+   },
+   "Space": {
+    "n": 13,
+    "iters": 29,
+    "clusters": 1,
+    "frust": 6,
+    "committed": 2,
+    "recycled": 3
+   },
+   "Statement": {
+    "n": 8,
+    "iters": 38,
+    "clusters": 4,
+    "frust": 1,
+    "committed": 1,
+    "recycled": 1
+   },
+   "Timeline": {
+    "n": 15,
+    "iters": 25,
+    "clusters": 3,
+    "frust": 1,
+    "committed": 1,
+    "recycled": 0
+   }
+  }
+ },
+ "equiv": [
+  {
+   "id": "OP1",
+   "desc": "Timeline spine holds: T.last~T.note in one cluster and T.911~T.found in one cluster",
+   "W": true,
+   "D": false,
+   "R": false,
+   "match_RW": false,
+   "match_DW": false
+  },
+  {
+   "id": "OP2",
+   "desc": "Injury set coheres: F.cod, F.skull, F.lig, F.genital in one cluster",
+   "W": true,
+   "D": true,
+   "R": true,
+   "match_RW": true,
+   "match_DW": true
+  },
+  {
+   "id": "OP3",
+   "desc": "Ligature provenance conflict (O.tapecord vs O.brush) is present and unresolved",
+   "W": true,
+   "D": true,
+   "R": true,
+   "match_RW": true,
+   "match_DW": true
+  },
+  {
+   "id": "OP4",
+   "desc": "Note-authorship conflict (L.six vs L.cbi) is present and unresolved",
+   "W": true,
+   "D": true,
+   "R": true,
+   "match_RW": true,
+   "match_DW": true
+  },
+  {
+   "id": "OP5",
+   "desc": "DNA conflicts (F.bode vs F.lacy; F.lacy vs F.multi) are present and unresolved",
+   "W": true,
+   "D": true,
+   "R": true,
+   "match_RW": true,
+   "match_DW": true
+  },
+  {
+   "id": "OP6",
+   "desc": "Access conflict (P.noforce vs P.well) is present and unresolved",
+   "W": true,
+   "D": true,
+   "R": true,
+   "match_RW": true,
+   "match_DW": true
+  },
+  {
+   "id": "OP7",
+   "desc": "Statement-vs-record conflicts (S.pine vs F.pine; S.clothes vs F.clothes) are present and unresolved",
+   "W": true,
+   "D": true,
+   "R": true,
+   "match_RW": true,
+   "match_DW": true
+  },
+  {
+   "id": "OP8",
+   "desc": "Legal-standards rule: J.wolf vs J.gj resolved by C.std, while J.lacy vs J.later stays unresolved",
+   "W": true,
+   "D": false,
+   "R": true,
+   "match_RW": true,
+   "match_DW": false
+  },
+  {
+   "id": "OP9",
+   "desc": "Kidnap frame is not admitted (T.kid recycled)",
+   "W": true,
+   "D": false,
+   "R": false,
+   "match_RW": false,
+   "match_DW": false
+  },
+  {
+   "id": "OP10",
+   "desc": "Cellar-room check cluster: T.french, T.white, P.latch in one cluster",
+   "W": true,
+   "D": false,
+   "R": true,
+   "match_RW": true,
+   "match_DW": false
+  }
+ ],
+ "Rlabels_clusters": {
+  "Object:O.pad": [
+   "O.pad",
+   "O.pen",
+   "O.false",
+   "O.flash",
+   "O.bowl",
+   "O.bowlprint"
+  ],
+  "Object:O.brush": [
+   "O.brush",
+   "O.cord",
+   "O.tapecord",
+   "O.tapebuy",
+   "O.items",
+   "O.bed"
+  ],
+  "Object:O.blanket": [
+   "O.gown",
+   "O.blanket",
+   "O.garland"
+  ],
+  "Space:P.well": [
+   "O.shoe",
+   "P.noforce",
+   "P.locked",
+   "P.win",
+   "P.well",
+   "P.winold",
+   "P.web",
+   "P.pry"
+  ],
+  "Timeline:T.last": [
+   "O.palm",
+   "T.last",
+   "T.kid",
+   "T.note",
+   "T.911",
+   "T.french",
+   "T.white",
+   "T.j10",
+   "T.nocall",
+   "T.scream",
+   "T.burke",
+   "P.latch",
+   "P.layout",
+   "P.light",
+   "S.pine",
+   "S.burke",
+   "S.audio"
+  ],
+  "Timeline:T.noteloc": [
+   "T.noteloc"
+  ],
+  "Timeline:T.handled": [
+   "T.open",
+   "T.found",
+   "T.handled",
+   "T.rigor",
+   "F.pine",
+   "C.proc"
+  ],
+  "Forensic:F.lig": [
+   "F.cod",
+   "F.skull",
+   "F.order",
+   "F.lig",
+   "F.genital",
+   "F.stun"
+  ],
+  "Forensic:F.codis": [
+   "F.nail",
+   "F.codis",
+   "F.bode",
+   "F.lacy",
+   "F.multi",
+   "F.retest",
+   "J.lacy"
+  ],
+  "Note:L.six": [
+   "L.text",
+   "L.long",
+   "L.amt",
+   "L.film",
+   "L.south",
+   "L.noprint",
+   "L.six",
+   "L.cbi",
+   "L.house",
+   "S.read"
+  ],
+  "Statement:S.deny": [
+   "S.same",
+   "S.int",
+   "S.deny",
+   "J.gj",
+   "J.later",
+   "J.wolf",
+   "C.std"
+  ],
+  "Legal:J.open": [
+   "J.open",
+   "C.file"
+  ]
+ },
+ "class_code": {
+  "codes": {
+   "O.pad": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "house paper and pen are expected if household-origin; an outside actor needs time and access inside the house",
+    "dom": "Object",
+    "levy": 14.0
+   },
+   "O.pen": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "house pen replaced by the phone: same logic as O.pad",
+    "dom": "Object",
+    "levy": 14.0
+   },
+   "O.false": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "abandoned first start on house pad: same logic as O.pad",
+    "dom": "Object",
+    "levy": 14.0
+   },
+   "O.brush": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "handle from a basement paint tote; an outside actor needs prior knowledge of the house or to roam the basement",
+    "dom": "Object",
+    "levy": 14.0
+   },
+   "O.tapecord": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "S",
+    "why": "tape and cord not sourced to the house: expected if brought in; household class needs an unseen supply",
+    "dom": "Object",
+    "levy": 4.0
+   },
+   "O.bed": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "cord-type fibres on her bed per civil record: easier if materials entered upstairs from outside; household class needs the same cord handled upstairs",
+    "dom": "Object",
+    "levy": 4.0
+   },
+   "O.items": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "unowned items in and outside the house per civil record: ownership unresolved",
+    "dom": "Object",
+    "levy": 4.0
+   },
+   "O.shoe": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "unmatched, undated shoeprint: could pre-date the event",
+    "dom": "Object",
+    "levy": 4.0
+   },
+   "O.palm": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "unmatched palm print on the cellar door: could be innocent and undated",
+    "dom": "Object",
+    "levy": 4.0
+   },
+   "O.blanket": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "unidentified hair on the blanket: transfer path unknown",
+    "dom": "Object",
+    "levy": 14.0
+   },
+   "O.bowl": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "bowl and spoon out with fruit in the digestive tract: an outside actor needs a reason to serve food; household class fits the parents' non-recollection being an error or omission",
+    "dom": "Object",
+    "levy": 4.0
+   },
+   "F.pine": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "fruit eaten some hours before death while parents recall none",
+    "dom": "Forensic",
+    "levy": 4.0
+   },
+   "F.genital": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "assault injury reported as accepted by both parties in the civil record; household classes need a separate mechanism",
+    "dom": "Forensic",
+    "levy": 14.0
+   },
+   "F.stun": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "single retained-pathologist reading; coroner names no instrument; disputed",
+    "dom": "Forensic",
+    "levy": 4.0
+   },
+   "F.uw": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "unknown male material in underwear stain: could be contamination or unrelated deposit",
+    "dom": "Forensic",
+    "levy": 14.0
+   },
+   "F.nail": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "unknown male material under the nails: same",
+    "dom": "Forensic",
+    "levy": 14.0
+   },
+   "F.codis": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "10-marker profile with no database match: same",
+    "dom": "Forensic",
+    "levy": 14.0
+   },
+   "F.bode": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "waistband mixture excluding family on one side; other side unresolved for two members",
+    "dom": "Forensic",
+    "levy": 7.0
+   },
+   "F.multi": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "A",
+    "why": "expert review says at least two other contributors and no timing: weakens a single-perpetrator reading",
+    "dom": "Forensic",
+    "levy": 1.1428571428571428
+   },
+   "F.lacy": {
+    "H1": "S",
+    "H2": "X",
+    "H3": "A",
+    "why": "DA letter calls the profile the perpetrator's; household class conflicts with it, noting its DNA premise is disputed",
+    "dom": "Forensic",
+    "levy": 7.0
+   },
+   "J.lacy": {
+    "H1": "S",
+    "H2": "X",
+    "H3": "A",
+    "why": "2008 exclusion of the family as suspects; a statement of the DA's position, not a court finding",
+    "dom": "Legal",
+    "levy": 14.0
+   },
+   "J.gj": {
+    "H1": "X",
+    "H2": "S",
+    "H3": "S",
+    "why": "true bills on the parents (not prosecuted, standard is probable cause, 4 of 18 pages public): an intruder-only class conflicts",
+    "dom": "Legal",
+    "levy": 7.0
+   },
+   "J.wolf": {
+    "H1": "S",
+    "H2": "X",
+    "H3": "A",
+    "why": "civil ruling cited as finding intruder evidence more consistent; civil standard; copy truncated",
+    "dom": "Legal",
+    "levy": 7.0
+   },
+   "T.nocall": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "no ransom contact: external ransom plan expected one; abort or interruption needs an auxiliary assumption",
+    "dom": "Timeline",
+    "levy": 7.0
+   },
+   "L.south": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "dialect line fits neither parent's origin: household class needs it as disguise",
+    "dom": "Note",
+    "levy": 14.0
+   },
+   "L.know": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "personal knowledge of house and schedule: external actor needs prior acquaintance or surveillance",
+    "dom": "Note",
+    "levy": 3.5
+   },
+   "L.amt": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "ransom figure close to a known bonus: outside actor needs that knowledge",
+    "dom": "Note",
+    "levy": 1.1428571428571428
+   },
+   "L.six": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "six examiners: mother probably did not write it; none identified her",
+    "dom": "Note",
+    "levy": 7.0
+   },
+   "L.cbi": {
+    "H1": "X",
+    "H2": "S",
+    "H3": "S",
+    "why": "CBI 'indications' for the mother with incomplete exemplars: strains an intruder-only class",
+    "dom": "Note",
+    "levy": 2.0
+   },
+   "L.noprint": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "no unexplained prints on note: outside actor needs gloves or wiping",
+    "dom": "Note",
+    "levy": 1.1428571428571428
+   },
+   "P.noforce": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "no obvious forced entry at first check: outside actor needs an unobserved or non-forced way in",
+    "dom": "Space",
+    "levy": 7.0
+   },
+   "P.keys": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "few key-holders: outside actor needs a key, an unlocked door or another entry",
+    "dom": "Space",
+    "levy": 7.0
+   },
+   "P.win": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "broken, open window with suitcase: household classes need it to be old or unrelated",
+    "dom": "Space",
+    "levy": 14.0
+   },
+   "P.well": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "undisputed window-well disturbance in civil record: household classes need it to be old or unrelated",
+    "dom": "Space",
+    "levy": 14.0
+   },
+   "P.winold": {
+    "H1": "A",
+    "H2": "S",
+    "H3": "S",
+    "why": "an earlier break explains the window: outside class needs the break to be recent anyway",
+    "dom": "Space",
+    "levy": 3.5
+   },
+   "P.pry": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "apparent less-weathered pry mark at kitchen door jamb (secondary source)",
+    "dom": "Space",
+    "levy": 1.1428571428571428
+   },
+   "P.light": {
+    "H1": "S",
+    "H2": "A",
+    "H3": "A",
+    "why": "basement lights on and butler door ajar: also compatible with family activity",
+    "dom": "Space",
+    "levy": 4.0
+   },
+   "S.clothes": {
+    "H1": "A",
+    "H2": "A",
+    "H3": "A",
+    "why": "clothing mismatch: every class needs an auxiliary (re-dressing or recall error)",
+    "dom": "Statement",
+    "levy": 3.5
+   },
+   "S.burke": {
+    "H1": "O",
+    "H2": "O",
+    "H3": "O",
+    "why": "record does not discriminate",
+    "dom": "Statement",
+    "levy": 3.5
+   }
+  },
+  "tally": {
+   "H1": {
+    "S": 0.6217264791464597,
+    "A": 0.335838991270611,
+    "X": 0.030552861299709022,
+    "O": 0.011881668283220174,
+    "strain": 0.030920245398773007,
+    "support": 0.6292024539877301
+   },
+   "H2": {
+    "S": 0.3545101842870999,
+    "A": 0.5385548011639185,
+    "X": 0.0950533462657614,
+    "O": 0.011881668283220174,
+    "strain": 0.09619631901840492,
+    "support": 0.3587730061349693
+   },
+   "H3": {
+    "S": 0.3642095053346266,
+    "A": 0.6239088263821533,
+    "X": 0.0,
+    "O": 0.011881668283220174,
+    "strain": 0.0,
+    "support": 0.3685889570552147
+   }
+  },
+  "counts": {
+   "H1": {
+    "A": 15,
+    "S": 21,
+    "X": 2,
+    "O": 1
+   },
+   "H2": {
+    "S": 16,
+    "A": 19,
+    "X": 3,
+    "O": 1
+   },
+   "H3": {
+    "S": 16,
+    "A": 22,
+    "O": 1
+   }
+  },
+  "loo": {
+   "Forensic": {
+    "H1": {
+     "S": 0.5066312997347481,
+     "A": 0.4353448275862069,
+     "X": 0.04177718832891247,
+     "O": 0.01624668435013263,
+     "strain": 0.042467138523761376,
+     "support": 0.5149983147960904
+    },
+    "H2": {
+     "S": 0.4608753315649867,
+     "A": 0.4253978779840849,
+     "X": 0.09748010610079576,
+     "O": 0.01624668435013263,
+     "strain": 0.09908998988877654,
+     "support": 0.46848668688911355
+    },
+    "H3": {
+     "S": 0.47944297082228116,
+     "A": 0.5043103448275862,
+     "X": 0.0,
+     "O": 0.01624668435013263,
+     "strain": 0.0,
+     "support": 0.487360970677452
+    }
+   },
+   "Legal": {
+    "H1": {
+     "S": 0.6082529474812434,
+     "A": 0.37111468381564844,
+     "X": 0.007502679528403002,
+     "O": 0.013129689174705252,
+     "strain": 0.007602497963616618,
+     "support": 0.6163453706217757
+    },
+    "H2": {
+     "S": 0.3654876741693462,
+     "A": 0.5951232583065381,
+     "X": 0.026259378349410504,
+     "O": 0.013129689174705252,
+     "strain": 0.026608742872658162,
+     "support": 0.3703502579418952
+    },
+    "H3": {
+     "S": 0.3762057877813505,
+     "A": 0.6106645230439443,
+     "X": 0.0,
+     "O": 0.013129689174705252,
+     "strain": 0.0,
+     "support": 0.38121096931849036
+    }
+   },
+   "Note": {
+    "H1": {
+     "S": 0.610051061542596,
+     "A": 0.35044342918570276,
+     "X": 0.026337006181134104,
+     "O": 0.013168503090567052,
+     "strain": 0.026688453159041396,
+     "support": 0.6181917211328976
+    },
+    "H2": {
+     "S": 0.3636119322762698,
+     "A": 0.5178715399086267,
+     "X": 0.10534802472453642,
+     "O": 0.013168503090567052,
+     "strain": 0.10675381263616558,
+     "support": 0.3684640522875817
+    },
+    "H3": {
+     "S": 0.3743617307175491,
+     "A": 0.6124697661918839,
+     "X": 0.0,
+     "O": 0.013168503090567052,
+     "strain": 0.0,
+     "support": 0.37935729847494554
+    }
+   },
+   "Object": {
+    "H1": {
+     "S": 0.7435897435897436,
+     "A": 0.1940883190883191,
+     "X": 0.04487179487179487,
+     "O": 0.017450142450142453,
+     "strain": 0.045668720550924254,
+     "support": 0.7567959405581733
+    },
+    "H2": {
+     "S": 0.22150997150997154,
+     "A": 0.6214387464387464,
+     "X": 0.13960113960113962,
+     "O": 0.017450142450142453,
+     "strain": 0.1420804639362088,
+     "support": 0.22544400144980067
+    },
+    "H3": {
+     "S": 0.21581196581196582,
+     "A": 0.7667378917378918,
+     "X": 0.0,
+     "O": 0.017450142450142453,
+     "strain": 0.0,
+     "support": 0.2196447988401595
+    }
+   },
+   "Space": {
+    "H1": {
+     "S": 0.6149341142020498,
+     "A": 0.3338213762811127,
+     "X": 0.03689604685212299,
+     "O": 0.014348462664714496,
+     "strain": 0.03743315508021391,
+     "support": 0.6238859180035651
+    },
+    "H2": {
+     "S": 0.3563689604685212,
+     "A": 0.5144948755490484,
+     "X": 0.11478770131771597,
+     "O": 0.014348462664714496,
+     "strain": 0.11645870469399881,
+     "support": 0.36155674390968506
+    },
+    "H3": {
+     "S": 0.36808199121522694,
+     "A": 0.6175695461200585,
+     "X": 0.0,
+     "O": 0.014348462664714496,
+     "strain": 0.0,
+     "support": 0.37344028520499106
+    }
+   },
+   "Statement": {
+    "H1": {
+     "S": 0.6368604073522106,
+     "A": 0.3318430203676105,
+     "X": 0.03129657228017884,
+     "O": 0.0,
+     "strain": 0.03129657228017884,
+     "support": 0.6368604073522106
+    },
+    "H2": {
+     "S": 0.36313959264778933,
+     "A": 0.5394932935916542,
+     "X": 0.09736711376055639,
+     "O": 0.0,
+     "strain": 0.09736711376055639,
+     "support": 0.36313959264778933
+    },
+    "H3": {
+     "S": 0.3730750124192747,
+     "A": 0.6269249875807253,
+     "X": 0.0,
+     "O": 0.0,
+     "strain": 0.0,
+     "support": 0.3730750124192747
+    }
+   },
+   "Timeline": {
+    "H1": {
+     "S": 0.6368604073522106,
+     "A": 0.31967213114754095,
+     "X": 0.03129657228017884,
+     "O": 0.012170889220069548,
+     "strain": 0.03168217249182801,
+     "support": 0.6447070656273574
+    },
+    "H2": {
+     "S": 0.33879781420765026,
+     "A": 0.5516641828117238,
+     "X": 0.09736711376055639,
+     "O": 0.012170889220069548,
+     "strain": 0.09856675886346493,
+     "support": 0.34297208951470953
+    },
+    "H3": {
+     "S": 0.34873323397913564,
+     "A": 0.6390958768007948,
+     "X": 0.0,
+     "O": 0.012170889220069548,
+     "strain": 0.0,
+     "support": 0.35302992205179784
+    }
+   }
+  }
+ }
+}
