@@ -1,0 +1,128 @@
+{
+  "original_file": "sandbox_runs.json",
+  "original_bytes": 6994723,
+  "reason": "The single 6.99 MB JSON exceeded the GitHub connector payload limit (HTTP 413). These shards are the same records, split 6 runs per file. To rebuild the original object: merge the dictionaries in part order.",
+  "n_runs": 60,
+  "parts": [
+    {
+      "file": "part-01.json",
+      "bytes": 651967,
+      "keys": [
+        "main|cold_uniform|s0",
+        "main|cold_random|s0",
+        "main|warm|s0",
+        "polar_mesh|cold_uniform|s0",
+        "niche_off|cold_uniform|s0",
+        "chrono_novelty|cold_uniform|s0"
+      ]
+    },
+    {
+      "file": "part-02.json",
+      "bytes": 649848,
+      "keys": [
+        "main|cold_uniform|s1",
+        "main|cold_random|s1",
+        "main|warm|s1",
+        "polar_mesh|cold_uniform|s1",
+        "niche_off|cold_uniform|s1",
+        "chrono_novelty|cold_uniform|s1"
+      ]
+    },
+    {
+      "file": "part-03.json",
+      "bytes": 650427,
+      "keys": [
+        "main|cold_uniform|s2",
+        "main|cold_random|s2",
+        "main|warm|s2",
+        "polar_mesh|cold_uniform|s2",
+        "niche_off|cold_uniform|s2",
+        "chrono_novelty|cold_uniform|s2"
+      ]
+    },
+    {
+      "file": "part-04.json",
+      "bytes": 650953,
+      "keys": [
+        "main|cold_uniform|s3",
+        "main|cold_random|s3",
+        "main|warm|s3",
+        "polar_mesh|cold_uniform|s3",
+        "niche_off|cold_uniform|s3",
+        "chrono_novelty|cold_uniform|s3"
+      ]
+    },
+    {
+      "file": "part-05.json",
+      "bytes": 651361,
+      "keys": [
+        "main|cold_uniform|s4",
+        "main|cold_random|s4",
+        "main|warm|s4",
+        "polar_mesh|cold_uniform|s4",
+        "niche_off|cold_uniform|s4",
+        "chrono_novelty|cold_uniform|s4"
+      ]
+    },
+    {
+      "file": "part-06.json",
+      "bytes": 646726,
+      "keys": [
+        "main|cold_uniform|s5",
+        "main|cold_random|s5",
+        "main|warm|s5",
+        "polar_mesh|cold_uniform|s5",
+        "niche_off|cold_uniform|s5",
+        "chrono_novelty|cold_uniform|s5"
+      ]
+    },
+    {
+      "file": "part-07.json",
+      "bytes": 654699,
+      "keys": [
+        "main|cold_uniform|s6",
+        "main|cold_random|s6",
+        "main|warm|s6",
+        "polar_mesh|cold_uniform|s6",
+        "niche_off|cold_uniform|s6",
+        "chrono_novelty|cold_uniform|s6"
+      ]
+    },
+    {
+      "file": "part-08.json",
+      "bytes": 647680,
+      "keys": [
+        "main|cold_uniform|s7",
+        "main|cold_random|s7",
+        "main|warm|s7",
+        "polar_mesh|cold_uniform|s7",
+        "niche_off|cold_uniform|s7",
+        "chrono_novelty|cold_uniform|s7"
+      ]
+    },
+    {
+      "file": "part-09.json",
+      "bytes": 647216,
+      "keys": [
+        "main|cold_uniform|s8",
+        "main|cold_random|s8",
+        "main|warm|s8",
+        "polar_mesh|cold_uniform|s8",
+        "niche_off|cold_uniform|s8",
+        "chrono_novelty|cold_uniform|s8"
+      ]
+    },
+    {
+      "file": "part-10.json",
+      "bytes": 648842,
+      "keys": [
+        "main|cold_uniform|s9",
+        "main|cold_random|s9",
+        "main|warm|s9",
+        "polar_mesh|cold_uniform|s9",
+        "niche_off|cold_uniform|s9",
+        "chrono_novelty|cold_uniform|s9"
+      ]
+    }
+  ]
+}
