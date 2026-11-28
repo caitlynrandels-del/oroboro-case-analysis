@@ -1,0 +1,1312 @@
+{
+ "L1_parity_matched": {
+  "n_sites": 100,
+  "n_bonds": 68,
+  "occupied_unit_plaquettes": 13,
+  "bond_relation": [
+   {
+    "rel": [
+     "none"
+    ],
+    "n": 51
+   },
+   {
+    "rel": [
+     "contradict"
+    ],
+    "n": 11
+   },
+   {
+    "rel": [
+     "colocated_time"
+    ],
+    "n": 3
+   },
+   {
+    "rel": [
+     "same_lever"
+    ],
+    "n": 1
+   },
+   {
+    "rel": [
+     "provenance"
+    ],
+    "n": 1
+   },
+   {
+    "rel": [
+     "contradict",
+     "support"
+    ],
+    "n": 1
+   }
+  ],
+  "frustrated_by_type": {
+   "support": 2
+  },
+  "frustrated_edges": [
+   {
+    "a": "T.cheng",
+    "b": "P.feagin15",
+    "type": "support",
+    "basis": "PARTIAL agreement: one of three Feagin-2015 scenarios was 'at least marginally consistent' with Cheng (Order)"
+   },
+   {
+    "a": "T.cement",
+    "b": "T.cement_workbench",
+    "type": "support",
+    "basis": "Order p.113 describes the cover debris as consistent"
+   }
+  ],
+  "loop_classes": {
+   "pure_lattice": {
+    "n": 13,
+    "frustrated": 0
+   },
+   "pure_claim": {
+    "n": 17,
+    "frustrated": 2
+   },
+   "mixed": {
+    "n": 304,
+    "frustrated": 2
+   }
+  },
+  "claim_edge_geometry": {
+   "contradict": {
+    "n": 27,
+    "same_column": 3,
+    "same_layer": 15,
+    "adjacent": 12,
+    "mean_manhattan": 3.96
+   },
+   "support": {
+    "n": 40,
+    "same_column": 1,
+    "same_layer": 10,
+    "adjacent": 1,
+    "mean_manhattan": 6.2
+   },
+   "same_lever": {
+    "n": 36,
+    "same_column": 1,
+    "same_layer": 12,
+    "adjacent": 1,
+    "mean_manhattan": 6.39
+   },
+   "provenance": {
+    "n": 15,
+    "same_column": 0,
+    "same_layer": 10,
+    "adjacent": 1,
+    "mean_manhattan": 3.27
+   }
+  },
+  "fi_ub": 2,
+  "mean_disp": 0.92,
+  "max_disp": 2,
+  "displaced": 73
+ },
+ "L2_natural": {
+  "n_sites": 100,
+  "n_bonds": 118,
+  "occupied_unit_plaquettes": 30,
+  "bond_relation": [
+   {
+    "rel": [
+     "none"
+    ],
+    "n": 85
+   },
+   {
+    "rel": [
+     "contradict"
+    ],
+    "n": 9
+   },
+   {
+    "rel": [
+     "colocated_time"
+    ],
+    "n": 8
+   },
+   {
+    "rel": [
+     "same_lever"
+    ],
+    "n": 5
+   },
+   {
+    "rel": [
+     "support"
+    ],
+    "n": 5
+   },
+   {
+    "rel": [
+     "colocated_space"
+    ],
+    "n": 3
+   },
+   {
+    "rel": [
+     "provenance"
+    ],
+    "n": 2
+   },
+   {
+    "rel": [
+     "contradict",
+     "support"
+    ],
+    "n": 1
+   }
+  ],
+  "frustrated_by_type": {
+   "contradict": 6,
+   "support": 15,
+   "lattice": 16
+  },
+  "frustrated_edges": [
+   {
+    "a": "T.devore",
+    "b": "P.doubilet",
+    "type": "contradict",
+    "basis": "Dec 23 average vs Dec 28-Jan 5 (Order; Exh. 1)"
+   },
+   {
+    "a": "T.defense_ga",
+    "b": "P.doubilet",
+    "type": "support",
+    "basis": "both place death after Dec 24 (opinion; Order) -- derived by comparing two statements"
+   },
+   {
+    "a": "P.doubilet",
+    "b": "P.jeanty",
+    "type": "support",
+    "basis": "Doubilet: Jeanty's conclusion 'is similar to mine' (Order)"
+   },
+   {
+    "a": "P.doubilet_same",
+    "b": "D.order_doubilet",
+    "type": "support",
+    "basis": "basis for the Order's Claim 1 ruling"
+   },
+   {
+    "a": "P.devore_leaf",
+    "b": "D.order_doubilet",
+    "type": "contradict",
+    "basis": "Order: not a statutory 'repudiation' (Order p.9 n.)"
+   },
+   {
+    "a": "T.cheng",
+    "b": "P.feagin",
+    "type": "contradict",
+    "basis": "Feagin: Cheng's anchor point unlikely; origin near Albany Bulb (Exh. 3; Order)"
+   },
+   {
+    "a": "T.cheng",
+    "b": "P.feagin15",
+    "type": "support",
+    "basis": "PARTIAL agreement: one of three Feagin-2015 scenarios was 'at least marginally consistent' with Cheng (Order)"
+   },
+   {
+    "a": "P.feagin",
+    "b": "P.feagin15",
+    "type": "support",
+    "basis": "Order: same conclusion in 2025 as 2015"
+   },
+   {
+    "a": "T.bodies",
+    "b": "T.cheng",
+    "type": "support",
+    "basis": "Cheng's estimate was made after the bodies were found (opinion)"
+   },
+   {
+    "a": "D.order_feagin",
+    "b": "P.feagin",
+    "type": "contradict",
+    "basis": "Order denies relief on the Feagin claim"
+   },
+   {
+    "a": "T.boat_buy",
+    "b": "T.first_holiday",
+    "type": "support",
+    "basis": "same day per Order p.47 / DA fact sheet"
+   },
+   {
+    "a": "T.cement",
+    "b": "T.cement_workbench",
+    "type": "support",
+    "basis": "Order p.113 describes the cover debris as consistent"
+   },
+   {
+    "a": "F.police_contact",
+    "b": "F.recorder",
+    "type": "support",
+    "basis": "opinion/petition: she then taped subsequent calls"
+   },
+   {
+    "a": "F.recorder",
+    "b": "F.jan6_admission",
+    "type": "support",
+    "basis": "Jan 6 call played (CBS Aug 16, 2004)"
+   },
+   {
+    "a": "F.nye_paris",
+    "b": "T.frey_lies",
+    "type": "support",
+    "basis": "opinion: 'maintaining the fiction' he was in Europe"
+   },
+   {
+    "a": "F.maine_calls",
+    "b": "T.frey_lies",
+    "type": "support",
+    "basis": "opinion lists the Maine calls with the other false statements"
+   },
+   {
+    "a": "P.hab2015_ruling",
+    "b": "D.order_doubilet",
+    "type": "support",
+    "basis": "Order: earlier court 'reviewed and rejected this claim on the merits' (Claim 1)"
+   },
+   {
+    "a": "V.concrete_defense",
+    "b": "V.trailer_rings",
+    "type": "contradict",
+    "basis": "alternative account of the trailer residue"
+   },
+   {
+    "a": "V.jan_vehicles",
+    "b": "T.marina_trips",
+    "type": "support",
+    "basis": "opinion lists the vehicles for the January trips"
+   },
+   {
+    "a": "D.order_claim12",
+    "b": "P.claim12",
+    "type": "contradict",
+    "basis": "Order denies Claim 12"
+   },
+   {
+    "a": "D.order_claim12",
+    "b": "TA.cover_boat_use",
+    "type": "support",
+    "basis": "Order: argument was a reasonable inference"
+   },
+   {
+    "a": "D.order_feagin",
+    "b": "P.feagin",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "F.maine_calls",
+    "b": "F.nye_paris",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.claim12",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.claim12",
+    "b": "D.order_all",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.devore_leaf",
+    "b": "D.order_claim12",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015",
+    "b": "P.claim12",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.hab2015_ruling",
+    "b": "P.burglary",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.laci_boat",
+    "b": "P.devore_leaf",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "P.laci_boat",
+    "b": "P.claim12",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.boat_video",
+    "b": "F.motive_closing",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.first_holiday",
+    "b": "T.frey_lies",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.frey_lies",
+    "b": "T.defense_ga",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.hair",
+    "b": "T.no_forced",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the y-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "T.verdict",
+    "b": "T.boat_video",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TA.moved",
+    "b": "TA.cover_gas",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the x-axis (rock-salt rule: opposite charge required)"
+   },
+   {
+    "a": "TL.w1_nov19_dec9",
+    "b": "TL.w2_dec20_24",
+    "type": "lattice",
+    "basis": "nearest-neighbour bond on the z-axis (rock-salt rule: opposite charge required)"
+   }
+  ],
+  "loop_classes": {
+   "pure_lattice": {
+    "n": 52,
+    "frustrated": 0
+   },
+   "pure_claim": {
+    "n": 17,
+    "frustrated": 2
+   },
+   "mixed": {
+    "n": 363,
+    "frustrated": 166
+   }
+  },
+  "claim_edge_geometry": {
+   "contradict": {
+    "n": 27,
+    "same_column": 3,
+    "same_layer": 16,
+    "adjacent": 10,
+    "mean_manhattan": 3.52
+   },
+   "support": {
+    "n": 40,
+    "same_column": 4,
+    "same_layer": 9,
+    "adjacent": 6,
+    "mean_manhattan": 5.83
+   },
+   "same_lever": {
+    "n": 36,
+    "same_column": 2,
+    "same_layer": 11,
+    "adjacent": 5,
+    "mean_manhattan": 5.75
+   },
+   "provenance": {
+    "n": 15,
+    "same_column": 1,
+    "same_layer": 12,
+    "adjacent": 2,
+    "mean_manhattan": 3.73
+   }
+  },
+  "fi_ub": 22,
+  "mean_disp": 0.53,
+  "max_disp": 2,
+  "displaced": 49
+ },
+ "consensus": {
+  "pass1": {
+   "n": 28,
+   "sizes": [
+    26,
+    18,
+    9,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "singletons": 19,
+   "largest_members": [
+    "D.da",
+    "D.laip",
+    "D.order_all",
+    "D.order_frey",
+    "F.advocacy_claim",
+    "F.jan6_admission",
+    "F.maine_calls",
+    "F.nye_paris",
+    "F.police_contact",
+    "F.recorded_admission",
+    "F.recorder",
+    "O.appeal",
+    "P.burglary",
+    "P.hab2025"
+   ]
+  },
+  "pass2": {
+   "n": 44,
+   "sizes": [
+    26,
+    18,
+    9,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "singletons": 35,
+   "largest_members": [
+    "D.da",
+    "D.laip",
+    "D.order_all",
+    "D.order_frey",
+    "F.advocacy_claim",
+    "F.jan6_admission",
+    "F.maine_calls",
+    "F.nye_paris",
+    "F.police_contact",
+    "F.recorded_admission",
+    "F.recorder",
+    "O.appeal",
+    "P.burglary",
+    "P.hab2025"
+   ]
+  },
+  "L1": {
+   "n": 23,
+   "sizes": [
+    77,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "singletons": 21,
+   "largest_members": [
+    "D.da",
+    "D.laip",
+    "D.order_actual",
+    "D.order_all",
+    "D.order_claim12",
+    "D.order_doubilet",
+    "D.order_feagin",
+    "D.order_frey",
+    "F.advocacy_claim",
+    "F.call_records",
+    "F.frey_cell_only",
+    "F.jan6_admission",
+    "F.maine_calls",
+    "F.motive_closing"
+   ]
+  },
+  "L2": {
+   "n": 5,
+   "sizes": [
+    90,
+    7,
+    1,
+    1,
+    1
+   ],
+   "singletons": 3,
+   "largest_members": [
+    "D.da",
+    "D.laip",
+    "D.order_actual",
+    "D.order_all",
+    "D.order_claim12",
+    "D.order_doubilet",
+    "D.order_feagin",
+    "D.order_frey",
+    "F.advocacy_claim",
+    "F.call_records",
+    "F.frey_cell_only",
+    "F.jan6_admission",
+    "F.maine_calls",
+    "F.motive_closing"
+   ]
+  }
+ },
+ "L1_parity_matched_warm": {
+  "iters": 25,
+  "status": "limit cycle, period 8",
+  "period": 8,
+  "gates": {
+   "commit": 14,
+   "buffer": 84,
+   "recycle": 2
+  },
+  "gate_changes": [
+   [
+    "P.claim12",
+    "commit",
+    "buffer"
+   ]
+  ],
+  "rank_corr": 0.845160516051605,
+  "movers": [
+   [
+    "O.no_data",
+    0.0044,
+    0.0128
+   ],
+   [
+    "T.burglary_def",
+    0.0044,
+    0.0092
+   ],
+   [
+    "V.boat_reg_defense",
+    0.0044,
+    0.0092
+   ],
+   [
+    "F.advocacy_claim",
+    0.0044,
+    0.0091
+   ],
+   [
+    "V.boat_spec",
+    0.009,
+    0.0043
+   ],
+   [
+    "P.claim12",
+    0.0158,
+    0.0111
+   ]
+  ],
+  "new_frustrated": [],
+  "resolved_frustrated": [],
+  "n_frustrated": 2,
+  "n_clusters": 13,
+  "top_cluster": [
+   "D.da",
+   0.244
+  ],
+  "mesh": [
+   164,
+   221,
+   23
+  ],
+  "contradictions": 27,
+  "pg": [
+   0,
+   0
+  ],
+  "sponge": 84,
+  "chron": 25,
+  "maxp": 0.0,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "lattice": 68,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "pulse": 98.0
+ },
+ "L1_parity_matched_cold": {
+  "iters": 37,
+  "status": "limit cycle, period 10",
+  "period": 10,
+  "gates": {
+   "commit": 16,
+   "buffer": 82,
+   "recycle": 2
+  },
+  "gate_changes": [
+   [
+    "TL.w8_2025_2026",
+    "buffer",
+    "commit"
+   ]
+  ],
+  "rank_corr": 0.845028502850285,
+  "movers": [
+   [
+    "O.no_data",
+    0.0044,
+    0.0127
+   ],
+   [
+    "T.burglary_def",
+    0.0044,
+    0.009
+   ],
+   [
+    "V.boat_reg_defense",
+    0.0044,
+    0.009
+   ],
+   [
+    "F.advocacy_claim",
+    0.0044,
+    0.009
+   ],
+   [
+    "V.boat_spec",
+    0.009,
+    0.0042
+   ],
+   [
+    "TL.w8_2025_2026",
+    0.0115,
+    0.0156
+   ]
+  ],
+  "new_frustrated": [],
+  "resolved_frustrated": [],
+  "n_frustrated": 2,
+  "n_clusters": 13,
+  "top_cluster": [
+   "D.order_actual",
+   0.33
+  ],
+  "mesh": [
+   164,
+   221,
+   23
+  ],
+  "contradictions": 27,
+  "pg": [
+   0,
+   0
+  ],
+  "sponge": 82,
+  "chron": 37,
+  "maxp": 0.0,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "lattice": 68,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "pulse": 98.0
+ },
+ "L2_natural_warm": {
+  "iters": 14,
+  "status": "limit cycle, period 2",
+  "period": 2,
+  "gates": {
+   "commit": 16,
+   "buffer": 82,
+   "recycle": 2
+  },
+  "gate_changes": [
+   [
+    "D.order_feagin",
+    "buffer",
+    "commit"
+   ]
+  ],
+  "rank_corr": 0.8296189618961896,
+  "movers": [
+   [
+    "O.no_data",
+    0.0044,
+    0.0127
+   ],
+   [
+    "V.boat_reg_defense",
+    0.0044,
+    0.0097
+   ],
+   [
+    "F.advocacy_claim",
+    0.0044,
+    0.0092
+   ],
+   [
+    "T.burglary_def",
+    0.0044,
+    0.0092
+   ],
+   [
+    "T.finances",
+    0.0091,
+    0.0043
+   ],
+   [
+    "D.order_feagin",
+    0.0102,
+    0.0146
+   ]
+  ],
+  "new_frustrated": [
+   [
+    "D.order_claim12",
+    "P.claim12"
+   ],
+   [
+    "D.order_claim12",
+    "TA.cover_boat_use"
+   ],
+   [
+    "D.order_feagin",
+    "P.feagin"
+   ],
+   [
+    "F.maine_calls",
+    "F.nye_paris"
+   ],
+   [
+    "F.maine_calls",
+    "T.frey_lies"
+   ],
+   [
+    "F.nye_paris",
+    "T.frey_lies"
+   ],
+   [
+    "F.police_contact",
+    "F.recorder"
+   ],
+   [
+    "F.recorder",
+    "F.jan6_admission"
+   ],
+   [
+    "P.claim12",
+    "D.order_all"
+   ],
+   [
+    "P.claim12",
+    "D.order_claim12"
+   ],
+   [
+    "P.devore_leaf",
+    "D.order_claim12"
+   ],
+   [
+    "P.devore_leaf",
+    "D.order_doubilet"
+   ],
+   [
+    "P.doubilet",
+    "P.jeanty"
+   ],
+   [
+    "P.doubilet_same",
+    "D.order_doubilet"
+   ],
+   [
+    "P.feagin",
+    "P.feagin15"
+   ],
+   [
+    "P.hab2015",
+    "P.claim12"
+   ],
+   [
+    "P.hab2015_ruling",
+    "D.order_doubilet"
+   ],
+   [
+    "P.hab2015_ruling",
+    "P.burglary"
+   ],
+   [
+    "P.laci_boat",
+    "P.claim12"
+   ],
+   [
+    "P.laci_boat",
+    "P.devore_leaf"
+   ],
+   [
+    "T.boat_buy",
+    "T.first_holiday"
+   ],
+   [
+    "T.boat_video",
+    "F.motive_closing"
+   ],
+   [
+    "T.bodies",
+    "T.cheng"
+   ],
+   [
+    "T.cheng",
+    "P.feagin"
+   ],
+   [
+    "T.defense_ga",
+    "P.doubilet"
+   ],
+   [
+    "T.devore",
+    "P.doubilet"
+   ],
+   [
+    "T.first_holiday",
+    "T.frey_lies"
+   ],
+   [
+    "T.frey_lies",
+    "T.defense_ga"
+   ],
+   [
+    "T.hair",
+    "T.no_forced"
+   ],
+   [
+    "T.verdict",
+    "T.boat_video"
+   ],
+   [
+    "TA.moved",
+    "TA.cover_gas"
+   ],
+   [
+    "TL.w1_nov19_dec9",
+    "TL.w2_dec20_24"
+   ],
+   [
+    "V.concrete_defense",
+    "V.trailer_rings"
+   ],
+   [
+    "V.jan_vehicles",
+    "T.marina_trips"
+   ]
+  ],
+  "resolved_frustrated": [],
+  "n_frustrated": 36,
+  "n_clusters": 13,
+  "top_cluster": [
+   "D.order_frey",
+   0.321
+  ],
+  "mesh": [
+   146,
+   235,
+   5
+  ],
+  "contradictions": 27,
+  "pg": [
+   0,
+   0
+  ],
+  "sponge": 82,
+  "chron": 14,
+  "maxp": 0.0,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "lattice": 118,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "pulse": 98.0
+ },
+ "L2_natural_cold": {
+  "iters": 17,
+  "status": "limit cycle, period 2",
+  "period": 2,
+  "gates": {
+   "commit": 20,
+   "buffer": 79,
+   "recycle": 1
+  },
+  "gate_changes": [
+   [
+    "F.nov19_records",
+    "recycle",
+    "buffer"
+   ],
+   [
+    "P.doubilet_same",
+    "buffer",
+    "commit"
+   ],
+   [
+    "P.devore_leaf",
+    "buffer",
+    "commit"
+   ],
+   [
+    "P.laci_boat",
+    "buffer",
+    "commit"
+   ],
+   [
+    "D.order_feagin",
+    "buffer",
+    "commit"
+   ],
+   [
+    "TL.w8_2025_2026",
+    "buffer",
+    "commit"
+   ]
+  ],
+  "rank_corr": 0.8503690369036903,
+  "movers": [
+   [
+    "O.no_data",
+    0.0044,
+    0.0122
+   ],
+   [
+    "V.boat_reg_defense",
+    0.0044,
+    0.0095
+   ],
+   [
+    "F.advocacy_claim",
+    0.0044,
+    0.0088
+   ],
+   [
+    "T.burglary_def",
+    0.0044,
+    0.0088
+   ],
+   [
+    "F.nov19_records",
+    0.0051,
+    0.0084
+   ],
+   [
+    "P.laci_boat",
+    0.0104,
+    0.0151
+   ]
+  ],
+  "new_frustrated": [
+   [
+    "D.order_claim12",
+    "P.claim12"
+   ],
+   [
+    "D.order_claim12",
+    "TA.cover_boat_use"
+   ],
+   [
+    "D.order_feagin",
+    "P.feagin"
+   ],
+   [
+    "F.maine_calls",
+    "F.nye_paris"
+   ],
+   [
+    "F.maine_calls",
+    "T.frey_lies"
+   ],
+   [
+    "F.nye_paris",
+    "T.frey_lies"
+   ],
+   [
+    "F.police_contact",
+    "F.recorder"
+   ],
+   [
+    "F.recorder",
+    "F.jan6_admission"
+   ],
+   [
+    "P.claim12",
+    "D.order_all"
+   ],
+   [
+    "P.claim12",
+    "D.order_claim12"
+   ],
+   [
+    "P.devore_leaf",
+    "D.order_claim12"
+   ],
+   [
+    "P.devore_leaf",
+    "D.order_doubilet"
+   ],
+   [
+    "P.doubilet",
+    "P.jeanty"
+   ],
+   [
+    "P.doubilet_same",
+    "D.order_doubilet"
+   ],
+   [
+    "P.feagin",
+    "P.feagin15"
+   ],
+   [
+    "P.hab2015",
+    "P.claim12"
+   ],
+   [
+    "P.hab2015_ruling",
+    "D.order_doubilet"
+   ],
+   [
+    "P.hab2015_ruling",
+    "P.burglary"
+   ],
+   [
+    "P.laci_boat",
+    "P.claim12"
+   ],
+   [
+    "P.laci_boat",
+    "P.devore_leaf"
+   ],
+   [
+    "T.boat_buy",
+    "T.first_holiday"
+   ],
+   [
+    "T.boat_video",
+    "F.motive_closing"
+   ],
+   [
+    "T.bodies",
+    "T.cheng"
+   ],
+   [
+    "T.cheng",
+    "P.feagin"
+   ],
+   [
+    "T.defense_ga",
+    "P.doubilet"
+   ],
+   [
+    "T.devore",
+    "P.doubilet"
+   ],
+   [
+    "T.first_holiday",
+    "T.frey_lies"
+   ],
+   [
+    "T.frey_lies",
+    "T.defense_ga"
+   ],
+   [
+    "T.hair",
+    "T.no_forced"
+   ],
+   [
+    "T.verdict",
+    "T.boat_video"
+   ],
+   [
+    "TA.moved",
+    "TA.cover_gas"
+   ],
+   [
+    "TL.w1_nov19_dec9",
+    "TL.w2_dec20_24"
+   ],
+   [
+    "V.concrete_defense",
+    "V.trailer_rings"
+   ],
+   [
+    "V.jan_vehicles",
+    "T.marina_trips"
+   ]
+  ],
+  "resolved_frustrated": [],
+  "n_frustrated": 36,
+  "n_clusters": 9,
+  "top_cluster": [
+   "D.order_frey",
+   0.316
+  ],
+  "mesh": [
+   146,
+   235,
+   5
+  ],
+  "contradictions": 27,
+  "pg": [
+   0,
+   0
+  ],
+  "sponge": 79,
+  "chron": 17,
+  "maxp": 0.0,
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "lattice": 118,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "pulse": 99.0
+ },
+ "pass_refs": {
+  "p1": {
+   "iters": 40,
+   "period": 10,
+   "gates": {
+    "commit": 17,
+    "buffer": 65,
+    "recycle": 2
+   },
+   "nf": 2
+  },
+  "p2": {
+   "iters": 17,
+   "period": 4,
+   "gates": {
+    "commit": 15,
+    "buffer": 83,
+    "recycle": 2
+   },
+   "nf": 2
+  }
+ },
+ "loops_ref": {
+  "p1": {
+   "n": 17,
+   "frustrated": 2,
+   "fi": 2
+  },
+  "p2": {
+   "n": 17,
+   "frustrated": 2,
+   "fi": 2
+  }
+ },
+ "frustrated_loops": {
+  "L1_parity_matched": [
+   {
+    "len": 2,
+    "nodes": [
+     "T.cheng",
+     "P.feagin15"
+    ],
+    "kinds": [
+     "contradict",
+     "support"
+    ]
+   },
+   {
+    "len": 6,
+    "nodes": [
+     "D.order_all",
+     "T.cement_trailer",
+     "T.cement_workbench",
+     "T.cement",
+     "T.burglary_def",
+     "P.burglary"
+    ],
+    "kinds": [
+     "support",
+     "contradict",
+     "support",
+     "lattice",
+     "support",
+     "contradict"
+    ]
+   },
+   {
+    "len": 3,
+    "nodes": [
+     "T.cement",
+     "T.cement_trailer",
+     "T.cement_workbench"
+    ],
+    "kinds": [
+     "support",
+     "contradict",
+     "support"
+    ]
+   },
+   {
+    "len": 6,
+    "nodes": [
+     "T.cement",
+     "T.cement_workbench",
+     "T.cement_trailer",
+     "V.concrete_defense",
+     "V.trailer_rings",
+     "T.burglary_def"
+    ],
+    "kinds": [
+     "support",
+     "contradict",
+     "lattice",
+     "contradict",
+     "lattice",
+     "lattice"
+    ]
+   }
+  ]
+ },
+ "frustrated_loops_pass1": [
+  {
+   "len": 2,
+   "nodes": [
+    "T.cheng",
+    "P.feagin15"
+   ],
+   "kinds": [
+    "contradict",
+    "support"
+   ]
+  },
+  {
+   "len": 3,
+   "nodes": [
+    "T.cement_workbench",
+    "T.cement",
+    "T.cement_trailer"
+   ],
+   "kinds": [
+    "support",
+    "support",
+    "contradict"
+   ]
+  }
+ ]
+}

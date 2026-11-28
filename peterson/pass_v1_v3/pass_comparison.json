@@ -1,0 +1,1175 @@
+{
+ "P2_A_overlay_warm": {
+  "p2": "P2_A_overlay_warm",
+  "iters": [
+   40,
+   17
+  ],
+  "status": [
+   "limit cycle, period 10 (state repeats; weights within 1e-6)",
+   "limit cycle, period 4 (state repeats; weights within 1e-6)"
+  ],
+  "gates": [
+   {
+    "commit": 17,
+    "buffer": 65,
+    "recycle": 2
+   },
+   {
+    "commit": 15,
+    "buffer": 83,
+    "recycle": 2
+   }
+  ],
+  "gate_changes_original_nodes": [
+   {
+    "id": "P.devore_leaf",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_feagin",
+    "p1": "commit",
+    "p2": "buffer"
+   }
+  ],
+  "n_gate_changes": 2,
+  "frustrated_p1": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "frustrated_p2": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "new_frustrated": [],
+  "resolved_frustrated": [],
+  "mesh": [
+   153,
+   163,
+   185,
+   195
+  ],
+  "genesis_components": [
+   28,
+   44
+  ],
+  "levy_total": [
+   3289.0,
+   1666.0
+  ],
+  "sponge": [
+   {
+    "final_held": 65,
+    "final_fill": 1.3,
+    "max_held": 66
+   },
+   {
+    "final_held": 83,
+    "final_fill": 1.66,
+    "max_held": 83
+   }
+  ],
+  "n_clusters": [
+   25,
+   25
+  ],
+  "top_cluster": [
+   "D.da",
+   0.254,
+   "D.da",
+   0.243
+  ],
+  "rank_corr": 0.8120481927710843,
+  "top_movers": [
+   {
+    "id": "V.concrete_defense",
+    "share1": 0.0053,
+    "share2": 0.0109,
+    "ratio": 2.05
+   },
+   {
+    "id": "T.boat_stability",
+    "share1": 0.0053,
+    "share2": 0.0106,
+    "ratio": 1.99
+   },
+   {
+    "id": "T.boat_video",
+    "share1": 0.0053,
+    "share2": 0.0106,
+    "ratio": 1.99
+   },
+   {
+    "id": "T.finances",
+    "share1": 0.0053,
+    "share2": 0.0106,
+    "ratio": 1.99
+   },
+   {
+    "id": "T.finances_def",
+    "share1": 0.0053,
+    "share2": 0.0106,
+    "ratio": 1.99
+   },
+   {
+    "id": "TA.cover_tests",
+    "share1": 0.0053,
+    "share2": 0.0106,
+    "ratio": 1.98
+   },
+   {
+    "id": "V.boat_spec",
+    "share1": 0.0053,
+    "share2": 0.0106,
+    "ratio": 1.98
+   },
+   {
+    "id": "T.dog_defense",
+    "share1": 0.0053,
+    "share2": 0.0105,
+    "ratio": 1.97
+   },
+   {
+    "id": "T.no_forced",
+    "share1": 0.0053,
+    "share2": 0.0103,
+    "ratio": 1.93
+   },
+   {
+    "id": "T.burglary_def",
+    "share1": 0.0131,
+    "share2": 0.0052,
+    "ratio": 0.4
+   }
+  ],
+  "pg": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "transcriber": [
+   40,
+   17
+  ],
+  "contradictions": [
+   27,
+   27
+  ],
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "overlay_nodes": [
+   {
+    "id": "G.berkeley_marina",
+    "gate": "buffer",
+    "share": 0.008830822877091195
+   },
+   {
+    "id": "G.brooks_area",
+    "gate": "buffer",
+    "share": 0.008632440462200887
+   },
+   {
+    "id": "G.laci_recovery",
+    "gate": "buffer",
+    "share": 0.009530084376613724
+   },
+   {
+    "id": "G.conner_recovery",
+    "gate": "buffer",
+    "share": 0.009569502934527189
+   },
+   {
+    "id": "G.cheng_path",
+    "gate": "buffer",
+    "share": 0.009077436943587923
+   },
+   {
+    "id": "G.feagin_origin",
+    "gate": "buffer",
+    "share": 0.009928262031341372
+   },
+   {
+    "id": "G.warehouse",
+    "gate": "buffer",
+    "share": 0.009290998424557079
+   },
+   {
+    "id": "G.home",
+    "gate": "buffer",
+    "share": 0.009062185108771817
+   },
+   {
+    "id": "TL.w1_nov19_dec9",
+    "gate": "buffer",
+    "share": 0.008424415135358075
+   },
+   {
+    "id": "TL.w2_dec20_24",
+    "gate": "buffer",
+    "share": 0.009367713821243106
+   },
+   {
+    "id": "TL.w3_dec26_31",
+    "gate": "buffer",
+    "share": 0.00903295095824981
+   },
+   {
+    "id": "TL.w4_jan2003",
+    "gate": "buffer",
+    "share": 0.009004700987730076
+   },
+   {
+    "id": "TL.w5_apr2003",
+    "gate": "buffer",
+    "share": 0.009122076381581133
+   },
+   {
+    "id": "TL.w6_trial2004",
+    "gate": "buffer",
+    "share": 0.00909873023511267
+   },
+   {
+    "id": "TL.w7_2015_2020",
+    "gate": "buffer",
+    "share": 0.009262761068538093
+   },
+   {
+    "id": "TL.w8_2025_2026",
+    "gate": "buffer",
+    "share": 0.01149288775336337
+   }
+  ]
+ },
+ "P2_A_overlay_cold": {
+  "p2": "P2_A_overlay_cold",
+  "iters": [
+   40,
+   25
+  ],
+  "status": [
+   "limit cycle, period 10 (state repeats; weights within 1e-6)",
+   "limit cycle, period 6 (state repeats; weights within 1e-6)"
+  ],
+  "gates": [
+   {
+    "commit": 17,
+    "buffer": 65,
+    "recycle": 2
+   },
+   {
+    "commit": 18,
+    "buffer": 80,
+    "recycle": 2
+   }
+  ],
+  "gate_changes_original_nodes": [],
+  "n_gate_changes": 0,
+  "frustrated_p1": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "frustrated_p2": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "new_frustrated": [],
+  "resolved_frustrated": [],
+  "mesh": [
+   153,
+   163,
+   185,
+   195
+  ],
+  "genesis_components": [
+   28,
+   44
+  ],
+  "levy_total": [
+   3289.0,
+   2456.0
+  ],
+  "sponge": [
+   {
+    "final_held": 65,
+    "final_fill": 1.3,
+    "max_held": 66
+   },
+   {
+    "final_held": 80,
+    "final_fill": 1.6,
+    "max_held": 81
+   }
+  ],
+  "n_clusters": [
+   25,
+   25
+  ],
+  "top_cluster": [
+   "D.da",
+   0.254,
+   "P.claim12",
+   0.333
+  ],
+  "rank_corr": 0.8213627619722589,
+  "top_movers": [
+   {
+    "id": "V.concrete_defense",
+    "share1": 0.0053,
+    "share2": 0.0106,
+    "ratio": 1.99
+   },
+   {
+    "id": "T.boat_stability",
+    "share1": 0.0053,
+    "share2": 0.0103,
+    "ratio": 1.93
+   },
+   {
+    "id": "T.boat_video",
+    "share1": 0.0053,
+    "share2": 0.0103,
+    "ratio": 1.93
+   },
+   {
+    "id": "T.finances",
+    "share1": 0.0053,
+    "share2": 0.0103,
+    "ratio": 1.93
+   },
+   {
+    "id": "T.finances_def",
+    "share1": 0.0053,
+    "share2": 0.0103,
+    "ratio": 1.93
+   },
+   {
+    "id": "TA.cover_tests",
+    "share1": 0.0053,
+    "share2": 0.0103,
+    "ratio": 1.92
+   },
+   {
+    "id": "V.boat_spec",
+    "share1": 0.0053,
+    "share2": 0.0102,
+    "ratio": 1.92
+   },
+   {
+    "id": "T.dog_defense",
+    "share1": 0.0053,
+    "share2": 0.0102,
+    "ratio": 1.91
+   },
+   {
+    "id": "T.no_forced",
+    "share1": 0.0053,
+    "share2": 0.01,
+    "ratio": 1.87
+   },
+   {
+    "id": "T.burglary_def",
+    "share1": 0.0131,
+    "share2": 0.0051,
+    "ratio": 0.39
+   }
+  ],
+  "pg": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "transcriber": [
+   40,
+   25
+  ],
+  "contradictions": [
+   27,
+   27
+  ],
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "overlay_nodes": [
+   {
+    "id": "G.berkeley_marina",
+    "gate": "buffer",
+    "share": 0.008541019507938577
+   },
+   {
+    "id": "G.brooks_area",
+    "gate": "buffer",
+    "share": 0.008360396596606994
+   },
+   {
+    "id": "G.laci_recovery",
+    "gate": "buffer",
+    "share": 0.009262567079962765
+   },
+   {
+    "id": "G.conner_recovery",
+    "gate": "buffer",
+    "share": 0.009303387965515495
+   },
+   {
+    "id": "G.cheng_path",
+    "gate": "buffer",
+    "share": 0.0088583900589249
+   },
+   {
+    "id": "G.feagin_origin",
+    "gate": "buffer",
+    "share": 0.010318156009443663
+   },
+   {
+    "id": "G.warehouse",
+    "gate": "buffer",
+    "share": 0.009284356244584666
+   },
+   {
+    "id": "G.home",
+    "gate": "buffer",
+    "share": 0.008767665652485884
+   },
+   {
+    "id": "TL.w1_nov19_dec9",
+    "gate": "buffer",
+    "share": 0.008161951644515273
+   },
+   {
+    "id": "TL.w2_dec20_24",
+    "gate": "buffer",
+    "share": 0.009076946379216693
+   },
+   {
+    "id": "TL.w3_dec26_31",
+    "gate": "buffer",
+    "share": 0.008738055609702563
+   },
+   {
+    "id": "TL.w4_jan2003",
+    "gate": "buffer",
+    "share": 0.008708503825356376
+   },
+   {
+    "id": "TL.w5_apr2003",
+    "gate": "buffer",
+    "share": 0.008829889398839134
+   },
+   {
+    "id": "TL.w6_trial2004",
+    "gate": "buffer",
+    "share": 0.008658325087990366
+   },
+   {
+    "id": "TL.w7_2015_2020",
+    "gate": "buffer",
+    "share": 0.009087240366601202
+   },
+   {
+    "id": "TL.w8_2025_2026",
+    "gate": "commit",
+    "share": 0.016023936436278582
+   }
+  ]
+ },
+ "P2_B_overlay": {
+  "p2": "P2_B_overlay",
+  "iters": [
+   40,
+   17
+  ],
+  "status": [
+   "limit cycle, period 10 (state repeats; weights within 1e-6)",
+   "limit cycle, period 2 (state repeats; weights within 1e-6)"
+  ],
+  "gates": [
+   {
+    "commit": 17,
+    "buffer": 65,
+    "recycle": 2
+   },
+   {
+    "commit": 3,
+    "buffer": 97,
+    "recycle": 0
+   }
+  ],
+  "gate_changes_original_nodes": [
+   {
+    "id": "T.boat_search",
+    "p1": "recycle",
+    "p2": "buffer"
+   },
+   {
+    "id": "F.nov19_records",
+    "p1": "recycle",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_frey",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.doubilet",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.devore_leaf",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.feagin",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.hab2025",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_all",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_doubilet",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_feagin",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_actual",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.laip",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.da",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "O.appeal",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.claim12",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_claim12",
+    "p1": "commit",
+    "p2": "buffer"
+   }
+  ],
+  "n_gate_changes": 16,
+  "frustrated_p1": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "frustrated_p2": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "new_frustrated": [],
+  "resolved_frustrated": [],
+  "mesh": [
+   153,
+   163,
+   185,
+   195
+  ],
+  "genesis_components": [
+   28,
+   44
+  ],
+  "levy_total": [
+   3289.0,
+   14755.0
+  ],
+  "sponge": [
+   {
+    "final_held": 65,
+    "final_fill": 1.3,
+    "max_held": 66
+   },
+   {
+    "final_held": 97,
+    "final_fill": 1.94,
+    "max_held": 97
+   }
+  ],
+  "n_clusters": [
+   25,
+   10
+  ],
+  "top_cluster": [
+   "D.da",
+   0.254,
+   "T.cement_workbench",
+   0.251
+  ],
+  "rank_corr": -0.24716006884681582,
+  "top_movers": [
+   {
+    "id": "V.boat_spec",
+    "share1": 0.0053,
+    "share2": 0.0169,
+    "ratio": 3.16
+   },
+   {
+    "id": "F.nov19_records",
+    "share1": 0.0061,
+    "share2": 0.0157,
+    "ratio": 2.59
+   },
+   {
+    "id": "TA.cover_tests",
+    "share1": 0.0053,
+    "share2": 0.0128,
+    "ratio": 2.39
+   },
+   {
+    "id": "T.no_forced",
+    "share1": 0.0053,
+    "share2": 0.0126,
+    "ratio": 2.37
+   },
+   {
+    "id": "T.boat_stability",
+    "share1": 0.0053,
+    "share2": 0.0121,
+    "ratio": 2.27
+   },
+   {
+    "id": "T.finances",
+    "share1": 0.0053,
+    "share2": 0.0121,
+    "ratio": 2.27
+   },
+   {
+    "id": "T.boat_search",
+    "share1": 0.0065,
+    "share2": 0.014,
+    "ratio": 2.16
+   },
+   {
+    "id": "TA.two_items",
+    "share1": 0.0107,
+    "share2": 0.0197,
+    "ratio": 1.85
+   },
+   {
+    "id": "D.order_doubilet",
+    "share1": 0.0182,
+    "share2": 0.0032,
+    "ratio": 0.17
+   },
+   {
+    "id": "D.order_feagin",
+    "share1": 0.0184,
+    "share2": 0.0034,
+    "ratio": 0.18
+   }
+  ],
+  "pg": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "transcriber": [
+   40,
+   68
+  ],
+  "contradictions": [
+   27,
+   27
+  ],
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "overlay_nodes": [
+   {
+    "id": "G.berkeley_marina",
+    "gate": "buffer",
+    "share": 0.007435367677940532
+   },
+   {
+    "id": "G.brooks_area",
+    "gate": "buffer",
+    "share": 0.00736913741930987
+   },
+   {
+    "id": "G.laci_recovery",
+    "gate": "buffer",
+    "share": 0.006551886772724683
+   },
+   {
+    "id": "G.conner_recovery",
+    "gate": "buffer",
+    "share": 0.006642358484137562
+   },
+   {
+    "id": "G.cheng_path",
+    "gate": "buffer",
+    "share": 0.0059992099866223786
+   },
+   {
+    "id": "G.feagin_origin",
+    "gate": "buffer",
+    "share": 0.004290457745263509
+   },
+   {
+    "id": "G.warehouse",
+    "gate": "buffer",
+    "share": 0.008606219626595087
+   },
+   {
+    "id": "G.home",
+    "gate": "buffer",
+    "share": 0.007906058232645617
+   },
+   {
+    "id": "TL.w1_nov19_dec9",
+    "gate": "buffer",
+    "share": 0.008846834630854988
+   },
+   {
+    "id": "TL.w2_dec20_24",
+    "gate": "buffer",
+    "share": 0.008022364972889507
+   },
+   {
+    "id": "TL.w3_dec26_31",
+    "gate": "buffer",
+    "share": 0.008096697639129628
+   },
+   {
+    "id": "TL.w4_jan2003",
+    "gate": "buffer",
+    "share": 0.008401915807088507
+   },
+   {
+    "id": "TL.w5_apr2003",
+    "gate": "buffer",
+    "share": 0.006352847061417422
+   },
+   {
+    "id": "TL.w6_trial2004",
+    "gate": "buffer",
+    "share": 0.007210588300484991
+   },
+   {
+    "id": "TL.w7_2015_2020",
+    "gate": "buffer",
+    "share": 0.004787593510784859
+   },
+   {
+    "id": "TL.w8_2025_2026",
+    "gate": "buffer",
+    "share": 0.005455718236315997
+   }
+  ]
+ },
+ "P2_C_overlay": {
+  "p2": "P2_C_overlay",
+  "iters": [
+   40,
+   18
+  ],
+  "status": [
+   "limit cycle, period 10 (state repeats; weights within 1e-6)",
+   "limit cycle, period 2 (state repeats; weights within 1e-6)"
+  ],
+  "gates": [
+   {
+    "commit": 17,
+    "buffer": 65,
+    "recycle": 2
+   },
+   {
+    "commit": 3,
+    "buffer": 97,
+    "recycle": 0
+   }
+  ],
+  "gate_changes_original_nodes": [
+   {
+    "id": "T.boat_search",
+    "p1": "recycle",
+    "p2": "buffer"
+   },
+   {
+    "id": "F.nov19_records",
+    "p1": "recycle",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_frey",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.doubilet",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.devore_leaf",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.hab2025",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_doubilet",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_feagin",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_actual",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.laip",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.da",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "O.appeal",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "TA.two_items",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "TA.cover_boat_use",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "P.claim12",
+    "p1": "commit",
+    "p2": "buffer"
+   },
+   {
+    "id": "D.order_claim12",
+    "p1": "commit",
+    "p2": "buffer"
+   }
+  ],
+  "n_gate_changes": 16,
+  "frustrated_p1": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "frustrated_p2": [
+   [
+    "T.cement",
+    "T.cement_workbench"
+   ],
+   [
+    "T.cheng",
+    "P.feagin15"
+   ]
+  ],
+  "new_frustrated": [],
+  "resolved_frustrated": [],
+  "mesh": [
+   153,
+   163,
+   185,
+   195
+  ],
+  "genesis_components": [
+   28,
+   44
+  ],
+  "levy_total": [
+   3289.0,
+   1800.0
+  ],
+  "sponge": [
+   {
+    "final_held": 65,
+    "final_fill": 1.3,
+    "max_held": 66
+   },
+   {
+    "final_held": 97,
+    "final_fill": 1.94,
+    "max_held": 97
+   }
+  ],
+  "n_clusters": [
+   25,
+   21
+  ],
+  "top_cluster": [
+   "D.da",
+   0.254,
+   "D.order_all",
+   0.402
+  ],
+  "rank_corr": 0.7984205730484966,
+  "top_movers": [
+   {
+    "id": "T.boat_stability",
+    "share1": 0.0053,
+    "share2": 0.0119,
+    "ratio": 2.22
+   },
+   {
+    "id": "T.boat_video",
+    "share1": 0.0053,
+    "share2": 0.0119,
+    "ratio": 2.22
+   },
+   {
+    "id": "T.finances",
+    "share1": 0.0053,
+    "share2": 0.0119,
+    "ratio": 2.22
+   },
+   {
+    "id": "T.finances_def",
+    "share1": 0.0053,
+    "share2": 0.0119,
+    "ratio": 2.22
+   },
+   {
+    "id": "T.no_forced",
+    "share1": 0.0053,
+    "share2": 0.0118,
+    "ratio": 2.21
+   },
+   {
+    "id": "TA.cover_tests",
+    "share1": 0.0053,
+    "share2": 0.0118,
+    "ratio": 2.21
+   },
+   {
+    "id": "T.dog_defense",
+    "share1": 0.0053,
+    "share2": 0.0118,
+    "ratio": 2.21
+   },
+   {
+    "id": "V.boat_spec",
+    "share1": 0.0053,
+    "share2": 0.0118,
+    "ratio": 2.21
+   },
+   {
+    "id": "F.nov19_records",
+    "share1": 0.0061,
+    "share2": 0.0118,
+    "ratio": 1.94
+   },
+   {
+    "id": "T.boat_search",
+    "share1": 0.0065,
+    "share2": 0.0118,
+    "ratio": 1.82
+   }
+  ],
+  "pg": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "transcriber": [
+   40,
+   18
+  ],
+  "contradictions": [
+   27,
+   27
+  ],
+  "edge_types": {
+   "colocated_space": 42,
+   "colocated_time": 76,
+   "contradict": 27,
+   "provenance": 15,
+   "same_lever": 36,
+   "support": 40
+  },
+  "overlay_nodes": [
+   {
+    "id": "G.berkeley_marina",
+    "gate": "buffer",
+    "share": 0.009888045287701826
+   },
+   {
+    "id": "G.brooks_area",
+    "gate": "buffer",
+    "share": 0.009926407761270269
+   },
+   {
+    "id": "G.laci_recovery",
+    "gate": "buffer",
+    "share": 0.01042827134885916
+   },
+   {
+    "id": "G.conner_recovery",
+    "gate": "buffer",
+    "share": 0.010452444526630056
+   },
+   {
+    "id": "G.cheng_path",
+    "gate": "buffer",
+    "share": 0.010033176460963238
+   },
+   {
+    "id": "G.feagin_origin",
+    "gate": "buffer",
+    "share": 0.010760249273879025
+   },
+   {
+    "id": "G.warehouse",
+    "gate": "buffer",
+    "share": 0.010390592089355579
+   },
+   {
+    "id": "G.home",
+    "gate": "buffer",
+    "share": 0.009906567981429602
+   },
+   {
+    "id": "TL.w1_nov19_dec9",
+    "gate": "buffer",
+    "share": 0.009902992544040893
+   },
+   {
+    "id": "TL.w2_dec20_24",
+    "gate": "buffer",
+    "share": 0.009950729785483623
+   },
+   {
+    "id": "TL.w3_dec26_31",
+    "gate": "buffer",
+    "share": 0.009901601181802987
+   },
+   {
+    "id": "TL.w4_jan2003",
+    "gate": "buffer",
+    "share": 0.009890886097376358
+   },
+   {
+    "id": "TL.w5_apr2003",
+    "gate": "buffer",
+    "share": 0.010022643735100548
+   },
+   {
+    "id": "TL.w6_trial2004",
+    "gate": "buffer",
+    "share": 0.009710803156606008
+   },
+   {
+    "id": "TL.w7_2015_2020",
+    "gate": "buffer",
+    "share": 0.0100159227686194
+   },
+   {
+    "id": "TL.w8_2025_2026",
+    "gate": "buffer",
+    "share": 0.010581617345778888
+   }
+  ]
+ }
+}
