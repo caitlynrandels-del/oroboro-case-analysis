@@ -1,0 +1,38 @@
+{
+ "coords": {
+  "berkeley_marina": [
+   -122.3130528,
+   37.8678664
+  ],
+  "albany_bulb": [
+   -122.3256723,
+   37.8902548
+  ],
+  "point_isabel": [
+   -122.3246935,
+   37.9007336
+  ],
+  "brooks_south_tip": [
+   -122.351571,
+   37.894004
+  ],
+  "brooks_east_edge": [
+   -122.351121,
+   37.894141
+  ]
+ },
+ "measured_km": {
+  "marina_to_point_isabel_km": 3.7752779226236997,
+  "brooks_south_tip_to_point_isabel_km": 2.4757292552939263,
+  "brooks_east_edge_to_point_isabel_km": 2.4334718895933034,
+  "brooks_south_tip_to_marina_km": 4.450088326743028,
+  "albany_bulb_to_point_isabel_km": 1.1618274842187086
+ },
+ "measured_mi": {
+  "marina_to_point_isabel_mi": 2.3458489438079737,
+  "brooks_south_tip_to_point_isabel_mi": 1.5383468390188337,
+  "brooks_east_edge_to_point_isabel_mi": 1.5120893293126287,
+  "brooks_south_tip_to_marina_mi": 2.765156689149758,
+  "albany_bulb_to_point_isabel_mi": 0.7219261290430813
+ }
+}
