@@ -1,0 +1,9 @@
+numpy
+scipy
+networkx
+matplotlib
+scikit-learn
+pillow
+pyproj
+pyshp
+rasterio   # only for the Peterson topography scripts (peterson/pass_v1_v3/topo_*.py)
