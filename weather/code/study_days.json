@@ -1,0 +1,10 @@
+[
+ {"id":"E1","day":"2020-04-12","role":"event","why":"Easter Sunday outbreak; top-5 tornado-report day 2016-2026 (113 tornado records); HRRR v3 era"},
+ {"id":"E2","day":"2021-12-15","role":"event","why":"Cool-season Upper Midwest outbreak; 2nd-highest tornado count of the HRRR era (125 reports); tests low-CAPE high-shear regime"},
+ {"id":"E3","day":"2023-03-31","role":"event","why":"Highest tornado count of 2016-2026 (138 tornado records) across Midwest/Mid-South"},
+ {"id":"E4","day":"2024-04-26","role":"event","why":"Plains outbreak (71 tornado records; Elkhorn NE, Sulphur OK era); warm-season Plains regime"},
+ {"id":"E5","day":"2025-03-14","role":"event","why":"March 2025 outbreak (104 reports); recent, after the SVRGIS file ends"},
+ {"id":"E6","day":"2026-04-17","role":"event","why":"Most recent top-3 day (125 reports, 2026); tests the newest HRRR/SPC feeds"},
+ {"id":"C1","day":"2026-07-03","role":"control","why":"Severe wind-dominated day (648 wind + 69 hail reports, only 2 tornado reports): strong convection, few tornadoes"},
+ {"id":"C2","day":"2025-05-02","role":"control","why":"Hail+wind day (259 wind, 164 hail, 1 tornado report): severe environment, almost no tornado outcome"}
+]
