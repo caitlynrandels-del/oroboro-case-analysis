@@ -1,0 +1,229 @@
+      <Section heading="Everyday weather layer">
+        <Callout tone="info" lead="What this adds">
+          You asked for ordinary daily weather as well as severe weather, as more patterns for the launcher to run through. The launcher is extended, not replaced: the 388 severe-layer requests, data and results above are untouched, and every new request is logged in the same register with layer "everyday-v2". Still public data only, speculative, and no forecast or safety claim.
+        </Callout>
+        <Metrics
+          metrics={[
+            { value: "589", label: "everyday-layer requests", detail: "0 HTTP failures; about 360 MB; 388 severe entries unchanged" },
+            { value: "21", label: "windows of 9 days", detail: "6 event, 2 control, 12 ordinary, 1 recent" },
+            { value: "758", label: "tank runs", detail: "0 failed; 546 everyday, 128 merged with severe, 84 null" },
+            { value: "4,347", label: "station-days", detail: "23 stations; 1,490 forecast-discussion texts" },
+          ]}
+        />
+        <Text>In short: the everyday layer mostly finds known meteorology. Warm, moist, windy air with falling pressure shows up on the outbreak day itself, and a mild warm anomaly shows up a few days earlier but is not distinguishable from ordinary spring warmth. The tank does not beat simple baselines on next-day temperature, and its patches follow geography and time more than the weather values.</Text>
+        <Image src="asset:v2_fig1_stations_windows.png" ratio="1800/690" alt="Map of the 23 stations and 8 forecast offices, and the calendar position of the 21 windows" />
+      </Section>
+
+      <Section heading="Everyday layer: data register">
+        <Text>Launcher functions added to launcher.py: src_ghcn_station, src_ncei_access, src_asos, src_cli, src_afd, src_nws_obs, src_hrrr_sfc, and launch_everyday, which runs a manifest (code/wx_manifest.json) of every request. Counts are ok/total from register.jsonl.</Text>
+        <Table
+          columns={["Source", "Endpoint", "Access", "Requests", "Result"]}
+          rows={[
+            ["IEM ASOS/METAR hourly archive", "mesonet.agron.iastate.edu/cgi-bin/request/asos.py (temp, dewpoint, wind, gust, MSLP, altimeter, visibility, sky, precip)", "One CSV per window, 23 stations", "21/21", "Used. About 5,900 hourly and special reports per window."],
+            ["NOAA GHCN-Daily on AWS (noaa-ghcn-pds)", "noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_station/ID.csv.gz", "Whole record per station", "24/24", "Used for 1991-2020 normals and daily values to Feb 2025. The bucket copy ends Feb 2025, so later days come from the NCEI API. One extra request fixed a wrong station id (see adjustments)."],
+            ["NCEI Access Data Service API", "ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries (TMAX, TMIN, PRCP, SNOW, SNWD, AWND)", "One GET per window", "42/42", "Used. 21 windows, fetched twice after the station-id fix. Identical to the AWS copy where both exist (828 values)."],
+            ["NCEI GHCN-Daily metadata", "ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt and ghcnd-inventory.txt", "GET text", "2/2", "Used to match airports to GHCN ids."],
+            ["IEM AFOS text: daily climate reports (CLI)", "mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CLIxxx", "One GET per station, event and control windows only", "184/184", "Used. Max temperature parsed for 96% of station-days in those windows."],
+            ["IEM AFOS text: forecast discussions (AFD)", "mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDxxx", "One GET per office per window (8 offices)", "168/168", "Used. Kept as text and binary-condensed. 1,490 picked discussions."],
+            ["NWS API station observations", "api.weather.gov/stations/Kxxx/observations?start=..&end=..", "KOKC for each historical window; 23 stations for the recent window", "43/43", "Partial. HTTP 200 everywhere, but 0 of 20 historical windows returned any observation (short retention). Recent window works (500 per station cap)."],
+            ["HRRR surface fields on AWS", "noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.YYYYMMDD/conus/hrrr.t18z.wrfsfcf00.grib2 (+ .idx)", ".idx then byte-range GET: 2 m T, 2 m Td, 10 m wind, MSLP", "105/105", "Used for the centre day of each window (18Z analysis) as a cross-check. 21 files, 159 MB."],
+          ]}
+        />
+      </Section>
+
+      <Section heading="Everyday layer: stations and windows">
+        <Text>Stations: 23 first-order airport ASOS sites with long GHCN records and 1991-2020 normals, 8 in the Plains, 7 in the Midwest and 8 in the Southeast and Mid-South. Those are the three regions where the six event days occurred, with several stations per region so patches can form. Offices: 8 forecast offices (OUN, TOP, MPX, DMX, LSX, MEG, JAN, BMX) covering the same areas.</Text>
+        <Text>Windows: each of the 8 study days gets 9 convective days (D-7 to D+1, 12Z to 12Z). Ordinary windows copy that shape around one centre day per calendar month, drawn at random from 2025-01 to 2026-11 with few severe reports (at most 20 SPC reports on the centre day and 150 in the 7 days before). For April to July no day met that, so I relaxed it to 60 and 400 for those months (O04 to O07); the limit used is recorded per window. One further window covers the latest complete days (2026-11-21 to 2026-11-29) so the live NWS API can be checked. O03 to O06 and C2 serve as a spring-matched comparison set, because the events fall mostly in March and April.</Text>
+        <Table
+          columns={["Window", "Role", "Centre day", "Note"]}
+          rows={[
+            ["E1 to E6", "event", "2020-04-12, 2021-12-15, 2023-03-31, 2024-04-26, 2025-03-14, 2026-04-17", "Same six event days as the severe layer"],
+            ["C1, C2", "control", "2026-07-03, 2025-05-02", "Same two control days"],
+            ["O01 to O12", "ordinary", "2026-01-18, 2026-02-08, 2025-03-28, 2026-04-04, 2025-05-31, 2025-06-04, 2026-07-15, 2025-08-31, 2025-09-02, 2026-10-06, 2025-11-21, 2025-12-15", "One per month; O03 had 17 SPC reports on its centre day, O04 to O07 had 22 to 41 under the relaxed limit"],
+            ["R1", "recent", "2026-11-28", "Used for the live NWS API cross-check"],
+          ]}
+        />
+      </Section>
+
+      <Section heading="Everyday layer: method">
+        <Text>Same tank, unchanged. Each station-day becomes a node (kind clear, 18Z to 00Z of its convective day), each picked forecast discussion becomes a text node at its office, and the severe case of an event or control day is merged in unchanged ("mixed" runs) with the everyday nodes placed on the same clock. Everyday-only runs cover all 21 windows. Station novelty is the within-window percentile of the absolute Tmax anomaly; corroboration is 2 when the daily-summary Tmax is within 2 C of the ASOS max. Typed edges, declared in advance: R10 same station on consecutive days (provenance), R11 stations within 200 km on the same day (provenance), R12 same station with a day-to-day Tmax change of 10 C or more (contradict), R13 same office on consecutive days (same lever). No typed edge joins an everyday node to a severe node, or a station to a forecast discussion. They meet only by proximity, foraging and linguistic neighbours.</Text>
+        <Text>Predicates, baselines and metrics were fixed in code/prereg_v2.json (sha256 b04ae940...) before the ensemble ran. The one change to the first draft was the tank scales; see adjustments.</Text>
+      </Section>
+
+      <Section heading="Everyday layer: parameters">
+        <Table
+          columns={["Parameter", "Value", "Notes"]}
+          rows={[
+            ["rs, tau (case scales)", "400 km, 1440 min", "Primary. Chosen from a pilot on O05 only (cluster-size criterion: 262, 243, 193, 237, 110 patches for 150/180, 250/180, 400/180, 250/720, 400/1440)"],
+            ["Station link, change threshold", "200 km, 10 C", "R11 and R12"],
+            ["Novelty mode", "absolute Tmax anomaly percentile", "Alternative mode: time rank"],
+            ["Afternoon interval, AFD pick", "18Z to 00Z; issuance nearest 10Z within 4 h", "AFD text up to 2,500 characters per node; binary statistics on up to 20,000 characters"],
+            ["Climatology", "1991-2020 day-of-year mean and SD, plus or minus 7 days", "Per station, from GHCN-Daily"],
+            ["Affected stations (events)", "within 300 km of a tornado-cluster node on day D", "All 23 for other windows; all-station sensitivity reported"],
+            ["Tank variants", "default 8 seeds; rs 0.5 and 2, tau 0.5 and 2, proximity 0.4 and 0.6, no pop-ups, heavy pop-ups, no linguistic term: 2 seeds each", "Mixed runs: default 6 seeds, rs 0.5 and 2, tau 2, no pop-ups, and the severe-study scale (120 km, 120 min): 2 seeds each"],
+            ["Null", "station novelty permuted within each day, 4 seeds", "Positions and times kept"],
+            ["Seeds", "20261130 plus 0 to 7", "758 runs in total"],
+          ]}
+        />
+      </Section>
+
+      <Section heading="Everyday layer: precursor signatures">
+        <Text>Station means over the affected stations, relative to the window's own D-7 to D-5 mean for dewpoint, pressure and temperature (there is no pressure or dewpoint climatology in this pull), and relative to the 1991-2020 normal for Tmax. Events (6 windows) against all 15 non-event windows and against the 5 spring-matched ones. Window-level permutation tests, exploratory, 45 comparisons in this table family, so about two would reach p below 0.05 by chance.</Text>
+        <Image src="asset:v2_fig2_precursors.png" ratio="2550/540" alt="Five panels of event-window and non-event-window curves from D-7 to D+1: Tmax anomaly, dewpoint, pressure, temperature and daily range" />
+        <Table
+          columns={["Feature", "Day", "Event mean", "Non-event mean", "Spring non-event", "p vs all", "p vs spring"]}
+          rows={[
+            ["Tmax anomaly (sigma)", "D-3", "+0.82", "+0.04", "+0.27", "0.03", "0.22"],
+            ["Tmax anomaly (sigma)", "D-1", "+0.80", "+0.02", "+0.40", "0.05", "0.37"],
+            ["Tmax anomaly (sigma)", "D", "+1.24", "+0.16", "+0.20", "0.007", "0.08"],
+            ["Dewpoint change (C)", "D-1", "+1.96", "-0.52", "+3.69", "0.44", "0.68"],
+            ["Dewpoint change (C)", "D", "+8.86", "+0.13", "+2.46", "0.002", "0.08"],
+            ["Pressure change (hPa)", "D-1", "-1.47", "+1.14", "-3.24", "0.48", "0.71"],
+            ["Pressure change (hPa)", "D", "-13.39", "-1.19", "-3.36", "below 0.001", "0.007"],
+          ]}
+        />
+        <BulletList
+          items={[
+            "Before the outbreak day, the only drift is a mild warm anomaly (about +0.8 sigma at D-3 and D-1). Against all non-event windows it is borderline, against spring windows it is not distinguishable (0.4 sigma). Dewpoint and pressure show no clear precursor signal before D at this sample size (6 events).",
+            "On day D itself the contrast is large: dewpoint up about 9 C, pressure down about 13 hPa, Tmax anomaly +1.2 sigma, largest gust at the top of the range. That is the warm sector and approaching trough or front of an outbreak day. It is concurrent, not a precursor, and it restates known meteorology.",
+            "Selection caveat: event stations are chosen where tornadoes occurred, which conditions on the outcome. With all 23 stations the day-D contrast is smaller but the same sign (dewpoint +5.0 vs +0.1 C, pressure -9.4 vs -1.2 hPa, Tmax +1.03 vs +0.16 sigma).",
+          ]}
+        />
+      </Section>
+
+      <Section heading="Everyday layer: event versus ordinary days, and baselines">
+        <Image src="asset:v2_fig3_skill.png" ratio="1800/600" alt="AUC of day-D window features for event versus non-event windows, and next-day Tmax skill of climatology, persistence, neighbour mean and the tank" />
+        <Table
+          columns={["Score", "AUC (6 event vs 15 non-event)", "Note"]}
+          rows={[
+            ["Season only (March to June)", "0.75", "Baseline. p = 0.05"],
+            ["Tmax anomaly at D", "0.82", "p = 0.01; 0.80 with all stations"],
+            ["Dewpoint gain D-3 to D", "0.87", "p = 0.004"],
+            ["Pressure change D-1 to D", "0.93", "p below 0.001; 0.82 with all stations"],
+            ["Max gust at D", "1.00", "0.98 with all stations"],
+            ["Three-feature combined, leave-one-window-out", "0.96", "Anomaly, dewpoint and dewpoint gain at D"],
+            ["Spring-only subset (5 events, 5 non-events)", "0.80 anomaly, 0.80 dewpoint gain, 0.96 pressure change", "Tiny sample"],
+          ]}
+        />
+        <Text>Random station patches of event-like size on the non-event windows (200 draws) keep the AUCs of the anomaly, dewpoint-gain, pressure and gust scores at 0.78 to 1.00 (5th to 95th percentile), so the noise from using fewer stations does not explain them. The conditioning on tornado locations does remain. These are day-D features, so this is description of an outbreak day, not prediction, and with 6 events it is exploratory.</Text>
+        <Table
+          columns={["Next-day Tmax anomaly (3,864 station-days)", "MSE skill vs climatology", "90% interval over windows"]}
+          rows={[
+            ["Climatology (anomaly 0)", "0.00", "reference"],
+            ["Persistence", "0.275", "0.145 to 0.376"],
+            ["Neighbour mean within 250 km", "0.293", "0.166 to 0.393"],
+            ["Tank patch mean", "0.315", "0.191 to 0.413"],
+            ["Tank with permuted station novelty (null)", "0.326", "0.204 to 0.422"],
+          ]}
+        />
+        <Text>The tank patch mean is 0.021 above the neighbour mean (interval 0.015 to 0.030 over windows) but the permuted-attribute null scores higher still, so the small gain comes from the patch geometry and time, not from the weather values. Mixed runs on the study windows give the same value as everyday-only runs (0.366 vs 0.366). Persistence and neighbour mean are the simple baselines to beat; the tank does not clearly beat them. Day-to-day temperature persistence is itself well-known behaviour.</Text>
+      </Section>
+
+      <Section heading="Everyday layer: seasonal clusters">
+        <Image src="asset:v2_fig4_seasons.png" ratio="2250/630" alt="Dendrogram of the 21 windows, windows in dewpoint and temperature space, and tank patch counts by month" />
+        <BulletList
+          items={[
+            "Ward clustering of the 21 windows on mean anomaly, dewpoint, daily range, temperature, wind and pressure gives four groups: summer (O05 to O09), winter (O01, O02, O12, R1), spring and December warm spells (E2 to E6, O03, O04), and a mixed warm group (E1, C1, C2, O10, O11). Agreement with calendar season is modest (adjusted Rand 0.28) and with event role lower (0.17).",
+            "E2 (15 December) joins the March and April cluster. Its mean Tmax anomaly is +1.15 sigma, the largest of the 21 windows. That fits the severe layer's note that E2 was a low-CAPE cool-season case, but I have not tested more than the clustering.",
+            "Forecast-discussion words follow the season as expected: snow 0.66 per 1,000 characters in winter against 0.001 in summer; heat 0.90 in summer; tornado, supercell and dryline highest in March to May. That restates climatology.",
+            "Tank patch counts vary from 68 to 103 per window with almost no seasonal relation (correlation with the annual cycle -0.06 and -0.17). The seasonal structure is in the data, not in how the tank partitions it.",
+          ]}
+        />
+      </Section>
+
+      <Section heading="Everyday layer: forecast-discussion text, binary condensed">
+        <Callout lead="Not evidence">Binary, DEFLATE and Lempel-Ziv measures below are representational transforms of the text. They measure surface repetition and length, not meaning.</Callout>
+        <BulletList
+          items={[
+            "Event-day discussions (D-1 and D) are about 1,400 characters longer than other windows (p below 0.001). Their DEFLATE ratio is lower by 0.018, but ratio and log length correlate at -0.80, and after removing the length trend the difference is +0.004 (p = 0.10 against all non-events, 0.23 against spring). So the compressibility difference is a length effect.",
+            "Share of D-1 and D discussions that mention severe, tornado or supercell: 85% on event windows, 47% on all non-event windows, but 81% on the spring non-event windows. Words like tornado, supercell, dryline and moderate risk are more frequent on event days than spring non-event days (p below 0.01), which is forecasters writing about the expected risk; 54% of event-window discussions five or more days ahead also use those words. This text carries the SPC outlook and human forecast, so it is not independent of the severe layer.",
+          ]}
+        />
+      </Section>
+
+      <Section heading="Everyday layer: tank predicates and structure">
+        <Image src="asset:v2_fig6_tank_predicates.png" ratio="2100/570" alt="Seed stability per window, mixed versus everyday partition agreement, and patch-versus-geography comparison" />
+        <Table
+          columns={["Predicate", "Rule (declared before the runs)", "Result", "Status"]}
+          rows={[
+            ["V1 seed stability", "Mean pairwise Rand of everyday partitions across seeds at least 0.90", "0.981 mean; lowest window 0.968", "Met"],
+            ["V2 severe layer does not reorganise the everyday structure", "Rand of station and text nodes, mixed vs everyday, at least 0.80", "0.947 mean (within-everyday 0.98, within-mixed 0.98); severe-study scale 0.96", "Met, with a small real shift beyond seed noise"],
+            ["V3 patches beyond geography", "Patch eta-squared of Tmax anomaly above the permuted null and above k-means on position and day with equal group count", "Tank 0.36, null 0.30, k-means 0.72, label permutation 0.005. Above all four nulls in 10 of 21 windows; above k-means in 0 of 21", "Not met (code X)"],
+            ["V4 text structure", "Same-office discussions share a patch more often than different offices", "Same office adjacent days 0.32 (typed edge R13), same office 2 or more days apart 0.05, different office same day 0.07, different office different day 0.02", "Met, mostly by typed edges and proximity"],
+          ]}
+        />
+        <BulletList
+          items={[
+            "Reduced model: patches reproduce next-day information about as well as the neighbour mean, and the permuted null does as well. So the patches are observably equivalent to the spatial neighbourhood, not to anything hidden in the weather values.",
+            "Merged severe and everyday runs: 86% of tornado-cluster nodes share a patch with at least one station-day (3.5 on average, 54% from day D, 91% inside the 300 km affected set). That is proximity in space and time, by construction, not an additional finding.",
+            "Sensitivity: Rand against default is 0.96 to 0.99 for every variant. Proximity thresholds and the linguistic term barely matter (0.98). Removing pop-ups changes patch count most (83 patches against 120 for default), larger than the scale variants (113 to 157).",
+          ]}
+        />
+      </Section>
+
+      <Section heading="Everyday layer: contradictions">
+        <Image src="asset:v2_fig5_crosssource.png" ratio="2400/570" alt="Scatter plots comparing daily max temperature across sources, and HRRR against ASOS for temperature and pressure" />
+        <Table
+          columns={["Comparison", "n", "Mean difference", "Mean absolute", "Above 2 C"]}
+          rows={[
+            ["ASOS 12Z-12Z max vs GHCN-pds Tmax (C)", "828", "-0.56", "0.68", "5.6%"],
+            ["ASOS 12Z-12Z max vs NCEI API Tmax (C)", "4,182", "-0.52", "0.59", "4.3%"],
+            ["ASOS 12Z-12Z max vs NWS CLI max (C)", "1,598", "-0.50", "0.59", "4.8%"],
+            ["GHCN/NCEI Tmax vs NWS CLI max (C)", "1,598", "+0.01", "0.04", "0%"],
+            ["HRRR f00 2 m T vs ASOS 18Z (C)", "483", "-0.05", "0.57", "2.1%"],
+            ["HRRR f00 2 m Td vs ASOS 18Z (C)", "483", "+0.46", "0.87", "5.4%"],
+            ["HRRR f00 MSLP vs ASOS 18Z (hPa)", "483", "-0.42", "0.59", "2.7% above 2 hPa"],
+            ["NWS API temperature vs IEM ASOS, recent window (C)", "5,247", "-0.01", "0.20", "0.04%"],
+          ]}
+        />
+        <BulletList
+          items={[
+            "The sources agree closely, but several are the same underlying reports (GHCN-pds and the NCEI API match exactly, CLI matches GHCN within 0.04 C, and the NWS API and IEM ASOS both carry METAR), so that agreement is not independent confirmation.",
+            "The real disagreements are definitions: ASOS hourly max over 12Z to 12Z runs about 0.5 C below the local-calendar-day daily maximum, because hourly reports miss peaks and the day is defined differently. HRRR f00 is within about 0.6 C and 0.6 hPa of ASOS on average, with a slight dewpoint moist bias of 0.5 C.",
+            "Typed contradiction edges (R12, 2,261 edge records over all runs) were held in the mesh 99.96% of the time, so they did not produce informative tension.",
+            "Stations within 150 km on the same day: 189 pairs, 29% never in the same patch, and 27% of the 168 pairs with near-identical anomalies (difference under 0.5 sigma) were never grouped. One pair differed by 1.5 sigma or more and it was grouped, too few to infer. Patches do not track weather similarity closely.",
+            "Forecast-discussion keywords cannot separate event from spring non-event days (see the text section), which contradicts the idea that the text alone flags outbreak days.",
+          ]}
+        />
+        <Table
+          columns={["Pop-up type (synthetic)", "Count in all 758 runs", "Count in the 168 default everyday runs", "Example"]}
+          rows={[
+            ["new_observable", "2,821", "573", "SYNTHETIC PLACEHOLDER: umber orchid copper lantern, linked to a station-day by a support edge"],
+            ["linguistic_snippet", "4,752", "1,058", "xenon ember threshold ribbon threshold willow copper fjord violet (nearest text node a forecast discussion, NCD 0.975)"],
+            ["charge_flip", "4,769", "1,008", "Mesh charge of one entity inverted for 40 ticks"],
+            ["seed_perturbation", "1,471", "302", "RNG re-seeded; 10% of floaters jolted"],
+          ]}
+        />
+        <Text>All pop-ups are synthetic and labelled. Seed-to-seed Rand is 0.981, default against no pop-ups 0.968 and against heavy pop-ups 0.982.</Text>
+      </Section>
+
+      <Section heading="Everyday layer: what restates known meteorology, and adjustments">
+        <BulletList
+          items={[
+            "Restates known meteorology: the warm, moist, windy, falling-pressure signature on outbreak day D; a spring warm anomaly in March and April; the seasonal clusters and seasonal discussion vocabulary; day-to-day temperature persistence; HRRR and ASOS agreement.",
+            "Not clearly known or not supported: the mild warm anomaly several days before outbreaks (borderline, not separable from spring warmth); the tank patch gain over neighbour mean (explained by geometry); patch structure beyond geography (V3 not met); the forecast-discussion length difference (real but mundane).",
+          ]}
+        />
+        <Table
+          columns={["Area", "What changed and why"]}
+          rows={[
+            ["Station id", "The first GHCN match for Nashville was Berry Field AF (record ends 1951). Corrected to USW00013897 (Nashville Intl) and the NCEI API windows were fetched again. The first request stays in the register."],
+            ["GHCN on AWS ends Feb 2025", "Daily values after that come from the NCEI Access Data Service API, which is current. Normals still use the AWS record."],
+            ["Ordinary-day limits", "No April to July day passed the strict limit (20 reports, 150 in the prior week), so those months use 60 and 400. Recorded per window."],
+            ["Tank scales", "The first draft used rs 150 km and tau 180 min, which left 257 of 277 nodes alone. After a pilot on O05 only, with only a cluster-size criterion, I adopted 400 km and 1440 min before any ensemble run. The other scales remain as variants."],
+            ["Binary statistics", "The pure-Python Lempel-Ziv routine was too slow on full discussions. A C version with the same control flow gives identical counts (checked on test strings), used only in the build step."],
+            ["Sea-level pressure", "Where a report has no MSLP, altimeter times 33.8639 is used as a proxy."],
+            ["Day definition", "Station-day uses the 12Z to 12Z convective day. Daily-summary Tmax is a local calendar day."],
+            ["Trimmed or limited", "HRRR only for each centre day at 18Z; CLI only for event and control windows; NWS API historical windows are empty; the NWS recent window is capped at 500 observations per station. No stations or windows were dropped."],
+          ]}
+        />
+        <BulletList
+          items={[
+            "Six events, two controls and 12 ordinary windows: every comparison here is exploratory and none is a forecast.",
+            "The affected-station set conditions on tornado locations.",
+            "Pressure and dewpoint have no climatology here, so they are shown as change within the window.",
+            "AFD text has a human-forecast component and overlaps the severe-layer text sources in what it describes.",
+          ]}
+        />
+      </Section>
+
