@@ -22,3 +22,6 @@ ecosystem/plans/
 node_modules/
 tools/node_modules/
 .DS_Store
+# Weather heavy inputs and run pickles are stored as text shards under
+# weather/_packed/ (see weather/README.md and tools/unpack_weather.py), not as
+# raw .pkl/.grib2/.zip in the tree, so the patterns above do not drop them.

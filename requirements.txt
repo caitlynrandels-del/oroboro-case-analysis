@@ -7,3 +7,7 @@ pillow
 pyproj
 pyshp
 rasterio   # only for the Peterson topography scripts (peterson/pass_v1_v3/topo_*.py)
+# weather/ extra (public HRRR / SPC / NCEI pipelines)
+pandas
+shapely
+pygrib
