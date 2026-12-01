@@ -1,0 +1,70 @@
+{
+ "declared_before_ensemble": true,
+ "layer": "everyday-v2",
+ "note": "Everything below was fixed before the v2 ensemble was run. Nothing here is a forecast or a safety statement; all comparisons are exploratory (6 event windows, 2 control windows, 12 ordinary windows, 1 recent window).",
+ "windows": "21 windows of 9 convective days (D-7 .. D+1; 12Z-12Z, labelled by the date of the 12Z start): E1-E6 (event), C1-C2 (control), O01-O12 (ordinary, one centre per calendar month), R1 (most recent complete days).",
+ "stations": "23 first-order airport ASOS sites (see wx_manifest.json)",
+ "affected_stations": "event window: stations within 300 km of any NCEI tornado-cluster node of the severe case on day D; control/ordinary/recent windows: all 23 stations. Sensitivity: all stations for every window.",
+ "station_day_features": "tmax_z (daily Tmax minus 1991-2020 +-7 day station mean, over its SD), td_aft (mean dewpoint 18Z-00Z, C), slp_aft (mean sea-level pressure 18Z-00Z, hPa), their change from D-1 to D and from D-7 to D, diurnal range (tmax-tmin), wind/gust, visibility min, precipitation.",
+ "tank_nodes": {
+  "station_day": "kind=clear, z=0, t=[18Z,00Z] of its convective day, nov=percentile of |tmax_z| within the window (nov_mode), corr=1 + (daily-source Tmax within 2 C of ASOS Tmax)",
+  "afd": "kind=clear, text=AFD (pick nearest 10Z of the day), at the WFO location, t=[10Z-2h, +3h]"
+ },
+ "typed_edges": {
+  "R10": "provenance: same station, consecutive days",
+  "R11": "provenance: stations within st_link_km (200) on the same day",
+  "R12": "contradict: same station, consecutive days, |dTmax| >= chg_c (10 C)",
+  "R13": "same_lever: same WFO AFD nodes on consecutive days"
+ },
+ "no_cross_edges": "No typed edge joins an everyday node to a severe node, nor a station node to an AFD node. They meet only by emergent space-time proximity, foraging and linguistic neighbours.",
+ "baselines": {
+  "climatology": "anomaly forecast = 0 (Tmax(d+1) = station 1991-2020 normal)",
+  "persistence": "anomaly(d+1) = anomaly(d)",
+  "spatial_neighbour_mean": "anomaly(d+1) = mean anomaly(d) of stations within 250 km (incl. self)",
+  "season_only": "event-vs-ordinary classifier using calendar month only",
+  "tank": "anomaly(d+1) = mean anomaly(d) over the tank patch of the station-day node (seed-majority patch)"
+ },
+ "metrics": {
+  "next_day_tmax": "MAE and MSE skill score vs climatology; bootstrap over windows (1000x, 90% interval)",
+  "precursor": "event-window affected-station means vs ordinary-window means for day k = D-7..D+1; window-level permutation test (labels shuffled, 5000x) and bootstrap over windows; effect sizes reported, not just p; exploratory, n_event = 6",
+  "discrimination": "AUC of a day-D window-level score (mean tmax_z, mean td_aft, mean slp_aft change D-1 to D) event vs ordinary+control, leave-one-window-out threshold; compared with the season-only baseline"
+ },
+ "predicates": {
+  "V1_seed_stability": "mean pairwise Rand index of final partitions across seeds (default config), everyday-only cases >= 0.90",
+  "V2_mixed_vs_everyday": "Rand index of the station-node partition between the mixed (severe + everyday) tank and the everyday-only tank >= 0.80 (adding the severe layer does not reorganise the everyday structure)",
+  "V3_beyond_geography": "eta-squared of tmax_z on tank patches (station-day nodes) exceeds the 95th percentile of the permuted-attribute null AND exceeds a k-means(lon, lat, day) partition with the same number of groups",
+  "V4_text_structure": "AFD nodes of the same WFO are in the same patch as each other more often than AFD nodes of different WFOs (patch co-membership, mean over seeds)"
+ },
+ "contradiction_checks": [
+  "ASOS Tmax vs GHCN-pds / NCEI API / CLI Tmax",
+  "HRRR f00 18Z 2 m T, 2 m Td, MSLP vs ASOS 18Z",
+  "NWS API observations vs IEM ASOS (R1 only; historical NWS API is empty)",
+  "R12 contradict edges: locked or released at the end of the run",
+  "stations within 150 km on the same day in different patches",
+  "AFD severe-keyword counts vs the severe/ordinary window role"
+ ],
+ "coding": "Any observed pattern is coded S (supported by baselines and null), A (partial), X (not supported / restates geography or known seasonal meteorology), O (open: insufficient data), stated plainly in the report.",
+ "variants": [
+  "default (8 seeds)",
+  "rs0.5",
+  "rs2",
+  "tau0.5",
+  "tau2",
+  "prox0.4",
+  "prox0.6",
+  "nopopups",
+  "popups_heavy",
+  "noling (2 seeds each)",
+  "null: station attributes (nov) permuted within window (4 seeds)",
+  "sevscale (mixed only, 2 seeds)"
+ ],
+ "case_params": {
+  "rs_km": 400,
+  "tau_min": 1440,
+  "st_link_km": 200,
+  "chg_c": 10,
+  "nov_mode": "abs_z",
+  "use_afd": true
+ },
+ "pilot_disclosure": "rs and tau were first set to 150 km / 180 min (station spacing). A pilot on ordinary window O05 only (not an event window), using only a cluster-size criterion (fewer singletons), compared (rs km, tau min) = (150,180), (250,180), (400,180), (250,720), (400,1440): clusters 262, 243, 193, 237, 110 of 277 nodes. (400,1440) was adopted as primary (synoptic scale, one day) BEFORE any ensemble run; the other scales are kept as variants (rs0.5, rs2, tau0.5, tau2 are multiples of the new primary) plus 'sevscale' (rs 120 km, tau 120 min, mixed cases only)."
+}

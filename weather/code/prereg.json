@@ -1,0 +1,16 @@
+{
+ "declared_before_ensemble": true,
+ "note": "Predicates, labels, hypothesis-class signatures and baselines below were fixed before the ensemble was run. rs/tau primary values were chosen after a pilot on one day (E4) using only a cluster-size criterion (fewer singletons); that pilot is disclosed in the Page.",
+ "label_y": "env node i (valid time t_i, cycle node) has y=1 if any NCEI tornado record begins within 60 km of the node and within [t_i, t_i+180] min",
+ "baselines": {"B1_STP": "fixed-layer STP block max (HRRR-derived, ADAPTATION)", "B2_outlook": "highest SPC categorical Day-1 outlook DN covering the node at the 13Z issuance", "B3_composite": "geometric mean of day-percentiles of MLCAPE, SRH1, SHR6 (the novelty input to the tank)"},
+ "tank_scores": {"S_blind_patch": "patch-mean of composite over the blind-run patch (env+outlook+watch+mcd nodes only; tornado/hail-wind/warning nodes withheld) of the node, averaged over seeds as the mean score"},
+ "metric": "ROC AUC and Peirce skill score at the best-threshold; bootstrap over days (blocks) 1000x for 90% interval; permuted-environment null (env attributes shuffled within cycle) for tank-based scores",
+ "hypothesis_classes": {"H1": "MLCAPE>=500 and SRH1>=100 and SHR6>=20 at the nearest env node (<=120 km, latest cycle <= first-touchdown time else earliest)", "H2": "MLCAPE<500 and (SHR6>=20 or SRH1>=150)", "H3": "everything else (ingredients not resolved at 30 km HRRR block scale: storm-scale/boundary-led, or model error)"},
+ "SAXO_coding": {"S": ">=3 clusters in class on the day and >=50% sit in whole-run patches whose env nodes carry the class signature", "A": "1-2 clusters, or 25-50%", "X": ">=3 clusters and <25%", "O": "no clusters of the class on the day (open)"},
+ "predicates": {
+  "P1_partition": "Rand index between env-node partitions of whole run and blind run >= 0.80 (adding observation nodes does not reorganise the environment structure)",
+  "P2_skill": "|AUC(patch-mean composite, y) - AUC(node composite, y)| <= 0.05 (the reduced model preserves the predictive observable)",
+  "P3_class": "hypothesis-class assignment of tornado clusters from the raw nearest env node agrees with that from its patch mean for >= 80% of clusters",
+  "P4_seed_stability": "mean pairwise Rand index of final partitions across seeds (default config) >= 0.90"},
+ "edge_rules": "R1-R9 in build_cases.py; no typed edge joins an environment node to any observation/product node"
+}
