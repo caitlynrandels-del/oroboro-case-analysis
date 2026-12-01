@@ -1,0 +1,617 @@
+{
+ "days": [
+  {
+   "id": "E1",
+   "day": "2020-04-12",
+   "role": "event",
+   "svrgis": 73,
+   "ncei_records": 158,
+   "lsr_tor": 198,
+   "lsr_hail": 71,
+   "lsr_wind": 1378,
+   "tor_warn": 141,
+   "nodes": 138,
+   "stp_ge1": 47,
+   "y_rate": 0.233,
+   "H1": 23,
+   "H2": 0,
+   "H3": 1,
+   "tor_clusters": 24,
+   "env_cov": 0.5,
+   "steady": 8,
+   "steady_ticks": 360.75,
+   "p1": 0.9907485875706215,
+   "p4": 0.9875814178416527,
+   "nbd": {
+    "tor": 24,
+    "mcd": 11,
+    "hw": 10,
+    "watch": 5,
+    "outlook": 12,
+    "env": 60,
+    "warn": 16
+   },
+   "ne": {
+    "contradict": 2,
+    "provenance": 36,
+    "same_lever": 41,
+    "support": 8
+   },
+   "spc_rhoZ": 0.27695,
+   "spc_bits": 160000
+  },
+  {
+   "id": "E2",
+   "day": "2021-12-15",
+   "role": "event",
+   "svrgis": 125,
+   "ncei_records": 167,
+   "lsr_tor": 77,
+   "lsr_hail": 29,
+   "lsr_wind": 2492,
+   "tor_warn": 71,
+   "nodes": 131,
+   "stp_ge1": 35,
+   "y_rate": 0.217,
+   "H1": 20,
+   "H2": 4,
+   "H3": 0,
+   "tor_clusters": 24,
+   "env_cov": 0.7916666666666666,
+   "steady": 8,
+   "steady_ticks": 343.125,
+   "p1": 0.9946327683615819,
+   "p4": 0.9904705981041859,
+   "nbd": {
+    "tor": 24,
+    "mcd": 8,
+    "hw": 10,
+    "watch": 2,
+    "outlook": 12,
+    "env": 60,
+    "warn": 15
+   },
+   "ne": {
+    "contradict": 1,
+    "provenance": 43,
+    "same_lever": 55,
+    "support": 8
+   },
+   "spc_rhoZ": 0.26245,
+   "spc_bits": 160000
+  },
+  {
+   "id": "E3",
+   "day": "2023-03-31",
+   "role": "event",
+   "svrgis": 127,
+   "ncei_records": 196,
+   "lsr_tor": 227,
+   "lsr_hail": 516,
+   "lsr_wind": 1380,
+   "tor_warn": 215,
+   "nodes": 141,
+   "stp_ge1": 48,
+   "y_rate": 0.133,
+   "H1": 15,
+   "H2": 9,
+   "H3": 0,
+   "tor_clusters": 24,
+   "env_cov": 0.125,
+   "steady": 8,
+   "steady_ticks": 360.875,
+   "p1": 0.9892655367231639,
+   "p4": 0.9938666956144162,
+   "nbd": {
+    "tor": 24,
+    "mcd": 10,
+    "hw": 10,
+    "watch": 6,
+    "outlook": 15,
+    "env": 60,
+    "warn": 16
+   },
+   "ne": {
+    "contradict": 3,
+    "provenance": 40,
+    "same_lever": 34,
+    "support": 8
+   },
+   "spc_rhoZ": 0.2748,
+   "spc_bits": 160000
+  },
+  {
+   "id": "E4",
+   "day": "2024-04-26",
+   "role": "event",
+   "svrgis": 78,
+   "ncei_records": 93,
+   "lsr_tor": 150,
+   "lsr_hail": 103,
+   "lsr_wind": 80,
+   "tor_warn": 97,
+   "nodes": 128,
+   "stp_ge1": 44,
+   "y_rate": 0.133,
+   "H1": 16,
+   "H2": 1,
+   "H3": 6,
+   "tor_clusters": 23,
+   "env_cov": 0.34782608695652173,
+   "steady": 8,
+   "steady_ticks": 317.125,
+   "p1": 0.9793079096045199,
+   "p4": 0.9782453951068615,
+   "nbd": {
+    "tor": 23,
+    "mcd": 7,
+    "hw": 10,
+    "watch": 6,
+    "outlook": 8,
+    "env": 60,
+    "warn": 14
+   },
+   "ne": {
+    "contradict": 3,
+    "provenance": 28,
+    "same_lever": 57,
+    "support": 4
+   },
+   "spc_rhoZ": 0.24715,
+   "spc_bits": 160000
+  },
+  {
+   "id": "E5",
+   "day": "2025-03-14",
+   "role": "event",
+   "svrgis": null,
+   "ncei_records": 97,
+   "lsr_tor": 118,
+   "lsr_hail": 426,
+   "lsr_wind": 2032,
+   "tor_warn": 150,
+   "nodes": 134,
+   "stp_ge1": 38,
+   "y_rate": 0.017,
+   "H1": 18,
+   "H2": 6,
+   "H3": 0,
+   "tor_clusters": 24,
+   "env_cov": 0.0,
+   "steady": 8,
+   "steady_ticks": 347.0,
+   "p1": 0.9990819209039548,
+   "p4": 0.9930623466983022,
+   "nbd": {
+    "tor": 24,
+    "mcd": 9,
+    "hw": 10,
+    "watch": 4,
+    "outlook": 12,
+    "env": 60,
+    "warn": 15
+   },
+   "ne": {
+    "provenance": 58,
+    "same_lever": 53,
+    "support": 8
+   },
+   "spc_rhoZ": 0.27565,
+   "spc_bits": 160000
+  },
+  {
+   "id": "E6",
+   "day": "2026-04-17",
+   "role": "event",
+   "svrgis": null,
+   "ncei_records": 115,
+   "lsr_tor": 128,
+   "lsr_hail": 364,
+   "lsr_wind": 551,
+   "tor_warn": 150,
+   "nodes": 133,
+   "stp_ge1": 41,
+   "y_rate": 0.183,
+   "H1": 14,
+   "H2": 0,
+   "H3": 10,
+   "tor_clusters": 24,
+   "env_cov": 0.3333333333333333,
+   "steady": 8,
+   "steady_ticks": 359.625,
+   "p1": 0.9865112994350282,
+   "p4": 0.9932542394948409,
+   "nbd": {
+    "tor": 24,
+    "mcd": 10,
+    "hw": 10,
+    "watch": 4,
+    "outlook": 10,
+    "env": 60,
+    "warn": 15
+   },
+   "ne": {
+    "contradict": 1,
+    "provenance": 57,
+    "same_lever": 36,
+    "support": 6
+   },
+   "spc_rhoZ": 0.22205,
+   "spc_bits": 160000
+  },
+  {
+   "id": "C1",
+   "day": "2026-07-03",
+   "role": "control",
+   "svrgis": null,
+   "ncei_records": 1,
+   "lsr_tor": 1,
+   "lsr_hail": 93,
+   "lsr_wind": 722,
+   "tor_warn": 13,
+   "nodes": 109,
+   "stp_ge1": 36,
+   "y_rate": 0.0,
+   "H1": 0,
+   "H2": 0,
+   "H3": 1,
+   "tor_clusters": 1,
+   "env_cov": 0.0,
+   "steady": 8,
+   "steady_ticks": 301.25,
+   "p1": 0.996680790960452,
+   "p4": 0.9932224163875539,
+   "nbd": {
+    "tor": 1,
+    "mcd": 12,
+    "hw": 10,
+    "watch": 5,
+    "outlook": 8,
+    "env": 60,
+    "warn": 13
+   },
+   "ne": {
+    "contradict": 3,
+    "provenance": 32,
+    "same_lever": 18,
+    "support": 4
+   },
+   "spc_rhoZ": 0.30075,
+   "spc_bits": 160000
+  },
+  {
+   "id": "C2",
+   "day": "2025-05-02",
+   "role": "control",
+   "svrgis": null,
+   "ncei_records": 2,
+   "lsr_tor": 1,
+   "lsr_hail": 258,
+   "lsr_wind": 307,
+   "tor_warn": 8,
+   "nodes": 103,
+   "stp_ge1": 26,
+   "y_rate": 0.0,
+   "H1": 0,
+   "H2": 0,
+   "H3": 2,
+   "tor_clusters": 2,
+   "env_cov": 0.0,
+   "steady": 8,
+   "steady_ticks": 365.125,
+   "p1": 0.9944915254237288,
+   "p4": 0.9946493160370944,
+   "nbd": {
+    "tor": 2,
+    "mcd": 11,
+    "hw": 10,
+    "watch": 5,
+    "outlook": 7,
+    "env": 60,
+    "warn": 8
+   },
+   "ne": {
+    "contradict": 1,
+    "provenance": 51,
+    "same_lever": 24,
+    "support": 3
+   },
+   "spc_rhoZ": 0.31455,
+   "spc_bits": 160000
+  }
+ ],
+ "popup_samples": {
+  "linguistic_snippet": [
+   {
+    "day": "E1",
+    "tick": 1,
+    "type": "linguistic_snippet",
+    "synthetic": true,
+    "text": "indigo gable amber ribbon paper indigo pebble quartz",
+    "bits": 416,
+    "rho_Z": 1.0,
+    "note": "synthetic snippet; not a case fact"
+   },
+   {
+    "day": "E5",
+    "tick": 191,
+    "type": "linguistic_snippet",
+    "synthetic": true,
+    "text": "kelp yarrow copper copper tundra window threshold gable ember",
+    "bits": 488,
+    "rho_Z": 1.0,
+    "note": "synthetic snippet; not a case fact"
+   }
+  ],
+  "charge_flip": [
+   {
+    "day": "E1",
+    "tick": 21,
+    "type": "charge_flip",
+    "id": "W.02",
+    "until": 61,
+    "note": "mesh charge of this entity inverted for flip_duration ticks"
+   },
+   {
+    "day": "E5",
+    "tick": 194,
+    "type": "charge_flip",
+    "id": "E.c09.041_104",
+    "until": 234,
+    "note": "mesh charge of this entity inverted for flip_duration ticks"
+   }
+  ],
+  "new_observable": [
+   {
+    "day": "E1",
+    "tick": 27,
+    "type": "new_observable",
+    "id": "SYN.001",
+    "synthetic": true,
+    "kind": "exit",
+    "text": "SYNTHETIC PLACEHOLDER: paper umber quartz sable",
+    "links": [
+     [
+      "E.c09.034_118",
+      "contradict"
+     ]
+    ],
+    "note": "synthetic placeholder; not a case fact"
+   },
+   {
+    "day": "E4",
+    "tick": 218,
+    "type": "new_observable",
+    "id": "SYN.005",
+    "synthetic": true,
+    "kind": "extract",
+    "text": "SYNTHETIC PLACEHOLDER: pebble tundra juniper umber",
+    "links": [
+     [
+      "T.08",
+      "same_lever"
+     ],
+     [
+      "E.c12.051_100",
+      "same_lever"
+     ]
+    ],
+    "note": "synthetic placeholder; not a case fact"
+   }
+  ],
+  "seed_perturbation": [
+   {
+    "day": "E1",
+    "tick": 35,
+    "type": "seed_perturbation",
+    "new_seed": 2045489169,
+    "note": "RNG re-seeded; 10% of floaters jolted by N(0,0.3 r_s); fish jostled"
+   },
+   {
+    "day": "E4",
+    "tick": 28,
+    "type": "seed_perturbation",
+    "new_seed": 65947834,
+    "note": "RNG re-seeded; 10% of floaters jolted by N(0,0.3 r_s); fish jostled"
+   }
+  ]
+ },
+ "popup_counts": {
+  "linguistic_snippet": 366,
+  "charge_flip": 389,
+  "new_observable": 208,
+  "seed_perturbation": 105
+ },
+ "popup_synth_flag_all": true,
+ "midi": [
+  {
+   "dom": "env",
+   "n": 480,
+   "vel": 57.5,
+   "cap": 146
+  },
+  {
+   "dom": "hw",
+   "n": 80,
+   "vel": 70.1,
+   "cap": 30
+  },
+  {
+   "dom": "mcd",
+   "n": 78,
+   "vel": 71.3,
+   "cap": 30
+  },
+  {
+   "dom": "outlook",
+   "n": 84,
+   "vel": 93.5,
+   "cap": 76
+  },
+  {
+   "dom": "tor",
+   "n": 146,
+   "vel": 118.0,
+   "cap": 144
+  },
+  {
+   "dom": "warn",
+   "n": 112,
+   "vel": 91.6,
+   "cap": 78
+  },
+  {
+   "dom": "watch",
+   "n": 37,
+   "vel": 80.0,
+   "cap": 17
+  }
+ ],
+ "ef_stp": {
+  "stp_ge1": {
+   "EF1": 41,
+   "EF2": 33,
+   "EFU": 20,
+   "EF3": 11,
+   "EF4": 6,
+   "EF0": 6
+  },
+  "stp_lt1": {
+   "EF1": 11,
+   "EF2": 9,
+   "EFU": 4,
+   "EF0": 3,
+   "EF3": 2
+  }
+ },
+ "ef2p_h": {
+  "H1": 47,
+  "H2": 10,
+  "H3": 4
+ },
+ "low_stp_examples": [
+  {
+   "day": "E2",
+   "id": "T.00",
+   "ef": "EF0",
+   "mlcape": 2.7,
+   "srh1": 237.35,
+   "shr6": 29.64,
+   "stp": 0.0,
+   "klass_raw": "H2"
+  },
+  {
+   "day": "E2",
+   "id": "T.01",
+   "ef": "EF1",
+   "mlcape": 68.1,
+   "srh1": 220.59,
+   "shr6": 29.77,
+   "stp": 0.0,
+   "klass_raw": "H2"
+  },
+  {
+   "day": "E2",
+   "id": "T.02",
+   "ef": "EF1",
+   "mlcape": 39.9,
+   "srh1": 269.9,
+   "shr6": 28.7,
+   "stp": 0.05,
+   "klass_raw": "H2"
+  },
+  {
+   "day": "E2",
+   "id": "T.03",
+   "ef": "EF1",
+   "mlcape": 128.2,
+   "srh1": 217.73,
+   "shr6": 29.08,
+   "stp": 0.0,
+   "klass_raw": "H2"
+  },
+  {
+   "day": "E3",
+   "id": "T.21",
+   "ef": "EF0",
+   "mlcape": 54.2,
+   "srh1": 266.23,
+   "shr6": 34.17,
+   "stp": 0.29,
+   "klass_raw": "H2"
+  },
+  {
+   "day": "E3",
+   "id": "T.23",
+   "ef": "EF2",
+   "mlcape": 36.5,
+   "srh1": 315.76,
+   "shr6": 32.78,
+   "stp": 0.08,
+   "klass_raw": "H2"
+  },
+  {
+   "day": "E5",
+   "id": "T.07",
+   "ef": "EF2",
+   "mlcape": 391.8,
+   "srh1": 178.39,
+   "shr6": 25.1,
+   "stp": 0.09,
+   "klass_raw": "H2"
+  },
+  {
+   "day": "E5",
+   "id": "T.09",
+   "ef": "EF2",
+   "mlcape": 0.0,
+   "srh1": 157.92,
+   "shr6": 24.09,
+   "stp": 0.0,
+   "klass_raw": "H2"
+  }
+ ],
+ "median_env_tor": {
+  "mlcape": 1136.7,
+  "srh1": 224.01,
+  "shr6": 29.08,
+  "lcl": 515.43,
+  "stp": 2.0
+ },
+ "median_env_all_event": {
+  "mlcape": 1508.0,
+  "srh1": 217.6,
+  "shr6": 30.89,
+  "lcl": 481.0,
+  "B1_stp": 2.96
+ },
+ "median_env_C": {
+  "mlcape": 2721.15,
+  "srh1": 46.7,
+  "shr6": 21.96,
+  "lcl": 491.14,
+  "B1_stp": 1.04
+ },
+ "stp_ge1_by_group": {
+  "event": 253,
+  "control": 62
+ },
+ "mcd_stats": [
+  {
+   "mentions_tornado": false,
+   "bits": 11280.75,
+   "rho_Z": 0.545,
+   "rho_R": 1.164,
+   "LZn": 0.595,
+   "co_tor": 0.001
+  },
+  {
+   "mentions_tornado": true,
+   "bits": 11762.783,
+   "rho_Z": 0.536,
+   "rho_R": 1.164,
+   "LZn": 0.582,
+   "co_tor": 0.108
+  }
+ ]
+}
