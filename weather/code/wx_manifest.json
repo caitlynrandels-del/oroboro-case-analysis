@@ -1,0 +1,492 @@
+{
+ "stations": [
+  "OKC",
+  "DFW",
+  "ICT",
+  "OMA",
+  "FSD",
+  "TUL",
+  "MCI",
+  "SHV",
+  "MSP",
+  "DSM",
+  "CID",
+  "ORD",
+  "MKE",
+  "IND",
+  "STL",
+  "LIT",
+  "MEM",
+  "BNA",
+  "JAN",
+  "BHM",
+  "ATL",
+  "MOB",
+  "CLT"
+ ],
+ "regions": {
+  "OKC": "plains",
+  "DFW": "plains",
+  "ICT": "plains",
+  "OMA": "plains",
+  "FSD": "plains",
+  "TUL": "plains",
+  "MCI": "plains",
+  "SHV": "plains",
+  "MSP": "midwest",
+  "DSM": "midwest",
+  "CID": "midwest",
+  "ORD": "midwest",
+  "MKE": "midwest",
+  "IND": "midwest",
+  "STL": "midwest",
+  "LIT": "southeast",
+  "MEM": "southeast",
+  "BNA": "southeast",
+  "JAN": "southeast",
+  "BHM": "southeast",
+  "ATL": "southeast",
+  "MOB": "southeast",
+  "CLT": "southeast"
+ },
+ "wfos": [
+  "OUN",
+  "TOP",
+  "MPX",
+  "DMX",
+  "LSX",
+  "MEG",
+  "JAN",
+  "BMX"
+ ],
+ "windows": [
+  {
+   "id": "E1",
+   "role": "event",
+   "centre": "2020-04-12",
+   "start": "2020-04-05",
+   "end": "2020-04-14"
+  },
+  {
+   "id": "E2",
+   "role": "event",
+   "centre": "2021-12-15",
+   "start": "2021-12-08",
+   "end": "2021-12-17"
+  },
+  {
+   "id": "E3",
+   "role": "event",
+   "centre": "2023-03-31",
+   "start": "2023-03-24",
+   "end": "2023-04-02"
+  },
+  {
+   "id": "E4",
+   "role": "event",
+   "centre": "2024-04-26",
+   "start": "2024-04-19",
+   "end": "2024-04-28"
+  },
+  {
+   "id": "E5",
+   "role": "event",
+   "centre": "2025-03-14",
+   "start": "2025-03-07",
+   "end": "2025-03-16"
+  },
+  {
+   "id": "E6",
+   "role": "event",
+   "centre": "2026-04-17",
+   "start": "2026-04-10",
+   "end": "2026-04-19"
+  },
+  {
+   "id": "C1",
+   "role": "control",
+   "centre": "2026-07-03",
+   "start": "2026-06-26",
+   "end": "2026-07-05"
+  },
+  {
+   "id": "C2",
+   "role": "control",
+   "centre": "2025-05-02",
+   "start": "2025-04-25",
+   "end": "2025-05-04"
+  },
+  {
+   "id": "O01",
+   "role": "ordinary",
+   "centre": "2026-01-18",
+   "start": "2026-01-11",
+   "end": "2026-01-20",
+   "spc_reports_centre": 0,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "O02",
+   "role": "ordinary",
+   "centre": "2026-02-08",
+   "start": "2026-02-01",
+   "end": "2026-02-10",
+   "spc_reports_centre": 0,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "O03",
+   "role": "ordinary",
+   "centre": "2025-03-28",
+   "start": "2025-03-21",
+   "end": "2025-03-30",
+   "spc_reports_centre": 17,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "O04",
+   "role": "ordinary",
+   "centre": "2026-04-04",
+   "start": "2026-03-28",
+   "end": "2026-04-06",
+   "spc_reports_centre": 39,
+   "limit_used": [
+    60,
+    400
+   ]
+  },
+  {
+   "id": "O05",
+   "role": "ordinary",
+   "centre": "2025-05-31",
+   "start": "2025-05-24",
+   "end": "2025-06-02",
+   "spc_reports_centre": 41,
+   "limit_used": [
+    60,
+    400
+   ]
+  },
+  {
+   "id": "O06",
+   "role": "ordinary",
+   "centre": "2025-06-04",
+   "start": "2025-05-28",
+   "end": "2025-06-06",
+   "spc_reports_centre": 30,
+   "limit_used": [
+    60,
+    400
+   ]
+  },
+  {
+   "id": "O07",
+   "role": "ordinary",
+   "centre": "2026-07-15",
+   "start": "2026-07-08",
+   "end": "2026-07-17",
+   "spc_reports_centre": 22,
+   "limit_used": [
+    60,
+    400
+   ]
+  },
+  {
+   "id": "O08",
+   "role": "ordinary",
+   "centre": "2025-08-31",
+   "start": "2025-08-24",
+   "end": "2025-09-02",
+   "spc_reports_centre": 1,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "O09",
+   "role": "ordinary",
+   "centre": "2025-09-02",
+   "start": "2025-08-26",
+   "end": "2025-09-04",
+   "spc_reports_centre": 16,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "O10",
+   "role": "ordinary",
+   "centre": "2026-10-06",
+   "start": "2026-09-29",
+   "end": "2026-10-08",
+   "spc_reports_centre": 0,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "O11",
+   "role": "ordinary",
+   "centre": "2025-11-21",
+   "start": "2025-11-14",
+   "end": "2025-11-23",
+   "spc_reports_centre": 1,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "O12",
+   "role": "ordinary",
+   "centre": "2025-12-15",
+   "start": "2025-12-08",
+   "end": "2025-12-17",
+   "spc_reports_centre": 0,
+   "limit_used": [
+    20,
+    150
+   ]
+  },
+  {
+   "id": "R1",
+   "role": "recent",
+   "centre": "2026-11-28",
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "spc_reports_centre": 2
+  }
+ ],
+ "why": {
+  "stations": "23 first-order airport ASOS sites with long GHCN-Daily records, spread over the three regions where the 6 event days occurred (Plains, Midwest, Southeast/Mid-South), 5-9 sites per region so each region has several stations to form patches; first-order sites keep full METAR coverage and a 1991-2020 normal.",
+  "wfos": "8 forecast offices, one or two per region, whose AFDs cover the same areas as the stations.",
+  "windows": "Each study day gets a 9-day window (day-7 .. day+1, 12Z to 12Z) so precursor days and the day after are present. Ordinary windows copy the same shape around a centre day with few severe reports.",
+  "ordinary": "One ordinary centre day per calendar month (Jan-Dec, seeded draw from 2025-01..2026-11) with <=20 SPC severe reports on the centre day and <=150 in the 7 days before, and >10 days from any study day; plus the most recent complete 9 days (11-21..11-29) so the live NWS API observations can be used."
+ },
+ "ghcn_ids": {
+  "CID": "USW00014990",
+  "LIT": "USW00013963",
+  "STL": "USW00013994",
+  "MKE": "USW00014839",
+  "ORD": "USW00094846",
+  "CLT": "USW00013881",
+  "OKC": "USW00013967",
+  "ATL": "USW00013874",
+  "OMA": "USW00014942",
+  "MCI": "USW00003947",
+  "BHM": "USW00013876",
+  "ICT": "USW00003928",
+  "BNA": "USW00013897",
+  "DFW": "USW00003927",
+  "MSP": "USW00014922",
+  "TUL": "USW00013968",
+  "JAN": "USW00003940",
+  "MEM": "USW00013893",
+  "DSM": "USW00014933",
+  "IND": "USW00093819",
+  "MOB": "USW00013894",
+  "FSD": "USW00014944",
+  "SHV": "USW00013957"
+ },
+ "ghcn_match": {
+  "CID": {
+   "name": "CEDAR RAPIDS MUNI AP",
+   "km": 0.0
+  },
+  "LIT": {
+   "name": "LITTLE ROCK AP ADAMS FLD",
+   "km": 0.0
+  },
+  "STL": {
+   "name": "ST LOUIS LAMBERT INTL AP",
+   "km": 0.0
+  },
+  "MKE": {
+   "name": "MILWAUKEE MITCHELL AP",
+   "km": 1.1
+  },
+  "ORD": {
+   "name": "CHICAGO OHARE INTL AP",
+   "km": 0.0
+  },
+  "CLT": {
+   "name": "CHARLOTTE DOUGLAS AP",
+   "km": 0.0
+  },
+  "OKC": {
+   "name": "OKLAHOMA CY WILL ROGERS WORLD",
+   "km": 0.1
+  },
+  "ATL": {
+   "name": "ATLANTA HARTSFIELD-JACKSON INT",
+   "km": 0.1
+  },
+  "OMA": {
+   "name": "OMAHA EPPLEY AIRFIELD",
+   "km": 0.3
+  },
+  "MCI": {
+   "name": "KANSAS CITY INTL AP",
+   "km": 1.5
+  },
+  "BHM": {
+   "name": "BIRMINGHAM AP",
+   "km": 0.0
+  },
+  "ICT": {
+   "name": "WICHITA",
+   "km": 1.3
+  },
+  "BNA": {
+   "name": "NASHVILLE INTL AP",
+   "km": 0.0,
+   "note": "corrected: first match was Berry Field AF (1951 only)"
+  },
+  "DFW": {
+   "name": "DAL-FTW WSCMO AP",
+   "km": 1.5
+  },
+  "MSP": {
+   "name": "MINNEAPOLIS-ST PAUL INTL AP",
+   "km": 0.0
+  },
+  "TUL": {
+   "name": "TULSA INTL AP",
+   "km": 0.9
+  },
+  "JAN": {
+   "name": "JACKSON INTL AP",
+   "km": 0.2
+  },
+  "MEM": {
+   "name": "MEMPHIS INTL AP",
+   "km": 0.5
+  },
+  "DSM": {
+   "name": "DES MOINES INTL AP",
+   "km": 0.0
+  },
+  "IND": {
+   "name": "INDIANAPOLIS",
+   "km": 2.1
+  },
+  "MOB": {
+   "name": "MOBILE",
+   "km": 1.1
+  },
+  "FSD": {
+   "name": "SIOUX FALLS",
+   "km": 2.3
+  },
+  "SHV": {
+   "name": "SHREVEPORT",
+   "km": 1.6
+  }
+ },
+ "coords": {
+  "CID": [
+   -91.7246,
+   41.8829
+  ],
+  "LIT": [
+   -92.2357,
+   34.7273
+  ],
+  "STL": [
+   -90.3734,
+   38.7525
+  ],
+  "MKE": [
+   -87.8967,
+   42.9472
+  ],
+  "ORD": [
+   -87.9316,
+   41.9602
+  ],
+  "CLT": [
+   -80.9543,
+   35.2225
+  ],
+  "OKC": [
+   -97.6006,
+   35.3889
+  ],
+  "ATL": [
+   -84.4418,
+   33.6301
+  ],
+  "OMA": [
+   -95.8992,
+   41.3103
+  ],
+  "MCI": [
+   -94.7139,
+   39.2976
+  ],
+  "BHM": [
+   -86.7449,
+   33.5655
+  ],
+  "ICT": [
+   -97.43,
+   37.65
+  ],
+  "BNA": [
+   -86.6892,
+   36.1189
+  ],
+  "DFW": [
+   -97.038,
+   32.8968
+  ],
+  "MSP": [
+   -93.2313,
+   44.8854
+  ],
+  "TUL": [
+   -95.8881,
+   36.1984
+  ],
+  "JAN": [
+   -90.08,
+   32.32
+  ],
+  "MEM": [
+   -89.985,
+   35.0611
+  ],
+  "DSM": [
+   -93.6531,
+   41.5339
+  ],
+  "IND": [
+   -86.3048,
+   39.7084
+  ],
+  "MOB": [
+   -88.2456,
+   30.6883
+  ],
+  "FSD": [
+   -96.7536,
+   43.5769
+  ],
+  "SHV": [
+   -93.8244,
+   32.4472
+  ]
+ }
+}
