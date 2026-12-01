@@ -1,0 +1,82 @@
+{
+ "rows": [
+  {
+   "source": "IEM AFOS text (AFD forecast discussions)",
+   "endpoint": "mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFD<WFO>&sdate=..&edate=..",
+   "method": "one GET per WFO per window (8 offices)",
+   "requests": 168,
+   "http_ok": 168,
+   "megabytes": 44.0,
+   "result": "YES - 168/168; kept as text, binary-condensed downstream"
+  },
+  {
+   "source": "IEM ASOS/METAR archive",
+   "endpoint": "mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=..&data=tmpf,dwpf,sknt,gust,mslp,alti,vsby,skyc1,p01i&report_type=3,4",
+   "method": "one hourly + special CSV per window (23 stations)",
+   "requests": 21,
+   "http_ok": 21,
+   "megabytes": 12.4,
+   "result": "YES - 21/21 windows"
+  },
+  {
+   "source": "NCEI GHCN-Daily metadata",
+   "endpoint": "ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt and ghcnd-inventory.txt",
+   "method": "GET text",
+   "requests": 2,
+   "http_ok": 2,
+   "megabytes": 47.8,
+   "result": "YES - station coordinates and period of record, used to match airports to GHCN ids"
+  },
+  {
+   "source": "IEM AFOS text (CLI daily climate reports)",
+   "endpoint": "mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CLI<STN>&sdate=..&edate=..",
+   "method": "one GET per station per event/control window",
+   "requests": 184,
+   "http_ok": 184,
+   "megabytes": 16.8,
+   "result": "YES - 184/184 requests; parsed max temperature on 96 percent of station-days"
+  },
+  {
+   "source": "HRRR AWS noaa-hrrr-bdp-pds (surface fields)",
+   "endpoint": "noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.YYYYMMDD/conus/hrrr.t18z.wrfsfcf00.grib2 (.idx + byte-range)",
+   "method": ".idx then byte-range GET per field (2 m T, 2 m Td, 10 m u/v, MSLP)",
+   "requests": 105,
+   "http_ok": 105,
+   "megabytes": 158.7,
+   "result": "YES - 21/21 centre days (18Z analysis); HRRR is only 2016 onward and was used for the centre day only"
+  },
+  {
+   "source": "NWS API api.weather.gov station observations",
+   "endpoint": "api.weather.gov/stations/K<STN>/observations?start=..&end=..&limit=500",
+   "method": "1 station (KOKC) for each historical window, 23 for the recent window",
+   "requests": 43,
+   "http_ok": 43,
+   "megabytes": 42.8,
+   "result": "PARTIAL - HTTP 200 for all 43, but 0 of 20 historical windows returned any observation (API retention is short); recent window returned data for the 23 stations (capped at 500 per station)"
+  },
+  {
+   "source": "AWS Open Data noaa-ghcn-pds",
+   "endpoint": "noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_station/<ID>.csv.gz",
+   "method": "whole-record GET per station",
+   "requests": 24,
+   "http_ok": 24,
+   "megabytes": 36.2,
+   "result": "YES - 23/23 stations (+1 re-fetch for BNA after a wrong first station id). The bucket copy ends Feb 2025, so 2025-03 onward daily values come from the NCEI API"
+  },
+  {
+   "source": "NCEI Access Data Service API",
+   "endpoint": "ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=..&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD,AWND&units=metric",
+   "method": "one GET per window (23 stations)",
+   "requests": 42,
+   "http_ok": 42,
+   "megabytes": 0.6,
+   "result": "YES - 21/21 windows, plus 21 re-fetches after the BNA id fix; current to the last complete day"
+  }
+ ],
+ "total": 589,
+ "ok": 589,
+ "failures": 0,
+ "severe_entries": 388,
+ "nws_hist_nonempty": 0,
+ "nws_hist_files": 20
+}

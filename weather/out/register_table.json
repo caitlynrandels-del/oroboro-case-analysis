@@ -1,0 +1,245 @@
+[
+ {
+  "source": "SPC SVRGIS/WCM",
+  "n": 1,
+  "ok": 1,
+  "b": 8012185,
+  "endpoint": "same CSV (first pick_days fetch)",
+  "access": "GET csv",
+  "usable": "YES"
+ },
+ {
+  "source": "SPC daily storm reports archive",
+  "n": 5,
+  "ok": 5,
+  "b": 393392,
+  "endpoint": "spc.noaa.gov/climo/reports/YYMMDD_rpts.csv",
+  "access": "GET csv",
+  "usable": "YES (681 days in pick_days; 17 of 698 missing)"
+ },
+ {
+  "source": "HRRR AWS noaa-hrrr-bdp-pds",
+  "n": 266,
+  "ok": 266,
+  "b": 435956411,
+  "endpoint": "hrrr.YYYYMMDD/conus/hrrr.tHHz.wrfsfcfFF.grib2(.idx)",
+  "access": "anonymous HTTPS GET of .idx, then byte-range GET per wanted field (206)",
+  "usable": "YES - 48 subset files (18Z/21Z/00Z, f00+f01) for 8 days + terrain; STP not carried in file (computed)"
+ },
+ {
+  "source": "SPC Day-1 convective outlook archive",
+  "n": 32,
+  "ok": 32,
+  "b": 259594,
+  "endpoint": "spc.noaa.gov/products/outlook/archive/YYYY/day1otlk_YYYYMMDD_HHMM_cat.nolyr.geojson",
+  "access": "GET geojson (13Z, 16:30Z, 20Z, 01Z)",
+  "usable": "YES - 32/32"
+ },
+ {
+  "source": "IEM SPC watches archive (shapefile zip)",
+  "n": 8,
+  "ok": 8,
+  "b": 14289,
+  "endpoint": "mesonet.agron.iastate.edu/cgi-bin/request/gis/spc_watch.py?...",
+  "access": "GET zip",
+  "usable": "YES - 8/8 (incl. watch tornado probabilities)"
+ },
+ {
+  "source": "IEM AFOS text archive (SPC Day-1 outlook text)",
+  "n": 8,
+  "ok": 8,
+  "b": 227393,
+  "endpoint": "mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=SWODY1&...",
+  "access": "GET text",
+  "usable": "YES - 8/8"
+ },
+ {
+  "source": "IEM Local Storm Reports",
+  "n": 8,
+  "ok": 8,
+  "b": 2820367,
+  "endpoint": "mesonet.agron.iastate.edu/cgi-bin/request/gis/lsr.py?sts=..&ets=..&fmt=csv",
+  "access": "GET csv",
+  "usable": "YES - 8/8 (all report types; filtered to tornado/hail/wind)"
+ },
+ {
+  "source": "IEM AFOS text archive (SPC mesoscale discussions)",
+  "n": 8,
+  "ok": 8,
+  "b": 349403,
+  "endpoint": "mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=SWOMCD&...",
+  "access": "GET text",
+  "usable": "YES - 8/8 (78 MCDs sampled)"
+ },
+ {
+  "source": "NWS API api.weather.gov alerts (historical query)",
+  "n": 8,
+  "ok": 8,
+  "b": 2235,
+  "endpoint": "api.weather.gov/alerts?start=..&end=..&event=Tornado%20Warning",
+  "access": "GET json",
+  "usable": "REACHABLE, EMPTY - HTTP 200 with 0 features for all 8 historical days (API keeps recent alerts only); IEM used instead"
+ },
+ {
+  "source": "IEM NWS warnings archive (shapefile zip)",
+  "n": 16,
+  "ok": 16,
+  "b": 38272252,
+  "endpoint": "mesonet.agron.iastate.edu/cgi-bin/request/gis/watchwarn.py?...phenomena=TO|SV&significance=W&fmt=csv",
+  "access": "GET (returns zip with shp+csv, not plain CSV; filter by PHENOM)",
+  "usable": "YES - 16/16; parsed with pyshp"
+ },
+ {
+  "source": "NOAA GSL Rapid Refresh HRRR page",
+  "n": 1,
+  "ok": 1,
+  "b": 30831,
+  "endpoint": "rapidrefresh.noaa.gov/hrrr/",
+  "access": "GET page",
+  "usable": "YES - model description page only (no data feed; data come from NOMADS/AWS)"
+ },
+ {
+  "source": "SPC SVRGIS tornado tracks (shapefile zip)",
+  "n": 1,
+  "ok": 1,
+  "b": 4539668,
+  "endpoint": "spc.noaa.gov/gis/svrgis/zipped/1950-2024-torn-aspath.zip",
+  "access": "GET zip",
+  "usable": "YES downloaded (4.5 MB); analysis used the CSV start/end points, not the path shapefile"
+ },
+ {
+  "source": "SPC storm reports (live)",
+  "n": 2,
+  "ok": 2,
+  "b": 1385,
+  "endpoint": "spc.noaa.gov/climo/reports/{today,yesterday}.csv",
+  "access": "GET csv",
+  "usable": "YES but today.csv holds header only (no reports at fetch time); yesterday.csv 1 KB"
+ },
+ {
+  "source": "SPC Day-1 outlook (live)",
+  "n": 1,
+  "ok": 1,
+  "b": 1758,
+  "endpoint": "spc.noaa.gov/products/outlook/day1otlk_cat.nolyr.geojson",
+  "access": "GET geojson",
+  "usable": "YES (1.7 KB; not analysed)"
+ },
+ {
+  "source": "SPC mesoscale discussions (live index)",
+  "n": 1,
+  "ok": 1,
+  "b": 18261,
+  "endpoint": "spc.noaa.gov/products/md/",
+  "access": "GET html",
+  "usable": "YES (index only)"
+ },
+ {
+  "source": "NWS API api.weather.gov alerts (live)",
+  "n": 2,
+  "ok": 2,
+  "b": 405,
+  "endpoint": "api.weather.gov/alerts/active?event=...",
+  "access": "GET json",
+  "usable": "YES but 0 active tornado alerts / watches at fetch time"
+ },
+ {
+  "source": "NWS API products",
+  "n": 1,
+  "ok": 1,
+  "b": 33340,
+  "endpoint": "api.weather.gov/products/types/SWO",
+  "access": "GET json",
+  "usable": "YES (list of recent SPC outlook text products; not analysed)"
+ },
+ {
+  "source": "SPC mesoanalysis viewer",
+  "n": 1,
+  "ok": 1,
+  "b": 64526,
+  "endpoint": "spc.noaa.gov/exper/mesoanalysis/new/viewsector.php?sector=19",
+  "access": "GET html",
+  "usable": "PARTIAL - interactive viewer, no machine-readable data"
+ },
+ {
+  "source": "SPC event archive (images)",
+  "n": 1,
+  "ok": 1,
+  "b": 467,
+  "endpoint": "spc.noaa.gov/exper/archive/event.php?date=YYYYMMDD",
+  "access": "GET html",
+  "usable": "PARTIAL - image index; no gridded mesoanalysis values"
+ },
+ {
+  "source": "NOMADS HRRR prod directory",
+  "n": 1,
+  "ok": 1,
+  "b": 2303,
+  "endpoint": "nomads.ncep.noaa.gov/pub/data/nccf/com/hrrr/prod/",
+  "access": "GET listing",
+  "usable": "PARTIAL - listing page loads (earlier probe returned 0 bytes)"
+ },
+ {
+  "source": "AWS Open Data noaa-hrrr-bdp-pds (S3 listing)",
+  "n": 1,
+  "ok": 1,
+  "b": 2093,
+  "endpoint": "noaa-hrrr-bdp-pds.s3.amazonaws.com/?list-type=2&prefix=...",
+  "access": "S3 ListObjectsV2 GET",
+  "usable": "YES - confirms keys exist"
+ },
+ {
+  "source": "SPC mesoanalysis image",
+  "n": 1,
+  "ok": 1,
+  "b": 33932,
+  "endpoint": "spc.noaa.gov/exper/mesoanalysis/s19/stor/stor.gif",
+  "access": "GET gif",
+  "usable": "PARTIAL - current raster only, no archive, not usable as data"
+ },
+ {
+  "source": "SPC WCM tornado database (CSV)",
+  "n": 1,
+  "ok": 1,
+  "b": 8012185,
+  "endpoint": "spc.noaa.gov/wcm/data/1950-2024_actual_tornadoes.csv",
+  "access": "GET csv",
+  "usable": "YES - 71,813 rows, climatology"
+ },
+ {
+  "source": "NCEI Storm Events (bulk CSV)",
+  "n": 7,
+  "ok": 7,
+  "b": 86756121,
+  "endpoint": "ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_dYYYY_cYYYYMMDD.csv.gz",
+  "access": "GET listing then gz",
+  "usable": "YES - 2020, 2021, 2023-2026 (86.8 MB); wrong guessed filename 404 in recon"
+ },
+ {
+  "source": "NOMADS HRRR prod (idx byte-range)",
+  "n": 4,
+  "ok": 4,
+  "b": 4063923,
+  "endpoint": "nomads.ncep.noaa.gov/pub/data/nccf/com/hrrr/prod/hrrr.YYYYMMDD/conus/...",
+  "access": ".idx + byte-range GET",
+  "usable": "YES (live f00 subset; decode checked, not analysed - no forecast use)"
+ },
+ {
+  "source": "NOMADS HRRR filter CGI",
+  "n": 1,
+  "ok": 1,
+  "b": 1462727,
+  "endpoint": "nomads.ncep.noaa.gov/cgi-bin/filter_hrrr_2d.pl?...var_CAPE=on&lev_surface=on",
+  "access": "server-side subset GET",
+  "usable": "YES (live; fetched, not analysed)"
+ },
+ {
+  "source": "Natural Earth / US Census cartographic boundary",
+  "n": 1,
+  "ok": 1,
+  "b": 921268,
+  "endpoint": "naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_1_states_provinces_lakes.zip",
+  "access": "GET zip",
+  "usable": "YES - basemap only"
+ }
+]
