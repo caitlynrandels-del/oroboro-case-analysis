@@ -85,3 +85,8 @@ All tank parameters are in `ecosystem/config_default.json` (seed, proximity and 
 - Weather heavy inputs (HRRR grib2, NCEI dumps, everyday raw feeds) and run pickles **are** included, as split base64 `tar.gz` / `tar.xz` parts under `weather/_packed/`. Restore them with `python3 tools/unpack_weather.py`. The local `venv/` and `__pycache__/` from the original box are not stored.
 - `peterson/*/verify_*.py` need local copies of the source texts (`prep_text`) that are not distributed here.
 - `ramsey/data/wiki.txt` is Wikipedia text (CC BY-SA 4.0, "Killing of JonBenet Ramsey"); `wolf.txt` is a truncated copy of the public order in Wolf v. Ramsey (N.D. Ga. 2003). Both are used only as reference prose for the binary-condensation baseline.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
